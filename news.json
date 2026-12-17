@@ -1,27 +1,663 @@
 [
   {
-    "title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
+    "title": "Russian Offensive Campaign Assessment, December 16, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEUyRkx1d0RNUHpDYU5PcFJRMTViWDJxRW4zeFp5MjVjWl9yQ1A3S1BQNHNYWDBKRkluWmVXWmdlUHpUdjFlbVBKd1VSTklNbUpQMkYyZmZYcUdQQTl3VUh4Snc1TkE0R0JwWlBiRzgydnRJTWVMdW9QcmpkQS12ZkJUcDNCYU1VYXQ3TXotWXhMVGpENXktV3loS3lHWlJuVkE4aGZQbHR4NGtK?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 03:30:35 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says - The Kyiv Independent",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:03:53 GMT",
+    "author": "The Kyiv Independent"
+  },
+  {
+    "title": "Ukraine war live: Putin ramps up threat to Nato with pledge to expand nuclear forces - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:48:10 GMT",
+    "author": "The Independent"
+  },
+  {
+    "title": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 11:30:09 GMT",
+    "author": "CBS News"
+  },
+  {
+    "title": "Vladimir Putin might be the only person left who believes Russia is winning | Rafael Behr - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHhTV2RaaE1zY2E1UjdDMzNSMjBUSFZ3NEN0TlNNS29sYUpOcGhad09rbTl5MGZzTUdLLWxCVk1wSW51bG85SlVka3luOThBd2xKWVBFUkhMTDR6eWViOUJ2MVFBQkNxSlZRcUxuWGpla0FpTF81N3dsZDFOcTVpb0hYSlJOeUhIeXZ1RlUwV2kxTW81TnJURUtiUlV2WkMwRUgtekRtQWdNVDJhbjV4SA?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 06:00:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Why Trump's G20 press conference remarks matter for Ukraine - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWckZQV2pYSmZkYml3MG8wTzREMWgyZHZhMEd1OEF4S3U3NGQtQ0VIbmVZTkw3NVA2NFh3R0tkbTYwbnhxclBYYzdPeXRzc1E0bGxRM2xicWk?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 02:42:29 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOclBuXzRlZW84MFhmZXlURWZ3THlVTVFIY2M1TDJUaHNLVHVYa1NFa0NIRVZ2MW96Y245aTFFc2Ntd1R1R3VTbXlNTXdJM3lsT0xyOUpFMV9XMnB6VWNjb3E0UHp1OHBjSVZwWVRIOHUtelRCTUVLdWM2am5IX3FNWUZGa25SdV9VODZnd1hzeGhOc1hyUmF3dVRHakhRemthb19lcVM4SUR2emQzcm12ZNIBtgFBVV95cUxOS2tvNlBpTXhQTDdxWDdDWThHZ2pyN054UGZkNGlwRUJZQmgwMW9aMV9lUmdiTUdwOGZqaVYxQVNTU3d0bVR5cVpLTi1KczNfOFNCOERwbEZtVXU2MG5JMHl2bF81d1VXY2RsWkp6WmI4NHFRcWd2U1ZvV0wtSEQ4OGUxMlNqbzRxd3RMalIwbjEzYTN3Q0V6anBQTElSRlZPN283cm1lb3NINk1YMy1qMFVvNEliQQ?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 10:15:21 GMT",
+    "author": "ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STNoT2NEYnNNV1Z3OHlRb19CLUk0NWVySjBqUy1jR1gwNlRtYlJlZnJhTTRUYzk1V09sYUlBSG5PX09zcWExcHlrVzJQUFd2bzZ4UGVqcWNCcGs?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Russia and Ukraine Swap Record Number of POWs - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORC1rQi1NQmJZczQ5MWZFQXROVGFobTREcjRUdEVqY1lRbUV4T0lnTlZ2VXVIVTl0dXJpNlo3elFNQ3pNdF9Eb1Qxd2NFMEZCWXBDR1ZQV3JaTHlyTHk0a2ZBemlMamNRV202YTNNbnhMYlF5TnlybWxXQ0hZNm5OMF9QOWZnODNVYU9vcDJxb3RWSzA?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 18:34:05 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:00:04 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vaklOY1NQY2FaMXZQTWM0ZjZzX1FJY0twSGx6cHlYTm5RYVNpdVhwWF9RQ3JVN0ptWHBEQmVnQ2FxVnl2TmJvMHZ2eF84aEtGX09Wb0dWc3AxX2c?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 00:30:57 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXg0RWhsSHNsQ0JQVWhyTjh2d0VucDNBTzd6N0RLWnp0bWg1VlIzYzVKQ01obWxTX1M0TG12Z0FuMTZ3VHdDdGRCaGpuYXZCOG1wX1JpdUZLVUpLSDdxSldCa3lzcUxWbGZDUkdzUlRhWGhzbjV5QXA5V3UwVHloRHRudi1zRThFa25OUVVwaDIxTEZpa2plOFlXVjc0NmlsZVRsTEdCaW40aFZUeG5xV1NScGRKUlNnSUNQOGNjQVhVNGg4LVdtZHRDOTY?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 22:00:40 GMT",
+    "author": "NBC News"
+  },
+  {
+    "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:31:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:59:00 GMT",
+    "author": "AP News"
+  },
+  {
+    "title": "Zelensky ready to step down if Russia agrees to end Ukraine war - The Hill",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3ZRaEoxNHpmd1A4Ukduek56a19UZVJXbEs0aWpzWXctd2lwc3NfVXNITmVlQ0hUd2xCbDFxa0hUTDZrWFdfZGh0MjBEZmEwOG5uTzI5UlhkdE1hSi1BUnlQNjRXLWhvNUllWFpEa1BNV3d3YzdnR1pVdUpjWG1fS9IBhgFBVV95cUxNVjlfOGxTWmNKZXJhRDhxamIzX0w4a0ktQWQtakdFZ0g0a09hc0pMd3JmWXQ1RUNmc09iYkxiX2xCZHZZRkY5bng3elNvQ0RvWlN0aVZlUjY1SzFMenZhNGZ5c3RYSmsxNnoxVy1fcUdRa2ZRWGNFLTVMckVMYTVfazMwVm5FUQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:36:00 GMT",
+    "author": "The Hill"
+  },
+  {
+    "title": "US journalist visits Russia, finds disconnect over Ukraine war - NewsNation",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpSk50SzJoNXVNWVpVcEpMcURhbEF6bGM3bDRoYmNkSHpFdkZYVUpRRVU2ZnNXT1dSZHVDemtpZ3VFNzNvZ3pZMXg5X3pDaFkyblVWYzJMbXV1SFFmdEJwTjVLbUFCU3BuLXpVRUI3UHdNZ2R0ejNKMjk0SdIBgAFBVV95cUxNTTV6bWlkd1BlNFhwd3hNZG9DSjlVRVdJSW9TSU9VRWViejN3eld4aVhNMFdCX2lUQUg4a1V0eUZIY3BHZzktbk5ERWhkVEtHc2dFX2VnRnlnT3hnSzNPa044UXZlMTJhbTVULUU5c1NCWUdoRXJtUzJwTzhvUklQVA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 05:35:53 GMT",
+    "author": "NewsNation"
+  },
+  {
+    "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdlY2RNRS0zcUFWT29XR0h4eFRuOHNFNDkwbTJKQTJlaktONFJ6b29nU3lZT0l1NXRhekF6Nms1OWxKWTA2bDlBTW5yV0d4b3FpdTlyYjV1VDlrMFZpbVdnRnp2dUdPX0xIV095LXBkS2NuODg3S2dteXFud2V0anZwVWI5ZXE3SFlfVVRiN0pSU3ZtRzVFRTlubmNLdHl3VWM5czR4SlJEWGk4OEHSAbMBQVVfeXFMTzZoQmhucEJVbXkzZ0lmZDBrRnkxaUs1Y3ZkWVYxR0lsRU00OGc2Y3l6SjlaaDZUV1RvWHExY0R1bzBKWkVaZTRxbjJ5SkY1ejR2S2pac1ZONHFpUFk3M1dmNEhPUTc2THVlX2xKUTNDQzhkaW1Na1h6NDZBTW8tem9RNm9hYnVHaU5JN2ZpZHg1LWoxZ2Nra001NEZ2emhqa2FwY0t1NDVJWnVCeFJLSFExcG8?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 12:33:53 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch - PBS",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEpXWmRpa01mdkdZS2VDNjFpU2RpamVCVjNSTXBYcEczS3BnaTdUdDdvN2FLTzFFeGxmaURkeVB2c0JDckJXTHhvcUhIREhSekM2Wjhjc3M3Mzg5a2RQQWtTOWdyMm8tQjNlLUEwNlNoOC1oRmRUVGV3bnc0VW5WMktpTEx4N05xTUJ5bHNPMndLSEFQMnF2ZFIxaWtIM3J1SzNSOENOQkFybnJkY1ZnX1BleUxQM2xEVTI0?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 22:19:44 GMT",
+    "author": "PBS"
+  },
+  {
+    "title": "Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues - UNITED24 Media",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE1OeWxUT3B6WDJLUG1NMXVVcmc2TXgxYWlRTEdTT29qaDNnaThxZ3dZZkxHbHNaQ1RWTVhiVm4xUy0zU0JTRHlOSTRPaERrZnZoa0lIMk5VQW4yeTVFZ1B2d2NFb2FBMVMyQ1I5WnR2Y3FBNE5CTkdiQ25nUDgxdENiTnV0amFfS3RURmxCaGxOMmcwb3NLYzZ1ZlR4N2V2Yl91MG4tMGtmX3JPSmFGR01hME1ldm9IRzFaSFh0X28xSDhJMS1maXFyNWtONW9Pbzdj?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 12:27:29 GMT",
+    "author": "UNITED24 Media"
+  },
+  {
+    "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources - NDTV",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1TnrSAbwBQVVfeXFMTmh0aFZFN01rMUE2TG13OFF3T240Ui10anh4ZzVzVTBkd0w1dm5XTVlCMVFVMDdRS2J6S2JOYVJqM1ZrUTBYYWIzdllFNk0xdlVDS1JCb3B3eXBrVndnSE9UT3lBemtZR1BOSFN0QmhlYzQ4dWpjZUZ6TGN5Q2NnaVRTZVU3dXVRY0hvYkpXcVgtbVNGNVdIZXFFREIxbnhBYjJGT0ZvOWI2MUVKRFhnLUdOMnJtWmZrYkhJNDE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:46:00 GMT",
+    "author": "NDTV"
+  },
+  {
+    "title": "Ukraine war latest: Britain and allies will use G20 to 'demonstrate strongest possible support for Ukraine' - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TNGg5WlZtUy1LQ090NWF4eXYya1d5RHloLWF1azU1TGVQVHBBSDBEekNRVGwta3plUVdKUzM0OVlHLVpvczBYMDFWUlhqYk02NlA4eHJTOUE0RFRPQmhxb0F4Und3VHFlVDNfWUYwb19BLW9PU1NfV1pzcDA?oc=5",
+    "pubDate": "Mon, 02 Nov 2026 06:55:11 GMT",
+    "author": "Sky News"
+  },
+  {
+    "title": "'He Is Taking Russia's Side': Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War - HuffPost UK",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVHh4cXV6X1RRYnY0VjRlckpGOEY2TFpHSkJoYXBweWpVbkhOQkZPd0NIOW84RWp3VWJrdkg1Y0x3Z0tSQ181WVBHZXpGd2ZsZVZlUGdCXzZPTlpDT0JHc2tVM1hKQTJFNzBrdkNPSVNkOUpRaERsQ3p4clkzTFgwNGNITmU3ZWtTYTZZMFpWT3VpZXlabkpwSnJsYXRLem96VzhCWQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 06:58:40 GMT",
+    "author": "HuffPost UK"
+  },
+  {
+    "title": "Dangerous, Russia says about Dutch involvement in Ukraine war; Minister not intimidated - NL Times",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONlVxSTgtTTBWc1Q3aWpnaVhMaGZIMWdDN2lCTkdrVXUtblkxeFM0MVFNU0RMTlFfMHB6eEplSnZhUFhfMHl5c01xSjA1anowalNJbnY5MHV4ZmdnalNtVmdEUjlyVS1Hb1Q2ZWlHOTlFdEdyVTh4U0Q4bUZFeEdUTk9CQU9yWHQ1alFOdU5MVDFzakhrMTV3d0pwM0tKLXhGR1FsZA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 09:00:47 GMT",
+    "author": "NL Times"
+  },
+  {
+    "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 17:00:05 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't - The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVgwMW4yYU9SbEVUUHlwZ2cwc2ExWl9sSEIwNHVneHE1Z3NmQTdmS2ltcEcxNzBlZlhLVlhKblozbEZTV0p6UUFBdVJBcERiNWdhNnJ5RkFqdXFHMGZsWXFhNjBRX1pDc1BOT2hOWWZxb3g4bzUwZ1kwRlNTS1RuVnlVeGcxLXBtUTdBd28zY0lfN0ZqRXExeUZST2toaUlXM0tPY3pXbktBUkdLRjAyWWNPVTlzMFJwMl9tdFdNUzVTZkpqT3BvUmt0UHFQdmx1UG5xSEcwdVZ5bzYyeE40THVCb3VBbE9iV0duMdIB8gFBVV95cUxNQ3ZzeGZDUkFHTF9MX3NqUkNPOHdDYlhXLUxjdnZwZlVYX0FZWEVRV0RsOFZXVzFKSEtDeUNoMDJtWlA4LWU0anRBdmRKdmFIUDMtaFpQU1dFR1ZodmJGd0VrYUgtbG9aNFVYMUFJdE9kM1JGS3NuSmxpMFFsd0Z4YlR5VmxpZGFDeDY0ZHo3TlRob1BYZHpxTG1oRnhRUm9nZUhlcE01WVdoSWl0dE8xM1J4aU1jOUd6dlJYakI4NmIyRUV5QW14VEhVWGluVXNYUEd1UDRJX25ZdzVub0FfOWd5dU5CdTZOQVBzdFpxanZrZw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 00:22:00 GMT",
+    "author": "The Times of India"
+  },
+  {
+    "title": "‘He is taking Russia’s side’: Zelensky hits back at Trump over Ukraine war comments - News24",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0JDVjN6UG9kSkdMa2FiWUk4YTdneHJvT2J3YlRhbGg3UDQ2V29DeXFLVUVxZ0txRkQ1dGs1VlNnNEhVWUxMTGplVlJiTWczeHdrVDRuY0xENnJOTFR1Zkt0MEp5bVcwYmNRT1VERS1MX0dwQXRZYjEzOW5ZMW80SldDRDBxaHR5NFdTUmVuNkdQSjFBN2NGbk9KLXZOcHZXM3F2Ni03NzhKMjN5aWNrelowalNzN3NHSVE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 08:24:27 GMT",
+    "author": "News24"
+  },
+  {
+    "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUw1Z19pMlNsMWZMOE96WnpJdnVzM3pTNHM4ajVRdDJpZ2JBYlhBcmRQY2JUX1F5cFhuZVJKQzBQRWxualVzNWc4Y2dBWlBSV2NxYUh4N21nNEp1TE5XWWZxRzRXY0FKaE5naUNCMUFsRHNjSVIxelM1a2dGZ3hYX295UzN2T0U1TW9DLVlaQlJlT3FrdzVxNTBqY3c3dWluWktrM05sUTVaTGlZZUliSWl4MjIySFA2cGZwOHNpVzBBU1ZPQ1I2cXBudFo?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:31:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 15, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnVYXzVrZXZvZ3F2LTJGMGQwTjFmbHkwU0ZXemdTOVdJS2pUeXlUelBSNTNFQmtYcDNNcnhLTERqVmZNdGkzR1ZWMmU0NnZKMzh6UUNIZDVBcFJHcDBwQlNTR3VkT05rTEk2M2xaLVlsdzR5WHlYdWY2ZG1NZHlKR3RKeUUzRTZIYXgyV08tVWJxZFUyZGJ2MU1WVURYdG50SkN2X1luYU95dWIy?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 00:40:33 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTFFiNjBkUHhDSHhMeE1TVUluc0VaWk4tUlZJZ3FfeFFOQlNYS1ZzMmE4aWtMWm9NM015NXNoRGV4d08xTEYzTHpsRWQzLS1nalJmMnBadlp6emdnQmFRTWd2WlgwWmQzUHJUX29VUGJjRG1IV1QwcDBwSmczcnJiNW5OMFJ0X0tDVmptd2ZFOElFalQ1bFE?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 17:12:44 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Ukraine-Russia war latest: Putin puts ‘most powerful’ missile ‘Satan II’ into service - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbkVkby1IMkh0djFQT2gyWU9fTjBSMUNPbGp3RDFjLU9JeHVXM04zb28xckx1WkFmeG9zQXVZTkp0VHhMUmI1bVJIWWo5Ry1mTXdEb2xUaFdiM3ZsanQ2SmxZS1JuMUdxd1RxaGF0X3o5N1k0QUpiNmpqUlJ6bFRDY2UxbzV2aENLeHdUQldXam5zNElySFN5OEs4clh1dXIyYVhCZG5sLXpOU2RtVmI3VWd1YmlSOGxHXzZsYkVWV29nRFU?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 03:20:09 GMT",
+    "author": "The Independent"
+  },
+  {
+    "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 15:06:55 GMT",
+    "author": "Reuters"
+  },
+  {
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNyYmFIcVQxcXJHbXRKT3dnV1FDUG1nbTRxajJ1RGtpVUVzRmp6djdjZlc4YTJJdHJBc19FSHVzWE0xQ2E5RHVEREUzeGltc3VMYWVxbENkLVp2QmVMRm5TTnBQbTEtVVJkMVdLR3IwazRzblc1YVRUYVRqcWRKSy130gGHAUFVX3lxTE1JbU9KVXpCZHJSYnZYbmtnR1RPSGVKdTJ6d0NEMjdPakN4dWpJRXZfV0tQbnh2T1lOaVQ1bVlGM2RTMFZNUmctczBIOTBKVVRHNTgyNTZDN3BnV2lCUFRkOUd3NVZFT3JqUWlfbnNkSUwxdGdhZUU5QUEwUTdrT1NYZ0U0UjRMcw?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 09:16:23 GMT",
+    "author": "CNBC"
+  },
+  {
+    "title": "The Ukraine war is among the deadliest in two centuries - The Economist",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUR4MWZVaFRvNVdwZmlxR3V2VFVYLW5scEdnV21RNm1LRUhIYTZXYV8xOUxIWXVJb2pNclRPaDBRTlBMSkppMXYzV25lS09WekljY3NZSTBuQlFOQlFpN3kwcFRIYlI0NlRkOUplNlZBSm9Yd0NqWDlYX1BobEg2QWl6UnlzRXBENU9ERHV0eEFFQTdXODgzalEwVFloYVd0Y0RHSl9VOHZWTjQ?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 18:18:02 GMT",
+    "author": "The Economist"
+  },
+  {
+    "title": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays - CNN",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 17:30:13 GMT",
+    "author": "CNN"
+  },
+  {
+    "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace - Fox News",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGFaT1ZHVzdlSjFsZWU1LTZMNUl3NFYtS3dnUFVjcHJQcDk2MkxNa2t2bG92SDl3Q2FDVDBrQVc0YnlxSFFyazBGeEw4VFFER1dlNlR0OEQwTHpZaTZwV1g0QTZzZUQ1d3pPbFBLaWp6VmRZZDlaYnVpdm9RYWFfck9KeWQ5WGFfOHJCUEVleGFhMXh1QlhuQm1EZWRSbWEtam1xY1JiSndUNVdQUUl0RVJNUHVzMjjSAbwBQVVfeXFMTjhnMnlILURhNzdXeVRTME9OMTRyXzdyeE5jd0R1aXpSYlNpbnRPOTg1c3hJYjFMQ0pBUnVzcnEtSzdiUjNpN2ZvX0FTQTllN0s5WEVTQ2xKaFFTZDZ4cDFXT2EzbDJyeV9qdzB5VDRsUndwTUtOM2h0UXljWG00UUF0WlF3SXFnTjBmMjdMS2FFU3FHc0lsVU93eUdpQmlMcVRQRm11SHhramdSY1FHMzVkT084U2c2N2xKR3Y?oc=5",
+    "pubDate": "Sat, 12 Dec 2026 11:00:48 GMT",
+    "author": "Fox News"
+  },
+  {
+    "title": "Austria extends compulsory military service amid Russia-Ukraine war - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUJsckJQYnB3LXlwT2VzQ0pfdFF5dUVQM19rVE1fOU5ZbVk0a1BkX0tZdzgxUGxXSzBZYnZlLXJWNE9WQVNZekJXYktTNXlEbHRmUXROS05OYzllTHFzN25JZzg4R2FKWE8xclo2LTZWYWk5WDBaN3ZsSWdQX0dNSnlvTVVoN0txV0lydVQwbm9ueXhNNGdjMXg0TEdLaGxVTFFqV253?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 19:24:15 GMT",
+    "author": "Euronews.com"
+  },
+  {
+    "title": "How Russia's war in Ukraine is changing life in Kaliningrad - DW.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmFyMm9FdHdPT3hkNGdiNk5jV0QyazFWR3ZGMFRjNW9Xb0w1SDl0TGNWSTQ1bUlkR2FENFVFcVVZV1pnQzc5Rnp5NjZGdzJwbC1ROUtnT3dmLU1JLVZta1BQVEpsQ1dwTW0xVFBvQnZHa0JCVGZ4Ym1yR0x6N0NiT0hHU0htYzVJeThfeWlGNlRPSl9fQWhDZUFRa2nSAZwBQVVfeXFMTWJfZzZaeERxTC1sYzhuNG5reGxWV1JlbDQ1UWRpaGZGVVAtd1BEdFV1aUxRQXNqbF9tVjFmQU50cHhzUXJnTFM4Zm1QdHNtcTlNUDdmX0lxc0ROVlRxc0Z2SnpKaXVyYVdrTTEyWlpzMnh1TXZIVVp4SVo2Mk54YlBGVEllSVNOR3F4N2plRWlLVzRYamVlVGR4eUw4?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 13:17:27 GMT",
+    "author": "DW.com"
+  },
+  {
+    "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5",
+    "pubDate": "Sat, 12 Dec 2026 20:45:50 GMT",
+    "author": "France 24"
+  },
+  {
+    "title": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Ymg4Yk9qWk1RSXc2TEpIelM4N1YtcUVuZ0dhSE80THVOZi1pdmJBVDdvWU5OMHRYN1BJenMwdDU5TUxpS0lqc0RURzdWdS1CREtNV3dwNmtlbnB6MmFvaXhhWHc2YTZSbzBB?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "author": "Mediazona"
+  },
+  {
+    "title": "Putin gives no timeline for end of Ukraine war in marathon news conference - AFP.com",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVJLSjlkeDQ5YUUtY1JOSUsxQ2sycUczMUhseDNiRE92ZmM3bFlJRVI1T0l3YWNsOG0xQkJaWk9ENnNLWV81Ylc5ck8zNHIwMU9LWlpHY1N3aXhSTUNzdGduc1RIYWlPTXI4RWV6WnhkUTVoT2FQbFU0bHZRYy1HVEJmNlhMMFE2OVZOYm1KNTc?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 11:35:32 GMT",
+    "author": "AFP.com"
+  },
+  {
+    "title": "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWxBS0lSMHp3LVNHMEpYd2NhZ09BeVZTYzlDb2pxWWpPZ1YybFhvM1Uyc2ZveHExNEV5UTRtWnlVUDVLTnljOFRFMlJXM3Aya0hWWm1PMXNiUE40Ynd1UzdqSUxpSVZ1UURUZGdDTDN6QXZ2MUhXSFlGYWVjVEdLYlc4aDlyeUVncy01Y3JadHJaeF93bHU5YjVzWDRROTJ5bXRfRzhobzZtd3YtOG5SRG1DMzFnQlB6VldOcE5BQ0s?oc=5",
+    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "author": "Forbes"
+  },
+  {
+    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 19:16:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 14:09:07 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:55:05 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0JOa1N3OUcyOFFreDBhZ1ZSZGVLNEwxaXhZZWwtVmhLME1EZ0s1djlnNFc1b1QxR216dFR1V2RpdjRzSWl3Y2d0MG1tZTkxeXFTNmUtSmZxdjNrc3RnWnBPWkI2OVlOWktGN0hmOWJDNFBTNzRNYkdleGtFdU5jQklMQzQ5OGkxRlVHR1BpamJ1VDdiU2FJNdIBngFBVV95cUxPdjJoajBJVnNPZUR0TjZ5dTZKSFFtaGRVY0ZEVG12ZmpldXFOajNBNWRwbTFXWDhvejJfbXFnRnk4VU1xazVBRmVjdnBUZTdfd29ELXp3eHV0NG5xUkUza1hyOWFFakJqdXJvODBQb1F6b1lET3lpN3RyQWlpeWd2LUwyRjU1b2d3b25uT3pzM1FoUkJNSjFXZUNZd3RWQQ?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 03:58:14 GMT",
+    "author": "ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+    "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky - The Hill",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlpCbG5JMlVBTDlpLXRMd19WNXh2enRLUXZNUEZFQjN5ZHdONG5JanlRRzRUM094QlhHNEMyX1VRR25kUzQtT3drbUdkeXFXeGJSd1ZTbHVzSjhhWTlKUzRnc2NLSnRXQk9XRjNqMmU0UzU0anJQOS00RTA1ZmRqTTZOUTUzVExWRXBUUC1kSdIBlAFBVV95cUxQOU1EZHJlNGpDVEpqRkRpc25xQ0p5UmFKd0g3YlFKckJzdloycWxGME1vbE9laERoUU5wZEZGaFhZYlNFUHNCNmNvdVBnZHBTT2FWTXc2QXo2ODU4aUpSOVY1WThMY2YxUlcxeTNNMVNmZHVLYU9fSnlVSUNERU1wQ3hWdjlQNVpCZnN1OWlWQ3JFaWtJ?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 00:23:00 GMT",
+    "author": "The Hill"
+  },
+  {
+    "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 10:24:52 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJOa1dEZU5lSWxrOUQ2bGVWcGgteURtN2JJd1VIemZVVG9MYlZ0Q21mTW1Cd0hOTlhLME5ZZVFXek1SaUtLV0F1QU1vZEVxNk9wX053Y2luYU1QVXN4alFvQ3JBZjBQNXR1UTI1Q3JvRDUwZlI3aEU1SVUyMGkyVkxKcENNaE0?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 02:12:45 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Divisions over Ukraine overshadow Trump's G20 summit - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 02:02:13 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "'They treat us like dogs': Ukrainian POWs recount Russian captivity after historic prisoner exchange - The Kyiv Independent",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWV3UHNNWHJNLWlnS3BURlFTcXRkbG5OajFfMjd3emVibzhYX2NWWVowc3Axd1YwanQ4c1ZudmlWYVZYRFFaVHBjdlQyc2FBWG5VOGNBY0xqRzNLUmRWZi03S0hMQUVXZzNfOW53M0xnZUIyUWFLb0RQYWRKWi1yX3NPWVk4WUc5TTBnbS1nNU13azNmcXE0a1V5dXByMUJUaHZabV9ZSEItUGo2OXl0NlRSRkRKZU5ndmRjUXY1alBrelVU?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 22:53:09 GMT",
+    "author": "The Kyiv Independent"
+  },
+  {
+    "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUFUYm90bVR1bldSRmRTazJfSXhsUEhrX3ZvZVg2dExHMVZtOVBEZ0pYemJDcHdyR0UwYnY3R0pzSkk5bUE0Vll1Sm1zUmZNWnVLUE1tRFhJRUx1d09UQzYyc3VsdWRNbXctM1I4X0NnS2hfLUJfcS01T3NsWWNWV0d0V09vQmFDMU45U3pwR2otN0E3V2pYLXR2Y2xROUxFOVZ2anowdVA?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 12:04:02 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WHBOSExIYWszNUtsWlVpVHlvdU12VnAwVHpsWGpYZTZ1S2g5XzNrVEs2VEhzWV9UdTg?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 04:18:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "G20 updates: Russia-Ukraine war dominates first day; US, India sign deal - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2F1QXRLNC1CN1doX3RGaGJUaFVfM2dnd2FrNnFZYkplZ1E3NGNyeVpIRGRmZ2RCa2plcXQxajJnY0lvb2lPRmVMcEtYaXE3Z0JySEZaSEVaeTJPcFR2bXlOOFV2RXRnRWZ2aVNUM2VOSFFWcnMzcFhrMU5sTjliM2hYMXBQZ0tTSkxPTU9RYjJFYkR2Ynp6akoxRC02a2w1aTlFZjFsOUFWQkXSAbABQVVfeXFMTnBLTEZ2QkRlb2UwWGhvcWRfV2JfeE5Nb0FCbXJWeTZIOXJBUmtjMHFyVHkxbzBLZzN6WHhyZmhpVVhXLVVaM2V3WDNRRHRSMUhXR0RHOVZBSF9xVVI3bUxpWDI0SHNxeTZMVnVWUVpFdjVuN1ljTFF6MGVtdHhIT2JFUEhCZ29FdkVZTndxQkNPeWljSWxTeTgxbzcwZEk0ZjhSWUV6T0pDRllZM3hVMmk?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 19:34:47 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Russia accused of using AI to lure foreigners into Ukraine war - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaTV6UTdOSHVSU1R4N3IwWWc0bFVZYkdiNjFQNDdobE0zQ1lWRXdYRnVGazF6Q2VyMDdWNUc2X0ZXOUk0YndjaS05Wk5XbVFnQ2V3ZHZzSFI?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 18:09:42 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 13:45:14 GMT",
+    "author": "NBC News"
+  },
+  {
+    "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 07:06:33 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 01:57:00 GMT",
+    "author": "The Hill"
+  },
+  {
+    "title": "Russia and Ukraine conduct largest prisoner swap of war - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGVxcnZ2U2VoZzVrYWlLRW1GdnpNZ2RNTmhRU3lsMTI4TDdxLWxteE8xakQxNU1oZzRYaElOWFdoRkdFR1lIeFROeHJpOGRhenJ4MDV1cWFPS3FMeGFOZndtSzdjWFNPc2xra2d0aUl5aEE3d3R3NUNMSW9vY2lPZ3JLNXZmZFNqamUzLXpQVXJVd25hTU01OTdRdXhod9IBowFBVV95cUxNUzBHQWEzQXlLZG9TNThnbDRWUFNMOTNjbG5NX3JadXVzWE9vLXZDdUVQRE1yalNuVmdCczFfakVlc2tqcUtxRkUxSFlQTE9MVS1JR3hfVzB2ZnlNUTk3SXVhU3JYWDl0elBoUEdoSUJiMGlGd3BmVWVBTEJSOVhLaEpVaFBjUDRMbDNkb2hvWmU5cHVFT0NmRmRqWXFPcmVhYk04?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 16:33:17 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 00:57:29 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Zelensky ready to STEP DOWN if Russia AGREES to end Ukraine war! Robby Soave | RISING - The Hill",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbjVXU0NfejVDakpOQUxTVlJFLVV3Y0JscnhwdXRpTk5PYmdrRVhMb0w2QmJ3Mk50dnpIX1JtbUxjRWZvU1FsYWFJNTQzaGEwSDlKOVZVVzhxbXlEdXB3SFJ4MFVpVXUwZTZ1dnhXZ0JKZDRQYllObElyaWs5aTZnTVdXdDF0eVhqS0pRM19kV2RlbUNJODlsMlRFbi1uX3k3cjlvcTRHbzBSMjdxNjFnV2tRVG4yS1JBR3pGZ0h1RkxRakFNVXfSAcsBQVVfeXFMT2tiYWJCb2syT0RuZF9lLXY4LXpMVWI2NUI1Umt2Y1FBbkNRYVQ5LVI0R2dyc05tc2gwNDQ4X3k3LUgzWExjazNDeTZDcVlwSUFTdDJ2YmkwUElzcGtOMXp3clQ3am1UdEh0YlZLSjhfcmVBOVUtcnVuRTluWk9yb2xQajdBRHZBOS1kZzFFcy1WWEhvR2k0Szh5STh3cDVWUHBMZEtFYXktSE5QNkF3Sml5LWUxSG5BNnFWdDZXenU4M3JIMW1UbDZxeWM?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 15:55:00 GMT",
+    "author": "The Hill"
+  },
+  {
+    "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 18:29:50 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 10:07:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Opinion - Zelensky ready to step down if Russia agrees to end Ukraine war - Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjI2WExGei1zZDJRSDhVLU02aVdkR2d3eFRpY1NLcVVmUXVVQW5mblo5U1RUYVkwWGxKblhScERwam5RTmpPLWpfUllMWmlPY0Q2X0k5ai1IdGJUYXktZmpBeU5UYzRrSDZmaWRNelVjc0NxXzZ0NWhSWklIRmNRRU1OU2ZJbkJNVXQ5aGxZd08takk?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:36:49 GMT",
+    "author": "Yahoo"
+  },
+  {
+    "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F5WnhZNTgwZGN1YXNzRHkxZHVQOUU0aFJQR1BPYVJLT1lLZkZWdEVDUWlJNm1KUkJDd2pOdjN3cS1SakRtOXpDbFFDRGJMQWJyMS1rQnp0SGRhQWJtQkZldWdFNkF5Q0NwMGRPRmVCTTBQaW91c2VUbzNXbVNqbVJrZEc3T05ZVXFpTjRqdHlJY04wWGJUVmV2cDJtLW5PN3lrcTVnclVn?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 10:51:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUdtM0Y0VFc4N2V5ZC1OYTBxckJKUDJfd3UwVlpSeGtjR2xRQVZqLXNUZGRfUlkxalpGNy1wM2pMRnZMWjNXeXNWOFRYMzF2RWhaVVozTTAxVUo4TU1FdXFlS3p0bXpwNmx5eVVaUlU5OVY1QmpSalFGZ1diTVJfUzZwMF85eXFuWVRfMHYtbFl3aU5BNWt0ZUJwWUx5dmh5b3ZrTDRaaFQwYVBUS29BMFo5VWc?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 11:16:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 14:13:00 GMT",
+    "author": "CBS News"
+  },
+  {
+    "title": "Zelensky ready to step down if Russia agrees to end Ukraine war! Robby Soave | RISING - The Hill",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVFmX01oTktoYmZHb0ZrWndkWUV0dUw5NEZ6NUYtSEp2bWFIX0tfRVV1X2FLczhaNDk5MUM4ZjU0V05EVUVjU1duNXlhb1Q2YjNhUjNvenBrTnREQ1c5Mk04ek0zc25sLU00WmkybTk5OXFldTEtMFJLZjR3TWpFR1ZQV0EyTi1najYxQy1pY2k3Y2hOMW5qbVFSWllmeUt2WlpOV1lIVHI0VGxxNGMweE5pZUJQRVRLLWc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:56:00 GMT",
+    "author": "The Hill"
+  },
+  {
+    "title": "European Council Chief Says India Can Help Push Russia To End Ukraine War - NDTV",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSG5vV1oxTWhhM1FGTE9MTV84VDNuS05MY1ZGLTBkUVhONDBLRmtaMG9hMkEwNDN0WW5EMHlYUXQwNzFuaXNzSDNfS0FaTUQtLXFmRDBodzhpOFVCZkJtbzhFZDlnYW53NlpKc055c1NlSWpmN292Sk5sUUZQOUJMbGNoc2NWY3RzUGJvLTkyVFR6WWk2Qi1taGoxbnhqaFV3THBmS3pFZzZ5V3MzRzhOaXRTSWtmUdIBvgFBVV95cUxNYW8xa01zVkc1eHBWTktaWkhZNVNnV1UtbkN1RkRiMGpyX2xIQXRFdnFrNmR6ekFEYkd5aHdUb2xDOHhMNXdMUkE4NmEwOXNkMkZtdWE1VFFSaVZhSTJNV2c3MkFMM0RHSncyWUZBLW9yN0puQW5YNHlNZ3ZydzMzMk0wVWM3aTBHenBwQzk2UUxMQUhLdl9mVjhYV0k2TjEzLUJjU0xZMzFFRTBsS0tqcExLazhONHZXM1QyNktB?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 19:32:44 GMT",
+    "author": "NDTV"
+  },
+  {
+    "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWVUeXZLSlRVTnNEaWJUWDlVeEtodTVQTzRvZ2R3WmJmMUpYWEluaktycjNHR0ZzMC1DLUZnSnI4aGsyTXQxUU90WElxZUhqSG5DUEIxdkM2ZUlaVlBVZmMwaFRJNUhWTGRNX21JX2hnY2VnT3RBaGx6dGVjZ0ZndlpfSUh1bHUxeTdUdm5lSWtuX3JVRS1GanZTQ2p6TnBzRjI0eXFwWGNONDZRVXZ6WmZmcTc5M1lKbDlJ0gHAAUFVX3lxTFB4SGsxUTZ2MGU5NkdWSE9vREhhSXpJM3M3MjlxblpsYnNYVTlPazlQYU1PRUltVC1IVUVydXdIOUUtOUlXRWR3cmJ1U2JTUjBUNXl3TGVhWVppSUtvQ1hMeTVXWVNBaVE3Qi1hdTN4dmFtQjRlTndibVFnUWUwWVIyVmZrQktJXzdYeEpTWWpLUk1WNm91Rk1tZ3FVUkVaQjRtLU9jS3Z1T2J6dUVubWttdldycWd6RlhnMHo2aFE4OQ?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 04:31:58 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Russia agrees additional holiday pause in hostilities against Ukraine - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDhtRGRCdHAzT3NnWm1hQmp0OGU2VGlTSUFOM1BGcmpyQzRaRGRzZ05YTXBYV2UtZWJXWUdBOFhyOTZEd3pZX0ZwTXNzWE5LMVduMThRUmFHSWVTOFdpLVo2ZE1YOWRON3hxNFhUeXJJUktMb2UwYTFVdXY4QzNnR0syMUVEbmZRUjhOYW5VQlpGZDBPNUJ3eGtaTWpZVWtyT0NnOUlKS0ZkNXF0YmF4ONIBtgFBVV95cUxPZm9RNm96UFptY09UYTJYM0V3RWc4VGREUXBOOHlhekNjTkMtR1dtXzZZa2ZWWWV4UXlkbTRuWENtX0trLWVZQkRBYTVpcE1XaTlnY3owcWlaRTZkal9XY0Y4Q1dVQWVEczZHZlo4S2RENWpMQjROUFpHWUdzWGRIWmxJT21aV0V6X1FXMzl3VUVXc0lOb2dTV25NanpKTW1ZdkVvMVVnQzVyb2syWmdPNTRhMDU1dw?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 15:37:30 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Russia-Ukraine War: Flamingo Missiles Strike Russian Plant 2,185 Km Away - NDTV",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbThHcXdWVWJPVkEtYy0yZHRkaDdSeTdFMGVGZVpKdWxGdU5LWDdDaFpOSW1uX1dxOHFqSlZhaVZZelZHMDd1cmxLdEN2THhmbEJTTTItUkpKUl9SWWxualV6VnFFSHo2QlNIUWlHNzNIaENCTGFnTnU3ZjNzWENzSEVuRVdBMlBuSlkyajZERHpwdlk4MUVrN3J5RGtVT0FtRC1nU25SdkVKR1AyQjZaZ0530gG6AUFVX3lxTFBNUXNLSE9xTnZELThKRjEwOS1IVEdCSXg2WlJDb001dmV2NjZ6cGkyYmE2NTV1cGZ6bTZ2OEl3cS1HZXlEWDNQNDc1WGFMV0E3cDB2WGhtRGN4WEZFT0pVQVNyNUI3OGhQeEdzRDJyYnRwalNKNGNhaWlHdXg2ZHdHM2lLSFc3dzcwVExzcjN6aXVxUHI3YXNPd09uWm5uZi03MTZDcXpqXzk1ZndhM3ZwWFIxbDhTQTFoQQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 04:35:49 GMT",
+    "author": "NDTV"
+  },
+  {
+    "title": "Russia and Ukraine to exchange record 3,400 prisoners over two days - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR6YmZibHBySEVsV1ZWSmJiTXRKckIxSDgwaFVMU1VuOHBlbElxY0VsS2pUY3RTRll3ZTFFb3BZdWxkTmZNU1FWMmdpamI1cE9LazdXT09DMlptMURzbWJCUm1EWTlDYTlQX09XQUpiQWptNUZWZkR6Ni1tenhXVVF6cGw?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 13:29:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Ukraine war live: Kyiv says nuclear material found in Russian missile debris - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWtDejh6RDlUQ2pDelhrMWZEbTBiVWFTRjVOWGh6NnNrSU5wNV9WS1ZMcW9mTHh0Q19nUVZYZjRQS2xkYl9ZZVItb2ZQd3R1eWI3T2ZWSlktMTdHdllDYjZVWkpJdTRkamFIREg2MEpkTFJWXzJ6WWxpcWZ2QWREYktXWmJ6NFBweHR3NGRHQl9RYWtyMnNscDFjQTlvclhibzZ2aVlzal9nOVp5RW41RUhlUFpvYkxQX2c?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:09:44 GMT",
+    "author": "The Independent"
+  },
+  {
+    "title": "Ukraine war latest: Zelenskyy says he's ready to step aside as leader if Russia stops war - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 21:07:30 GMT",
+    "author": "Sky News"
+  },
+  {
+    "title": "Ukraine live: Trump defends Putin at G20 and says ‘it takes two to tango’ - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWgtVlZsemFfSmZsTDJDQjNXamcwQlVLQ3Z2WHV1OE5icWNVRi14ZzlmQU1hdFNTbjVaajlfTTJMYW01SFJxY2pPZGNGNElydml0Uk5mcXZmYVZGeE4wYy1Qb2YwYUU2d0xTWUFSam1WZVNmY1o1bmQ4Y3dfbXpjenJUcHFZbHN0b0VCdHJBWG50bW5oLVE1MkRhcVlReElDWHNZOVNtVktQczBNczdvbHRSX2tNYVlybkVv?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 04:56:04 GMT",
+    "author": "The Independent"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 11, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1Fxdm15WGRvbzlQTkYwT28yR2lvZVJ4RkwyX0c2b29hSHNxU0FOVWFTVTN5ZXc1WHp3MWRFQkxZV19naXJCNHhCM2Nqa182XzBnTWp1U0M3ZFQzY1JIcTJhalhjdkQ0dWs1SHl1UlFaZ3pEVG9jcHE1YW8zNzh2OG5qMW9SMkFwV0tvRW9BQWdOelNuZnZYRlFVdzkxalgzcV9pSGo0dzZySk5r?oc=5",
+    "pubDate": "Sat, 12 Dec 2026 02:09:13 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 00:28:21 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Russian Blood and Treasure: The Ballooning Costs of Putin’s War - CSIS | Center for Strategic and International Studies",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFg3cWVmQ3FHN2dxUVVya21XY3lWbDkxZ1pkcVFSZVc3VnhyelVJODd5X01iaGx1Ulljd1pPcXFmdmQ5cHZPQWd1UmxUeVp6cTM1SUFkbklLZm90Zmtfb0Z1Y1QyYXp3YzN0M3QwMXNzanJfNC1KNFJzVUgxUW9sQ3A3enB3WWFwM3VCUw?oc=5",
+    "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+    "author": "CSIS | Center for Strategic and International Studies"
+  },
+  {
+    "title": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does - The Atlantic",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaENSQzU4bnpMRHVRSW1iV0VUck05N0hneE1SVG1UX0pkWjVzU2g4TlFXMGNidVI4MDFQN2h2dVI3c243VGdBM25lcGFNSC16eE02eHo2VkN1UWEzTVo2ZGdocGlVNFJBSEx1N05oZlpmYlh3MEIxX1hNWDVsV0JOZEVZQnRJa0VWV0R4aHpndw?oc=5",
+    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "author": "The Atlantic"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 12, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFNfSFh1QllHRnIxUVloaTZmUTRoTUNkc1NUQmJxN29HSDNkUG5QVFRDM0NNZHUwbjRRTHRCTEF3c0RnOS1ESEpFQ05IQWdobXRIQ3FJbEo1R0ljeEh2dkdWWkNUN2pYSXNUbzJvcUpmVDJwc0JLalNjc01zWHJQeEdESUZIUHpfOGt5ZS1TbzJNcU8xWHBZZ20tRkFwU0RVMW5WdTVIZ1pncWxN?oc=5",
+    "pubDate": "Sun, 13 Dec 2026 00:14:51 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEJPaXd3SE9pYWJndGliVkZ5ZFRGeEpVV1BTeE1wdTVodzVDYVZjeGZXZDU4ckpyVXowbnNqOFVCOWFTVnJnOEpvaHJ2dldTNkpLdzA5OGZtZjNqRW5oWG9Nb0Z4OW1QRHRFWlByeUlRSDFKVUJKcGpRdEFhX3BMU21ULXJYaGJs?oc=5",
+    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 10, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczA1M1NzNy1ONEMzY3VNMkZjbjk0X3NXVTVGSXFqV29ONEdGT3NBWTFySXBxNXg1SEhONDFpWHplT2NPVl9CbWpWWmplYUsyTzlpeF9PRGF2d1dCX3BPR3dwUVhLNWdBRDlCXzVDaU5uZVFId1N4OTEzWm1GeVBIbWxBd3gyaVFWUGNBWnlFQkxMbVBjYVBYRXdCVEwzdjFLS0pKZkNGSDlvWHVQ?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 04:51:12 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Over 700,000 Russian Soldiers Have Died in Ukraine, Analysis Indicates - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGtaSVAtSnh5RTRGUmp6ZW5BbUhiZFlPTnloTlB0MHpsaFRsWmJkQTB4czRDWUl6OEdfcXZmUVNITFY1ZjFSOHoyLW94VHFxZm9SLTRJZHUtM0hZNmMyX3JMSVBCUk5VV3hzU211VVpUb1lBcENuWGtTZm05TG00bDFCSGM?oc=5",
+    "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "author": "WSJ"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 9, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1dLY0J0WXdlM0x3eUZzTFQ4Y3QyM04yWEd4T2FyWHFLaFZZcVBzTUhnb1dsNHBhTXd4LWF1M3FQTVNlRzVGR3hGdnNJZkhDT19LQ0NzM1F5MmVESzZQdUxZZ29KY25PX2xfTTZGVFNoeG1aRGNZX19IX3FsaGZPMUtWR210REdFeFcyMWNlTWh0d3hIQTZ3SElWLWtXdWVyak01UW5XMWQ5Qk0?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
+    "pubDate": "Sat, 12 Dec 2026 20:18:37 GMT",
+    "author": "CBS News"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 6, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFNnWmMxWWk4bHdJaFJRRHdWYmVVVHd5Wnc5MDNTa0ZGVDhyMDVGOEhhbGE4Ql9zUUk0dUhMX3dSdkY1OW1kUUI3RUUxMWU4WXRVNWU3TmVTbEJoRkQweWZZX1ZhX0F3VldRM2Ftc29vU1RGRTItSXE0dGx3TVFUN29SSktRZWVvVkZfOG5oTmVTcTQwRE9FU21hQUhjWE5fN1EzZnZENkotZ0E?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 09:57:42 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan. - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldIU3UyV1lQcFNiTHFaOXRFd3F6RlZzWThLZUh1ZHhHb0xROU1lZ3BnaXUtVDNiaUQ4WVpYZVdCcVB6Vi1aUzFLZldnbUZaN2RGbFhmTFFKekRxRGJTcEJVYjhodm83Q3RxczZ6YzZ3bjlSZVNmQWNZRmpfdEZHejVoakJmTXNMbHFKak1MaWo5MUlO?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 13:44:50 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Russia-Ukraine talks turn to post-war security but end without breakthrough - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtdDJ1amh3VkZuY1d4SEV0amx1RWU5Q3FYa0R0VDBxNU5vcTFtOUVzajh0U2dhUzVxeWpUQkNWX0FPM1NHMmpqQ0dUblA4UjBuYXVWaWwwQmkzekE?oc=5",
+    "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3UxR3ByNVNjaVFFQ09qaHJyWFg1MDJQZjB4cTFjZXZna3RWV3hlcmVTbk5DaVpjTDZxc0NmLTdFX1VRbWtiLVJVWVZZMTdHdWlkYWFDa1BlUWI2QXRCaHBacjhlZno2SFI2NENQTlZIRnNVeHpvZzBFQXo2VlE4djVwNDlkMVFtQS1UWXpmcXBoZTNIeGdKMg?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 19:37:14 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1ZIZU0yNjFSRnpoU2JvcGdDcHRYV19vVHVhOEdYTlkzT0xvZi1fTHpxLUNFcGlRMHREdTUtSndsQmFLRUFHc3UzRWNvZnZWckJGMzZZU2RxV01xLVE3eWYzbGJkYno5LUtSYm5xME1MVFRueGtkVV9RaV9neHZ0RkhQYmdldXIxSXhQV0JrWnVzR3JqbjJ5SmhHaXJTajl4THhkVWdSM1p6WG5sODFYSXVNLWRnM1U4bkktMmRQR2xDYmNzUmpoUjJkVnJwQ3JCOGpF?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 00:38:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Kushner says ‘considerable’ work left to end Ukraine war - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGk2ODl4em9MUkc0ZmtfY2NVdE1oVFJUYVBIN3BOV2xGcGI0bEc0eWtZenp4enJROXludERsT1VDejZzeWFlM185aGppcWt0REFTRzVvUk9fRFdDWFlyNDJOc1ZLT2ZncFhncVEyZjdKUy1McmNELUZfYTdjUGlfMFpaVFJJOVk0ZkRVd2xnS0JEMlBNYlZ3M3pTSU7SAaIBQVVfeXFMT09PNU5QaXQxV04yME5xdFBqTHd6ZjlLUjhYazV2R2FoMGZaNU9naDU3V0k5WDRmSldNQTczQXdLZmhPT3Z4aklxZjJFRS1Qbk9uZmxxRTZSU3VOTzhlQ2lhc2h4dzRoTUZVMU5sbV9kejZnY29HNi1HeUlrYzQ3azA0SEE1VFVrU3ZiTmt4UzRjRWQtbGF4RkJ4UHpyMnIzTlJ3?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 19:40:37 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "What’s behind growing US-Ukraine tensions? - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlNJTVY3dWhtM1VaMm5TOE8yQU4wWFVpQVhpWm15QnFObVlOcGNmVTQ2RW1SajVHMXE1bjh1dHJYUnlsMkdZRmt2RGhuNDA5cUhTZjhSQkRrcVlETFpNMkVQaGxoQUtZVThISXJBV0NwU3ZOTkxyOGlBZGc5T0dzMnVlMVpXbXJVd1HSAY8BQVVfeXFMTy10SG1MUzlxbXByTW12UEtIZkZ3YjNyU2ljWnFuRGg5TGE0ejVYS051OVNmOWdWTUFBaUFpM3FwbF9qd3hpZUVNalpLa1QyclRaOHZrVnJUTklTeVp0cnhqM2VrTXdvWVVJbjRNVHVlS1hXZFE2OFdxcTF2cGMwYnhaZ1NEVUJUMEw5QjJjS3M?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 13:49:07 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
+    "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+    "author": "CBS News"
+  },
+  {
+    "title": "Russian Offensive Campaign Assessment, December 7, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1Z4Z1JOcThwa3pGZlpRcG1UcDBiNE9VSlVwZFVocW9tM1RDVGloWEdKeFZ6NHZtYUxQa3pCZG9KSlM5bS1NMU1HaWRwYzJIdlNQTjliUkdSeGlWYUJYUkllVG96bkd3SzlPMWRMaGktaHp0VGhzbTg2NGhBbTFOODVrVUFuX1p2dzhlMkhuVEtLZ3VMLWlMVlpRRVY1dlFPZW1wNUlfLTdRSTg?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+    "pubDate": "Sun, 13 Dec 2026 04:19:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 04:19:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "author": "AP News"
+  },
+  {
+    "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 14:30:06 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 05:29:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
+    "pubDate": "Sat, 12 Dec 2026 12:17:15 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa19DTVFQczFHS3ZiVTF3SkxLa214ZW5pYkdkZGMtM2daT0VnX3gtMC15bXdVeUFmNjU5R1FFelNwa0o1UFF3cXBING1EM1pmTWN4cW10enhac1JsQ01hMDRzb1VMNDNmcm1pcDR0MUl1cFdiZkVVZUFacm1TTjF0WHNJa3BzYVNrQ2c1UXpXTWQyZDBSOHdwdlJFZ3FweDJWSlB3Y3pCQklzaDB1bFN3bkJmZkFqWVphQnc?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 14:29:00 GMT",
+    "author": "The Guardian"
+  },
+  {
+    "title": "Commission adopted guidelines implementing the visa ban on combatants in Russia's war of aggression against Ukraine - Migration and Home Affairs",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXhsSERYbHF5OERJMzlvNFdKWGN5Rk5ZbWxaaUVIdTI3X2NhSVhXTG4xbWQzOElXb0Rta1RxVXRtOXpQTnYxN1dQeFFobjk4cWFsMHZtVlNwWWNJeHJVMWVPcU93b2xiY25sck9YNEl4UUItTEthbXdfVEw3TmRxZUhzME90dVVKakllYk9ubjhzS3ByekFqVnQtc0ZDYW53RHNkcHlZQ3RlaFFPM1NKSEFNWVlPZ1k0WHVVVHNheTlldXRPdm9iRG93YzAtRlJ2T1RqNzhvZGhxR3U3Mzlr?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:39:24 GMT",
+    "author": "Migration and Home Affairs"
+  },
+  {
+    "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 17:17:02 GMT",
+    "pubDate": "Thu, 17 Dec 2026 20:01:35 GMT",
     "author": "Reuters"
   },
   {
     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - UN News",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 16:06:02 GMT",
+    "pubDate": "Thu, 17 Dec 2026 14:45:00 GMT",
     "author": "UN News"
   },
   {
-    "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:39:15 GMT",
-    "author": "Bloomberg"
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 16:04:38 GMT",
+    "author": "CNBC"
   },
   {
-    "title": "BBC Middle East review: Voters should not pay to listen to genocide propaganda - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZm0wS3p6N29BMHFEdnRpUTBPZVFmTUVneDd5Yzg3c2ZCeFZMTm52cDRQVXViVmxsM0VmZ19jWG9pRWlBb2M3UnNvQTh0QnJhNWowdUE1OGhnaFBrOURTa2VhQXBKdkpUYmNzTmdzMkVaRUh4TE5QZHJOX1oxS3Fxb1dkWlFMbDJSLVVjYWt2amRmSEd3dS1qUUFvOVFtbmxycUwxR1Q4Wlg?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:38:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Remarks at UNSC Briefing and Consultations on the Situation in the Middle East - United States Mission to the United Nations (.gov)",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFdvWmsxeEJ3NHoyTDNhOGZCcVFJeXR3dkxoUXM0TUZXSmVrLUhNWmNzSURhOTVpcVJOS2FwS0RwdVI3YnZPa2ZEbEJOSkkyQ2x2aFZyWk9HVWVGLXp6S29WTXYtX3ZjVUJpR2dKWGwzMTVJcW5Mam5fY0ZTZ1dIOXVTbUVxY0kxMWNXY1Y1aW5MZERSSUZUODF1T2l0UFNBSXN4aHhubHN4dw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:06:13 GMT",
+    "author": "United States Mission to the United Nations (.gov)"
   },
   {
     "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment - Breaking Defense",
@@ -30,10 +666,28 @@
     "author": "Breaking Defense"
   },
   {
-    "title": "Amnesty International briefing to the UN Security Council on the situation in Gaza - Amnesty International",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHVHal9UR2FONnB4dkFNZ21La1ZCdTRQUTRsMWZodTlBUkJjTV9CTzF6MEpSakxVeDBMTGk0cWJ5MkVzR1lhZ0FjTF9sVml5MXNwRS0tbFNNanRibU5iQWE4R1FGVk4yYWdtbHlUeGdmYzlHQ2tWblB5N3owWDE0V000aW1pbC10aGR2TzFXZC0zUXI0aFRPTnlfMDRqY1pfZ1c2NWxJb0pyamV1Z3U2UW1IemYyQUl6WWdWNlA0cGhYQ2hHTW5yR0FR?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 17:01:17 GMT",
-    "author": "Amnesty International"
+    "title": "China sought safe transit for Red Sea oil shipments from Houthis: Report - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3UwWFRDQW9yQjVOMVJLQU1WRDEzNlBmYzVYV1lvTWdrb05INmdWejVOT3BwLS05SUMxNUdZM2lKc2l3NUxvTTZldXVtNFc2OHpFbExxUmE4aDQzX3JTQ3EwUko5eFg2SVZlb2dfbGozcU9JNjQ3b3lhRVdqQzltVEFWaEhDRHlRYlhpX0tSVURBWlduRWxjVlhBWHc0QQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:37:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "NBA Says It Plans to Play in Middle East Again Next Year - Front Office Sports",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXVEZFc5YWxUQm5LSEhYdzkxNzBNSmNhcFdtQ0dWWUZCWDVoZXNBVFdEeXBRNG5lZmdjU20xOW12Ym43bGhWVDg4X3NWOGtDb2x5WlBzM3poZlVfNDQzR0dRdzg5ZkNOeHIwdmw0VjhYcDBLRC1YNW52WEprWC1aSkp4bVNVZWFrM0NMVFFJMFZGVmdLTkR3b05kMA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:38:38 GMT",
+    "author": "Front Office Sports"
+  },
+  {
+    "title": "The Middle East’s hidden cancer epidemic is a gendered crisis - Atlantic Council",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORF82a3p5T3pnRzYzVkR0SVpDWTRVTjJjdC02OW5RQU9QUmZWTW9LZkllUGp6YWRUZnRSWDVkZW52dG1xSi1MeG8yMkUtcFh2MWdPcEp0YkFGNmlNSlJ5eGRvNkFKd1d1cUxlTkFBN2V6VnNuR0hwZVFmX3pNZ1VQN2s0T3BrbkJHd0txMDVVZllQU0QyQlpBeElZbVhfbG1NNHMzcFpXUE9CZm9HeWow?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:05:00 GMT",
+    "author": "Atlantic Council"
+  },
+  {
+    "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:39:15 GMT",
+    "author": "Bloomberg.com"
   },
   {
     "title": "Iran's unfinished war leaves Middle East bracing for pivotal 2027 - upi",
@@ -50,50 +704,26 @@
   {
     "title": "Middle East on Edge: Israel-Syria Crisis Erupts, Iran Raises Stakes, Trump Pushes for Peace - CBN.com",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODBYZlhYRnhjcEoyMjVLZ3BUdmQxbk93WFlBaDdUdF9pZHZjeUFySC01T0R6RTdZNUN1TVpSRGN4enpOeFRGR2ZLb1NtbEtTRDl1b2pZOWJWSXJIMk93X0I3ZzM3QnV1WjZFbzJVbHA4N1hIYllXWEFZeDl3eVBNVE9pUTBXT0w3VXctV3UtNDRGV2NVZmwwUnI3ckxZNF9oM01Rak5VcEY3d1Nsc3c?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:45:30 GMT",
+    "pubDate": "Thu, 17 Dec 2026 10:09:35 GMT",
     "author": "CBN.com"
   },
   {
-    "title": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows - WSJ",
+    "title": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:14:00 GMT",
+    "pubDate": "Thu, 17 Dec 2026 17:59:00 GMT",
     "author": "WSJ"
   },
   {
-    "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 16:04:38 GMT",
-    "author": "CNBC"
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - Global Issues.org",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvTW9vaU54SEltbWxURWN0Wmo4YTlaRkl6TndvUUVIMXNrQ21Vb2dYNzNlWnh1eGduVjNaaVRMLU9ZUG1DR3RNcy1pcEpmVFppTjA4WmoxWFZ1NmI2ZlFJ0gFkQVVfeXFMTWVjNWx1eXJfaVNtV3p3OE5LTXlkM3VKYlJsclM5VXg1cUs2dUF3dWU5N3hPTUw2bldrMXpZdHVzVFc3OEFZeU15bzZJOGdON0lDY2NwbzFYY2dGTkJxdG9iUjR5Wg?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:32:44 GMT",
+    "author": "Global Issues.org"
   },
   {
-    "title": "How Israel’s Minority Governments Shaped the Middle East - Middle East Forum",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHUyc09UMEdOM2tnS0xzVFJrcmNEYTNvbFl3anpTY0RaS002bkdiQVFHNzNXWHdRcHBqSzhPVnpuek1YWjBmcTVzNkdOdUJzbkVSZDYyTG1JWG5sMzVGd1VLVll3V0QzZEJ3WUF5cXRmNDhTWTRMaTk2bmE3X2FwWFduSUJZRlptek8wdFhjOUJHNE03eGxv?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:02:47 GMT",
-    "author": "Middle East Forum"
-  },
-  {
-    "title": "Iran Update, December 16, 2026 - Institute for the Study of War",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd05mMmpBeWpuS212SHJRT0paY21xVGtLT0pNMzhBNFRWdmVQQjAxQzJrdlFlMU0tdktZdVEwbWowUlpGSDV6dGt3dThOc3RUR2JEWGo3UW9NcS04bWhaWFl6cEhibmppbnFhYkItQ0dzQ2ZzT3ZnVjk4WXJETUR5WHM4NEZ6Zw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 01:25:35 GMT",
-    "author": "Institute for the Study of War"
-  },
-  {
-    "title": "Flurry of attacks may mark record day in Middle East conflict - Seatrade Maritime News",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR096NzBMdlFXTXhiUTA3MkVVNDNmV1g4NU5rX3FrMnBEckwxSDg3UUdBY2V1SnJhVzZOMUY5X2NLMjhqS0o2ZjNmd25uMHNQcERLb2JMbDZmZExxVURHMWNMX2FSbTJmUk9Tb1VnUUZlT2ZKdGN3WlZxUjJTRFVmYWlqZTA3YkRwOVlUTWpKbGhadGoxNUY0Vkg3YTBMem5vTTg3YVJWVQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:49:31 GMT",
-    "author": "Seatrade Maritime News"
-  },
-  {
-    "title": "From French Unrest to Middle East Business Ties, Herzog’s Global Jewish Council Moves Into Its Next Phase - The Media Line",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFhuZXAtNWVvZkw1NDlFZHE1Rm02SVFweFNELThBWWYteU1rSktvSmJIYVRybjBxNGdzVV94TmhldFE5czZfVFlHMzFIZ2p1eXNIM2g2a3RrQk44ZTNkbVZjZmRGMUd3UVRRY3I0Z1d5OV9wN1dhRnYzQ19CWUc0NlFhXzZwRDMxaXJYbzFqcWJNd2FBMThldkI2RGNNRWF4enQwWENoSzcwWGtWZkVGeEc4S0E4N0I1ZVBoX042eEhzNHhXUzJpbE44NDRIOU5lUkFWYUNHcVM?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:26:38 GMT",
-    "author": "The Media Line"
-  },
-  {
-    "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:28:29 GMT",
-    "author": "Reuters"
+    "title": "U.S. Army Soldiers Conduct Operations in the Middle East [Image 1 of 3] - DVIDS",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR25pdFotMGNZQVJPUDNfNDVNS3hfVDYxZUpYTW8yVldCekxYekNDUW56dlQwR3JoTzV1NElDeTd6N1BsS1JCWnhqMUdnVjhNdDJDdWpFUmstajhwYTMydnFXak9fdXNiSVZNT3p1dEtOYWhPRFEyeU42dTJvcTRFNGdMS0JJbDhlS3NhUjNOMnc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:51:00 GMT",
+    "author": "DVIDS"
   },
   {
     "title": "Remarks by the Assistant Secretary-General at the Security Council on the Middle East [as delivered] - DPPA",
@@ -102,9 +732,57 @@
     "author": "DPPA"
   },
   {
+    "title": "BBC Middle East review: Voters should not pay to listen to genocide propaganda - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZm0wS3p6N29BMHFEdnRpUTBPZVFmTUVneDd5Yzg3c2ZCeFZMTm52cDRQVXViVmxsM0VmZ19jWG9pRWlBb2M3UnNvQTh0QnJhNWowdUE1OGhnaFBrOURTa2VhQXBKdkpUYmNzTmdzMkVaRUh4TE5QZHJOX1oxS3Fxb1dkWlFMbDJSLVVjYWt2amRmSEd3dS1qUUFvOVFtbmxycUwxR1Q4Wlg?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:38:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:40:11 GMT",
+    "author": "Reuters"
+  },
+  {
+    "title": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU92NWh1M3RPcmpRMk91QUdHZnh2S1NqQ0RyNXBsTE5sN1ZNNmV5Q2tiWF9ad3dhNndWNXFBNUM0OE82M1dRNld0aF9uUUZYekR0V2U0M0NBVUF5VUtVRTJVR2N1VnRzakl0b3N4RVZFbGVjSXhUR1h0MzhISWRHOEFjczVSWnVUeDRFUHVySE5waUJZbUlMa3FVSkxIYnp0X2NOQTQwQ2tPbE91OUU4?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:01:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:25:18 GMT",
+    "author": "Reuters"
+  },
+  {
     "title": "Iran warns retaliation could extend beyond Middle East as it unveils AI combat drone - Middle East Eye",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3J2MVEzZ1hkSVVKc3BmZ1ltbkxNOGFQbnZ4ekU5UmpoOU90ZG1vYUxrSUdUMDFKRm1fNmFpWDEwalY4RDdRWEFXNlgwLTVsUDBDc2NYNFNUSkV4d2pvcFJiV25JQW5IV3M1dHVPbE5iRzVudjFVenlyUHhGdEdEZU0yM1RTZWtqTllRcGFKNjNDeGlRRmV0SEtuQ3JwLUlDN0J5M1NrVmRmV0ZmWHEwelRKSWFOOHZ1eVZBb1hmRTl3TEE?oc=5",
     "pubDate": "Thu, 17 Dec 2026 15:42:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "Iran Update, December 16, 2026 - Institute for the Study of War",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd05mMmpBeWpuS212SHJRT0paY21xVGtLT0pNMzhBNFRWdmVQQjAxQzJrdlFlMU0tdktZdVEwbWowUlpGSDV6dGt3dThOc3RUR2JEWGo3UW9NcS04bWhaWFl6cEhibmppbnFhYkItQ0dzQ2ZzT3ZnVjk4WXJETUR5WHM4NEZ6Zw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 01:25:35 GMT",
+    "author": "Institute for the Study of War"
+  },
+  {
+    "title": "Israeli defense minister, US CENTCOM chief discuss Iran, Gaza peace plan - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPektRNUJySVpBNXVBZGs5U19GV3Z2Sjl3c00ySV83dHNaVEN2U29CTlhLYTNQU0JvWUwtSlkyTE5leGdyRl9iNGVLOVFXdjlhNXE1RUVHNWdTc1pUMDAyTzZFcUkwaGk1VXlzZXB2NDZfcWViRTEyZEIxbVBWOGdSMzFPMWtaNWxnN3pVaDBDSHpJS3Z4eHBHei1ZSUNNc0VFLUtVbEIxVjBUbzUwYUdrWXA4NC3SAboBQVVfeXFMTlI0S1NRS0QwUGtXWnpLTnRiWEhvVEJRdWFGdlBBb2NWRDV1THFEa2gzYzE0N1EtUlQ5OU1TWVNjNTdTRDV0UFpFRDNpYjVKUE5fRVF1MUVvdTIydGV1VXdNSzNOWVl3ajVNVXBBVVpjaHpNV0lyUjV1aGVqdklGU1ZUdS1lSW42TGRveGctS0dndDI2VkYtUVFDZXpvX3pYSGJiSU9MV01SNnoyM2pYNGNTS21Bby1GdVB3?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:08:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "UKMTO reports multiple unknown projectile debris at UAE’s Fujairah anchorage - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGVrb2JETmo1R2NmY0tEWHlYU3gxak5mcXFabS13dVREeWNDY2VsbUh5Z2FNNDFYS0oxenVlU2toUGx5WEtRSjk4WHVTNnRfMGJGekd3WWYwNUhUbHJkVGpnUVJqeEhjd0xUZXNrWnBVSzktWHBFVHNTVXhzeEFqWUQwU29ObXNNZ2dTTmtaMjhnX2R2ZkpNTngwOW1rNkpEN1dQQl9OMkhRNnEtRTdSTlhtT0xwX1FTTDN0blRUR2tLSWJkOVd4ag?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:40:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "UN chief 'strongly condemns' killing of peacekeepers in Syria - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOW9xM0tGbzB3OFQ0VXVvQVZhUmtBMmc1dTIzYTFfdzFLUGFIWFJyY2FBUkYwdmlhZkItSGFJTzR5QzBmVTBVbXMtd1E4OXdjMmR3OU5oTVFnZGFOZjZiNXhjcjlYWXJVQnlSRmdHOXBFalhCQ0NEamFCdmRNMGhpOUZCNTQ1MnE0NnJERXJhU2dCcjQwV19GYzdKaHI1aEQ2U1dwcGhXWlZ4bFZ0QnEw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:31:00 GMT",
     "author": "Middle East Eye"
   },
   {
@@ -114,10 +792,28 @@
     "author": "CNBC"
   },
   {
-    "title": "India widens oil supplier base to over 40 countries as Hormuz crisis exposes energy vulnerability - DW.com",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmp2blduMHlBUXgxNlFUZXpESmNMY0czWmpfaDlVM3RfRXdzdHFpVndlWDExTWtqQWFVVWtUamYzZ2ozWC1zMTEzNDA1WE5hT2VFTTNuVzZncGNVYnM3cHpYN2ZzbVFaYk5mWjREMmN2cWktckI5VjlZVDVtTGQ4eGZKMVN2SlRIektiTFppQ3pJQXRsb1dLNnRTVWZtR3fSAZ8BQVVfeXFMUGFoQ2hmUlBSRHZBRDlna3hjS25GeFZpYW9kXzFOMEZ1a1YzSF9hcUNYSEVvT0JCUWhxWndUVEpFSjdUQTZvbnlhb1hTYUtXWEVHUzZyYUU0V3RsV1V6XzVGTlBwSzl3WHJHb1JleHFWRVVLLWF6dEdxaFgyVERCbW1NNExFVmtjUlBELVV2WmFjdmxKVU9ueDYwNW9ab1Mw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:30:01 GMT",
-    "author": "DW.com"
+    "title": "Iran moves all university classes online amid energy shortages - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3VEakdyaGowY2ctSWpkTDItY0NYQmhUWXJ2OVlpR2JtckRuMmFXYjl5NzhRXzhyUWp5Nm1zbGQwaVY0WWkyYWpONTVQdGNDM3k1TTZPMll1NFJBbXp2bGxzdnY0YnZMdkpKa3pPaUI1TFI1UDE0UmlXRGYxcWJzM2RNSHo3bmlVNHV4d0pLNlY3MEQ0MXRzQUxHTFJlcGVudFBMejNBUEpsNHR3N0RKUGx5bHZRRkNnS1Vv?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:21:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "Iran says there is no serious negotiation process with US underway - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHM0eGIybkFMbUpDTDU4RTkxTG1jei1FRVpwcUw0VzFPM0lqSXpQa0hoaDRNREcxYzcyYmYtS2JpbFJHSmpnUGxvUmU0SkI5cThMaWpuTmlMcC1FczhremxkQTg0V2JCZlVSLWl3LXZtQVlUYlpGaldOMkRabnhFc1BISV9xazFGRzdFNWlwbEQtSENOeEtJYS1UZjJpNWhsajFkdGc4WGdKWVhuZ3djay1UYS1LQQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:46:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "From French Unrest to Middle East Business Ties, Herzog’s Global Jewish Council Moves Into Its Next Phase - The Media Line",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFhuZXAtNWVvZkw1NDlFZHE1Rm02SVFweFNELThBWWYteU1rSktvSmJIYVRybjBxNGdzVV94TmhldFE5czZfVFlHMzFIZ2p1eXNIM2g2a3RrQk44ZTNkbVZjZmRGMUd3UVRRY3I0Z1d5OV9wN1dhRnYzQ19CWUc0NlFhXzZwRDMxaXJYbzFqcWJNd2FBMThldkI2RGNNRWF4enQwWENoSzcwWGtWZkVGeEc4S0E4N0I1ZVBoX042eEhzNHhXUzJpbE44NDRIOU5lUkFWYUNHcVM?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:26:38 GMT",
+    "author": "The Media Line"
+  },
+  {
+    "title": "Israel, UAE agree to work toward reviving regional cooperation forums - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVRqeWdEa0FWVkhfUzJrdk1oREhzdVBoOEhjTUVBQ2x6cWQ1LW5BdC1xVXFDVEZlVUFwSXVEYVNjT1d2RnkzbDkzTy1vZE15Zjc0N256TkUxczkwamtOYkJ0RXR2ZmQ4UmhjRlpoRmFSTERMOWhHdkFqdDFSc0lnVkhYcmVHc0FLWFVJdEZBZTkzd1BfVHRwYVMxSVdTSEdzTmFRU3RmQW9fV3RwZV9SZE13?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:06:00 GMT",
+    "author": "Middle East Monitor"
   },
   {
     "title": "Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region - ReliefWeb",
@@ -126,52 +822,124 @@
     "author": "ReliefWeb"
   },
   {
-    "title": "Why Hollywood is turning to the Middle East - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjlCWEpEYTBpcy1HZEw3eVFBVFBqMFp0Uk5oajh2OHRCdHUyRG1sNUMtdk5FU2RaSS1tQ1NIMlJjd1NkNEliSE9fWVBGQmlnTmUzZ19rS2VJRmZWdWZNcm82QlBKckZheHhBejZFd3JMQzVfUEVnUlBLRGhMa25qdVdtYXQ2cHZOdlRDR0VPVQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:21:16 GMT",
-    "author": "CNBC"
-  },
-  {
-    "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:05:36 GMT",
-    "author": "Reuters"
-  },
-  {
-    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:36:10 GMT",
-    "author": "Reuters"
-  },
-  {
-    "title": "Gaza's ‘intolerable’ humanitarian crisis worsens as fresh rain floods camps - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEoxaDluZ0JYZUtPMFJRZDJhQk5JMTNvZTRUaUU2OExXYWRMYjR0dERwVG5nWmlYVk9PZG5wcHdWMVNpN2FiaXAwb0pIalllVURZRWV2dE13dlZGaGRKU1pfQWFyaFVpaXZxcjVWOVFTRzFxQjNTUW1aU0pHUzBLR1hKNTkzRGdTUkhGTkM5R0pnZVdpZjEweXJtdm9wZURMRENVNVF1NA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:44:00 GMT",
+    "title": "Egypt signs deal to train Gaza police force - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcm1xSUkwZ0ZMWmt5bC1hNzBTVXU2SnJ0aUsxU21tSTZoWHFhWDZVc3l1cHdEa2dqaWdlN3VRdDQ1Zmk1VXhhWVB6S2piXy1Yd0dYOWZQX3ZjQUFIQ1NtcktGcGRJXzJMNmpvUVhKVzJtRWM1TkluUEdoWkZIUks5djRpU3lVTjZ1VUxvNEdBbkZtRVI3aE1zb3lvRlZDdw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 21:08:00 GMT",
     "author": "Middle East Eye"
   },
   {
+    "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdklEN0RadE01QlloZmJIMzRLQ054bHpucE5nUjU4aEFkdXpEc3AzNW1BQjlJc3FuMzdUelZhdlk1b2xfY2RFZEp2d0l6VHA4RFVSTTNWV2YwR3RtLWlvN1E4WVk5MzFpbVh5dzZZMTFOaTZpd1RSWVVBcTBNU1dTc1BrNkJZaC1UenVQOHVnYl94VDk1R0xkRnNwRWlXUzhSX0lQTWdrWHZ6Q25sUVduTV9oT0Z4T25fdmQwTGJVSVc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:25:10 GMT",
+    "author": "NBC News"
+  },
+  {
+    "title": "Jerusalem’s Latin patriarch highlights Gaza’s humanitarian crisis during Christmas visit - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmtyN24wVF8yOEd0RUE5YXVGZGF0QWpXVEFJLXBSZmMyb25jNkxsV1RhbmZ3em9rOUFZNXNjdmo5a2cwbXJTYXNXeUZUTTk3S0Vvb0FSX2F3bWNYOFJFa3VTU29uSlFHUzlJT29GLUNwTnItQ0hhdjREd1JGRzdDUUNWMml4akx4UG45TG42NUl4bm5nMjEyUldXMUlaVE9VeEVZMTAxZlJxeWl4YWJxdVVXOUR3cHZlZkNvTXZOWHFVdXBOS240U0V30gHPAUFVX3lxTE1XNXZMN054bXppZlI0NVdMdUtGRngwZmxkOVl1OHhJWHU5OWhlQmxvdDRxb25ERl9NWTZOb0FGanM2THdHcWdrSHhyV3pPYktEeVQtdy1vanZhd1dUYk9EOHFtal9GSTRaZC1rUWIya3FBYUlxVkVVWVRrM2NzS1RMOXpuMzlaM1hvX3dISVhWa25hWmxmT0RrX1F5azRZRjNSdjVNc3VFTExYUkNRd0x0WjB0MFVINC1zQk1oODRkdE82ZE5mY241amtRc01EYw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:54:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "Cardinal Pizzaballa arrives in Gaza to accompany Christians before Christmas - EWTN News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0h5YkNGVlF4YmM5dlpvRERWeFp0M0NHbXBiaFlZUk5jUXlMTGl6NXV6NG9pZ2ZOSzZCcnFjYWM2OHp3OEJGdG41aG4tMnlrVk9uUUpSckFZLTFraW5NY1FPRW1SM3ZkcnRpQ242QVhiN0lwYmd3dWtLR0QybXZUSVlkSTcwdW5JWDRRUWhRX0prMWlFQVpfZGZ2N3E3Qjl2TXZJb3NxMF9Md0FaTWdXQzF0Mk9GR3lNNmNz?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:33:00 GMT",
+    "author": "EWTN News"
+  },
+  {
+    "title": "Iran moves all university classes online amid energy shortages - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2ZISFFOemdhbGhlZ3Naa1VBM3NfRXNSMFFoUW03cUdremd3b0U2T3M4VjJCd3ZOZWo4eGlJNHllN044VThEMG1MMzBNLXpEdGNJbjBZdzV3ampRYlFkVlB2bHpIOXpXbTJxNXFGb1VyemhLMEM1TkU0ajljUzZsSkdwN1dYZUQwRHVsNmtWU0JMN0ZRN0Z0dmVJd2xaTTJJMUVmeWVZT3VvQdIBrwFBVV95cUxQSlZmcWdvdzY1czQ5YzBzdDNISEhfVzlrUVFKQ2V6RXpQMlN2V01aT0NHa3c0MHFDaEF6X1pOWG5QMUg0NHFaRm1pWXVUZC1lZmJsOUhLdTlIZXNFdVI0WDAxVHZ0eFlqcXlGWHJEeENYTDFnWk93ZEVzbXRQX3ptNENHdzhjNDlMeFdjV19JRVc5MXRwZy1kRlZaem1IU3A3eF9TR0g2MXF1QUlMSkJ3?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:26:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "San Francisco 49ers Host the Middle East's Largest-Ever Youth Flag Football Tournament - San Francisco 49ers",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxYellSNXZZZzgzN21GLWk2aVV0ODNCcHJXZUtnUFRNc2U0X2t2YVk5bkMtSWpfQUJ2X2xENGk3Mm1vWHBES0Y5RGdaZF9XNFpOZnVuX3oyRTQweFc4MkFCNUtJT3Y4Y0ZEYmpuUHdkQk0xOFdDYndqUFdMWVlESGpPLW9Pcl9PQmp0bkRyRzBIS3hYUUI1cmE0VmRMQ3BTb0owdGZIOVR1dDliSUMwQVNDUQ?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 22:06:03 GMT",
+    "author": "San Francisco 49ers"
+  },
+  {
+    "title": "Workers Struggles: Europe, Middle East &amp; Africa - World Socialist Web Site",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vMnFfQWhGaFBXWVpfRU9fSlR2VlJTV2lodHlueWM1a2lnNzhFVVB6Z1ZsdlhJT216R3ZkYzQ3cnRacF9lRWxoR1RPTVRrSjdqZW9OZ2lLVm16TWJmbzFQdkpPMXUxZFB5?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:54:35 GMT",
+    "author": "World Socialist Web Site"
+  },
+  {
+    "title": "Why Hollywood is turning to the Middle East - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjlCWEpEYTBpcy1HZEw3eVFBVFBqMFp0Uk5oajh2OHRCdHUyRG1sNUMtdk5FU2RaSS1tQ1NIMlJjd1NkNEliSE9fWVBGQmlnTmUzZ19rS2VJRmZWdWZNcm82QlBKckZheHhBejZFd3JMQzVfUEVnUlBLRGhMa25qdVdtYXQ2cHZOdlRDR0VPVQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 11:30:00 GMT",
+    "author": "CNBC"
+  },
+  {
+    "title": "Crude Prices Sharply Higher on Middle East Supply Concerns - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1haTlVMeXJ4d3U3bWloR3BYM0l0REdOR3Fpa1RiTHNabUVNZGlHTktIYWg0blRKRF9Sa2FfZXBwM1ZHeWlOQUtLOW04NG5HUFRkRTduVllWRnpmYlY5OFc0bnotNnNnc2U4ei1HVFoydUdBRjlWYmRUanJGZHRYSHlwZzd6dmpQWERQU3JQWDhaQmNwcDA0MlFxMG1rMDZfYmhxUA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:13:49 GMT",
+    "author": "Barchart.com"
+  },
+  {
+    "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 12:05:49 GMT",
+    "author": "Reuters"
+  },
+  {
+    "title": "Egypt To Train First 400 Recruits For Gaza’s New Police Force, Source Tells I24NEWS - i24NEWS",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdjMxVEdXRWVtY3BxNjRfdFVpbkROZmZVamdDTHZEQ1FzOVcyczZmTEZFTHBMb0xNSW9LNThBN3M1NnFQbzZfY1dsVnRhZnhobmFfcU9uTVU4aWxhX1NnUG0ydmlUQnltY2tmYVd6N3ZrZVQydTZ2ZDlvRnVILXU2SUF3RDBzLWNxYW5aVklzZzE1QnN2MU56aWxCS21PYjJ1QmFuTlRSSklNQk1BMDBDTGVOV2tudndTdVJCNGRvN2Y2aWRndUxKREl3MnY1SEx4ZDRLYURoSFF3S0VZLW5faUs5clI0RDdKSXc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:56:11 GMT",
+    "author": "i24NEWS"
+  },
+  {
     "title": "Beyond the Middle East: Iran’s Emerging Strategic Missile Threat to NATO - Hudson Institute",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVRtMDlQMXpGbVY1SU5fRE1vVl9Sb3hqZ2NvcFRYRGtoeEozY0VwaWhnbkJNOUVIUm1jV2hRODUyV2VBWThQRzM2d0M1Z3F0ekdFRmtXam5pX2ZpV1hyc2ZjdXRFbVc2aDZmRzhVNkllQ3JNR2xIQnd5MndlOFhFVlNkREJ6V2M4dDFnRjY0SThTTFh6aS1zWl9DUWFHemFCV2JBWmpFOTNNOU9SNXAwaVBDX243cGpLVWVrU0dDWXB2cjVs?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFoxWXd1b1hyWXA3aXc1QzdRLVBOSHFzUkUyMEZmTmc2TmlwSGZnclRLaFgwQkJkYmZHVnVvcGxMZG43am82aW9aVGFabUVsYzhXMTd1Skw0T2ZvVVBna01Hek1kTW9rSlBnYkV2TVRJaU9fQVRqd0RtbTZIRGtKOWh5MWpXUWV2YnZxb3FqZEp2emJYNVlzLXl2UXAtRzJBdzNhTzFLM01FNk8xY2xVRnhKUTViRXB6TUVFaVh0bWNXX1E?oc=5",
     "pubDate": "Thu, 17 Dec 2026 13:30:48 GMT",
     "author": "Hudson Institute"
   },
   {
-    "title": "Global seaborne diesel exports recovered in October - U.S. Energy Information Administration (EIA) (.gov)",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43cHNkWlVrZnM3THlleklhbXhPMHZ6Y1B0MUtVNFdKdy1hUkhCc2hFWWd2RHlsbkROcFNLcFRzQXRrMWFNcFQ1M0oxTWIySmVSQTE0aWFlaDlEQk1TM2hHWHI5Yw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:04:09 GMT",
-    "author": "U.S. Energy Information Administration (EIA) (.gov)"
+    "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment - USNI News",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb19HeDNmWERIRGw0X0cyRzR0cndETERaYlpWbFNNeVJGWjY3c3hHZTdpZmF4cFUzOWtqeWhWdWQwV0tqWndYVlgtYUpqdm9lVnUtamtNTG1STzFvbk40T0NOLVVVWWdNR1RNV0diMnlhY28tVW5seTBYYVN2OTZKYlFEaXhrRzF6OElZSWJ4bEM5SEhoaWRGVTJWVmppNUlzWHhTNVFKY2lUNlVVOFczN2t2WFJhc2RtMWxNcjFR?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 18:27:00 GMT",
+    "author": "USNI News"
   },
   {
-    "title": "Saudi-led coalition says it intercepted two Houthi drones targeting Riyadh region - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHZZdWg2ZnlGdURRY1RxajU4U2pwSm9US1pfSnNjMlBzR1RaOFF4M20wbEd2aVNEUFZiSFVwczdvX2JjVjY0YzdKbGVhLTFURldkSU9GNjk2VWlGcmN5aS1zcGlwOUxmd2pCNDlvcEVJRDdiR1liMWl1MzdPeUFJZFpZbW5ZaFRYRWV5SElMR21BdlZDT1VXcVJrS28xdm55Z2phbWNNSWRobThsajhSYkwweHpHYnd1elk2aXJtejBILTZz?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 17:10:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Iran War Pushed Global Coal Use to a Record High - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnBreDROS1ZJbkh3T2Q4ZGVFV0hHb2NsV1dsZEZEQUtXc2l2UHRyeTRWODVjZ0JUWXlQdDNmQWxidm5OdUUydUYyQkxZbDVOZkk1UzJFSV9yblR6Z3FoR2VBRkVoVVdoNV91T2N2cElsVDRqcmhvVlpfS0xfN2pBa21oNUdKdkYtU1ZjMjg3aTIydw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
+    "author": "The New York Times"
   },
   {
-    "title": "The documents that lead from a dead boy in Sudan to a spymaster in the UAE - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnRicFMwT05rYXNQaDFDUGxjRERPRkdtUnVRSEZYblhuazB4NjRPLTRYYjBOVEZDZWVYeUU4a25OT3BBb0xQT0RLcU5tUXh2SndmYW1tS1ExLTdvMzg4RFhPZXRnX3MwNWJLQTlKV1VlVHdEY292VnBUVExJTml2UzhoUnY?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:11:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 02:04:00 GMT",
+    "author": "Reuters"
+  },
+  {
+    "title": "Saudi-Owned Vessel Sinks After Being Attacked Off East Africa - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjMwQ2xmbmg2a216em93bm5tc1QtSzBVMmdVMFNOQ1AzeFVqaDJsLUlRS0R5YUg1RVAweHp0SDhrTGJfYnZZVkJOYnpsNEdzRHZVa21SYmJNdWVXUjVyeWFmSk9BSExNSGpUZENHRmZSQ1pYSF9RaGlxY2o5UEplUHpnWFJFT3ZUS0ZDWlpCeFhNaUFwVG44NGs2WnlOY1NsWl9KWktWQTk5bTRn?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:45:00 GMT",
+    "author": "WSJ"
+  },
+  {
+    "title": "Tehran seeks to end state of ‘neither war nor peace’ with US: Iranian president - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYjNhTFhqZTJJbHZNeldCWHVubkdNcUhOYTh4TEpxREhvWnJZVTJRYzBicHJmT2NIcEVoUG01VzdtLXVJN25zbjZBemgyTGlVS1ZXYlMxcW1LM1NpZmRCNldVdThtb2NNNjlzbHI1UmtUSEV2S3FxVWpGWVRoX0p1YmJxblFDWlFWSTdZeWx5WUF1ejh0VlNJS3pqd1NfaXpoNkVnWE4zellwRGZEY3dLV3hId1k1Y0xFd2EtYtIBwgFBVV95cUxOMkNJQ21zalI5ZTF5SDR5WWRYMUlTU3RCdGdhU0xXTXFyNnZjNHdhLVQ3cnQtaUV3Mnl1NGZvZDNFU1Z6VkVLbjRvU2g5UjdBN2VzUnpiWjdCX1ZFa3hVVS03TnRHOU5hQ3hwQkdYcC1HUlMzTXR4dW85d1daMzM2RF96WEREeGlXZU00eE5fbHZWenJBdHIzZkF0RGtQcDllWnhmQkZiSXA3RHd2OEJLMUU1RzVDaE5KUWpmdHZMQ2lvdw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:40:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3pvYmNyXzctX0d2Njl3dGtIM2g3SmtfcXRyaFlfcF9HcFd5X0NiQnFTajFiZDVpdzNLeXBRZEhTNHlkRnpwUWxDaC10dThreUxmN0RTd0NNS1MzMDFma3MxOTBaVWRMZnYtc3RoWTd6bEVnakg2UGIyT0l1QU9KNFo4SkpoRHVsWi1xWmFjb09uREFVOVBObzRVWjlNd2pjNHlIcDhaS25aNmFjWUtUbVkweEgzS0dBRzFKeA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:13:00 GMT",
+    "author": "WSJ"
+  },
+  {
+    "title": "Daily Memo: Middle East Crisis Puts A Dent In Asia-Pacific Growth Story - Aviation Week",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTJxWXUxZHM2LURuUEVoYmI4RlIweXZ1dkw1RV8yZUVycERlakEtb2xaTDNMZXBRUThvY3gxS0xXMWYzdW0zdlptREgyTkstSlViRVFQaHpFbUtWNElGNlZrLUJrNWFoRklBVVZ3cmlwbWRhTGtNSGp1a3RpOUNoOUFMWGNRTFVRSlFoUUlpMWR6NkhKdUZqZkZGRk1EdnMxRHhNVlRFZVJ4N3NvVXIyTHBkUU05dG9CS1hMcV9n?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:23:35 GMT",
+    "author": "Aviation Week"
+  },
+  {
+    "title": "From regional challenges to global threats: The risks shaping Middle East insurance in 2027 - Clyde &amp; Co",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXlZZXBxZ3NTUHNEcDRxUE9QSE5kTHNyZG1sTVZib3Y2T2FCaXdyMzJweTZzM3U3Rkd1a3FHTkY1QnExTUJRT0lNbGw4VTR1ZzZBZENFbTdmSDBlWWhlWThkYTRIWUFDQ3NPbEZZSnFJQzRQd1piSjh0dWJlOFljSi00bEZQNTU2QzJyZUl2cW53WXRUU01hR3N3?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:16:18 GMT",
+    "author": "Clyde &amp; Co"
   },
   {
     "title": "The Rocky Road Ahead: What Eisenkot's Government is Up Against - Middle East Council on Global Affairs",
@@ -186,22 +954,10 @@
     "author": "EnergyNow.com"
   },
   {
-    "title": "From regional challenges to global threats: The risks shaping Middle East insurance in 2027 - Clyde &amp; Co",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXlZZXBxZ3NTUHNEcDRxUE9QSE5kTHNyZG1sTVZib3Y2T2FCaXdyMzJweTZzM3U3Rkd1a3FHTkY1QnExTUJRT0lNbGw4VTR1ZzZBZENFbTdmSDBlWWhlWThkYTRIWUFDQ3NPbEZZSnFJQzRQd1piSjh0dWJlOFljSi00bEZQNTU2QzJyZUl2cW53WXRUU01hR3N3?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:16:18 GMT",
-    "author": "Clyde &amp; Co"
-  },
-  {
-    "title": "San Francisco 49ers Host the Middle East's Largest-Ever Youth Flag Football Tournament - San Francisco 49ers",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxYellSNXZZZzgzN21GLWk2aVV0ODNCcHJXZUtnUFRNc2U0X2t2YVk5bkMtSWpfQUJ2X2xENGk3Mm1vWHBES0Y5RGdaZF9XNFpOZnVuX3oyRTQweFc4MkFCNUtJT3Y4Y0ZEYmpuUHdkQk0xOFdDYndqUFdMWVlESGpPLW9Pcl9PQmp0bkRyRzBIS3hYUUI1cmE0VmRMQ3BTb0owdGZIOVR1dDliSUMwQVNDUQ?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 22:06:03 GMT",
-    "author": "San Francisco 49ers"
-  },
-  {
-    "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:05:49 GMT",
-    "author": "Reuters"
+    "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 02:00:00 GMT",
+    "author": "WSJ"
   },
   {
     "title": "Middle East - MUFG Research",
@@ -210,34 +966,10 @@
     "author": "MUFG Research"
   },
   {
-    "title": "Maritime security deteriorates in the Middle East - safety4sea",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NMFE5cXVrSEdmZnY1OXZUTUdjZmlFUFBPc0lqTjB6eC1hS3BnNGpxc1V4SGd3NUZtamlpc21hRHowSm1ERXhpLWhwaGZMajRuT0VzWUhSTm5VbjlKbk5aaWF2aHh1Zi1pQmpqOXQxdGtJa1lGd2huR1JQZktHUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:21:23 GMT",
-    "author": "safety4sea"
-  },
-  {
-    "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment - USNI News",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb19HeDNmWERIRGw0X0cyRzR0cndETERaYlpWbFNNeVJGWjY3c3hHZTdpZmF4cFUzOWtqeWhWdWQwV0tqWndYVlgtYUpqdm9lVnUtamtNTG1STzFvbk40T0NOLVVVWWdNR1RNV0diMnlhY28tVW5seTBYYVN2OTZKYlFEaXhrRzF6OElZSWJ4bEM5SEhoaWRGVTJWVmppNUlzWHhTNVFKY2lUNlVVOFczN2t2WFJhc2RtMWxNcjFR?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 16:31:00 GMT",
-    "author": "USNI News"
-  },
-  {
-    "title": "‘My No. 1 negative’: Defeated US congressman says AIPAC’s backing was his biggest weakness with voters - Middle East Monitor",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTV9obVVEUGdtMDRDOUhscU5rSXlRSWtLT1puU1VFRHV2ck9ZUEZ0SHlmMWE0M09SWTRPbjZyWXlKUl8tR25DcTdGcDFrZDd6RnVYTU9XajJTYmhFTjlaX0NpWUc5YjBIbDVDSUZEQzdBcUpjZTBTcFpkNEtfMGtPR25zWkRPc1BpSEpUVFdiMFdWMWRsbFR3NThRYVpnRVJVYjBSYjlmNTJnQ2R6cXFpSTV6ZmxIX3FUblhTLTlFbk1xLWd0dGN3clJFMUhuLVNKMnRsVXE3QTHSAd4BQVVfeXFMTmhFSVZDeEk0bjFOYzZBSk8wRDNRTjZNZEQwN2xPVDRFWGhNTWF3dHpkUi1ILUJ2dmI4blMtNFlFRHpoQWMyNDRPWTVMUzVNTWZEV0x4TUxjOVJuNHVYM3VGMVhRZGF6cmxXZm56eEhCTEN2VHBTWW1PcHN5VVh6aEZWQ0x6S0EzS29tTmRqNzhudEV2bUt4UjFCc19uZzRvSDNBU3hvVHFKQ0c4VERIWW9qQ3lVQkNPeVg3dXJhLXpjeG04aDAwS0ZfQzFSNXBPVzVzUXhPc1pNMms0Yl93?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:37:00 GMT",
-    "author": "Middle East Monitor"
-  },
-  {
-    "title": "Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3pvYmNyXzctX0d2Njl3dGtIM2g3SmtfcXRyaFlfcF9HcFd5X0NiQnFTajFiZDVpdzNLeXBRZEhTNHlkRnpwUWxDaC10dThreUxmN0RTd0NNS1MzMDFma3MxOTBaVWRMZnYtc3RoWTd6bEVnakg2UGIyT0l1QU9KNFo4SkpoRHVsWi1xWmFjb09uREFVOVBObzRVWjlNd2pjNHlIcDhaS25aNmFjWUtUbVkweEgzS0dBRzFKeA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:12:00 GMT",
-    "author": "WSJ"
-  },
-  {
-    "title": "Iran's diplomatic push in Africa signals bid to reverse isolation from West, Middle East - analysis - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XZGtrRG80LXRDRFlTYTh4WEIyLV9YRGxIN1M4S0lLYWxxSWx6SExyWTN2aU1YVElCWHlEdVpXOTc0V3ZRUzVTRHRpQ1hTSzRCR2hXM1lwZ0dFaktr?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:16:23 GMT",
-    "author": "The Jerusalem Post"
+    "title": "China Reached Deal With Houthis On Safe Passage For Oil Tankers - Report - i24NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3o0eHpfUXBqY2ZXajFxanhXT0VXb1h1QjNycXFmWGFoaU1NcDlTOGNhX3BxbVlKSnBDNHhBLTVpdW8xTGZqNUJrMmFIeVIzcnYwVXhUVjlJcE9tR2VXNEtTcDVtSDROcXM0MXEzTE5rdXJ2ZzdXWUN0SzRsOHV0Z1o3dC00cWtUd3VXLXpYWnAyUHhXY3J1TzFQOU9VaUJjRm9WbFlUdzdpcURDd25UWHdIV2V4UDJYQnc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:06:00 GMT",
+    "author": "i24NEWS"
   },
   {
     "title": "Cardinal Parolin expresses pope’s concerns for Middle East in call with Iran president - OSV News",
@@ -246,64 +978,40 @@
     "author": "OSV News"
   },
   {
-    "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 02:00:00 GMT",
-    "author": "WSJ"
-  },
-  {
-    "title": "China Reached Deal With Houthis On Safe Passage For Oil Tankers - Report - i24NEWS",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3o0eHpfUXBqY2ZXajFxanhXT0VXb1h1QjNycXFmWGFoaU1NcDlTOGNhX3BxbVlKSnBDNHhBLTVpdW8xTGZqNUJrMmFIeVIzcnYwVXhUVjlJcE9tR2VXNEtTcDVtSDROcXM0MXEzTE5rdXJ2ZzdXWUN0SzRsOHV0Z1o3dC00cWtUd3VXLXpYWnAyUHhXY3J1TzFQOU9VaUJjRm9WbFlUdzdpcURDd25UWHdIV2V4UDJYQnc?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:06:00 GMT",
-    "author": "i24NEWS"
-  },
-  {
-    "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 02:04:00 GMT",
-    "author": "Reuters"
-  },
-  {
-    "title": "Conflict in Middle East pushes coal demand to new high in 2026 | Daily Sabah - Daily Sabah",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmY0VnZLRFg0SEgwdkFDNkJGWi1tWVgtMHE0cndDS2FWLW5wNGl6V3JaS1RHb0lXM2FETVByQ1djZTV2Q3VsTzN5TFpwSjRMQTRzSU1LTDZTMlZFcnFxeXRxNzFVdGtJeWQwRzFYUVZueEJva0N6bDBhT1NKYUZfM2NTMWlOd0QzNHBYRm9ZLVJZZmp5S2ZVdV9ELUpnX2tGNVFKNkpkdnbSAa4BQVVfeXFMTW8xdW90VDlTbzlKSkxBZTN6M3JSN25ib1lld1pNTTFGT1JFdDBxb0RZUGFlZDM2RFN2RWdtNHNGSFJIb3hkNkpoanpTbjhOdTlnYk9wUjlZdkxlVGxwZ2VVQVBscU5VSmY3THljV0QteHItXzVyRWhWVTF2UW1xQjRWWTdCNlZvRkZYUnRGSHdvdkN3Y2NlTkVORHFVTTVhV3g3X0xDYk1zWGhHNmpn?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:34:00 GMT",
-    "author": "Daily Sabah"
-  },
-  {
-    "title": "Israel After Netanyahu: Will There Be a Different Middle East? - Kurdistan24",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGU2aGQxQW5nNkdFYWVsUWdvbXJhVDdxY1lBb3BwMnV5MEpzeGpjVzUzODJxdUhndGNpR1Bkc1Bxb3pyRG1QdlJhWDRLcjhBQzRJdGdYQTBBYjA1SW4wTmRLeHpXY1huaTZ3aG0wUUFWdXh1bzBMSVlySXlVNmZ4dTdIb3M2a2lING8zWEdNU2xZVVJrSDlQOW5MQ3JwblI4NlY1WHJscXNLdw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:10:06 GMT",
-    "author": "Kurdistan24"
-  },
-  {
     "title": "Eisenkot's western and Arab cheerleaders want to save Israel's international image - Middle East Eye",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdG00RmJXMTBsQkl2cGJ3SUpBX1oyUTFWTklwVUZUZWp3ckxmMzRqdGI0ZmEzMFBGeGVJcWg3S29UcDNITVk2NkZwR051ZzA1Q2czbU1wNEdrTFdmb29LUXQteHB4YlY3MTV4MDZkR0RUc2JWNDg5XzB1NVpSTFVlcElyeW9QVl8wMEdoQzRYUkc3NXZPWTVTTFVxTzZJWVliSlBhUWFRbjRJTm9IYW14Tnh1VQ?oc=5",
     "pubDate": "Thu, 17 Dec 2026 16:16:00 GMT",
     "author": "Middle East Eye"
   },
   {
-    "title": "Mandela's warning and support from Keith Richards: UK files shed light on lead-up to Iraq war - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWstdDZ1T3BuUVRtWmZOamItWXBQeEo0RDhtWVk0Qzd4Y3B1dnFkYzJjVy1jbWNyTXo3UjVpbFR1Q3gyR0UyOWxVX1AwTzhsRlJTRTZ0XzJnQndJR3FiYTlpWFRDcXVpMDBwaVV2dmhvWUd1RnVzd1hkMVNzaFg4UA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 17:02:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Israeli settlers attempt to burn down mosque in occupied West Bank - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHc1LWtPY3l4RFBHa1dwa1BmYllSVkhRY2UxbmVKVF9XaWt6ZGg2amhERHFMbXpxNmlPbGxyaDRjRXZVTVJoRzFXRTlCR1RJRjF4U0dXYnl5QVFpSGFRN29MSEJHT01yZlh5LUdJeS1ta3RYSkUwMWVheExZRGhGN2xXME1IZ2hLRksyTXhjcTJJVy1Cc0tmNm1NVm5DdjdUN3ZjZi1mOElHdWxX0gGyAUFVX3lxTE9vTHdiajBqdWJlSHRrblNYUVRRUGJfQ2dBRlE1WUszLTFkSlgxUWRIMUxjcjNfQjd0dnZBdmowUmlXQnZGT1E4eEFWRGRULWZTd3lVWTE1T1o0UXZiMVZYZnE4WGZCWnlKU1ZhREhtcXB2ZVJBakNSRGh0cmxySWhRVFQ3TTk0WHN1aGhQY3FXZVhHTGd3V3M5Y0U3b2ItTTNPenlnRHdUWkFRZzk0UUtWc2c?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:26:26 GMT",
+    "author": "Al Jazeera"
   },
   {
-    "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:56:37 GMT",
+    "title": "Oil prices rise on renewed tanker attacks - Oil &amp; Gas Journal",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmczcE1SYWZyOXRVRTFLT0w0a29MTHd4Y1N0R0VwMzQ3VGl3eUZKNmgwNFVVR2lQVjZwNGJsUzJMWE13ZnN4ekFMM0NvMkl5YWxXcW5KdXdycWd3aTNoSUNNcnJZem9kLWlwMjRqZHltd1JXdnBzREJPRXRPRHV2bGxpd0JSY3pNS3R1LXhQTFBTTDJDMWU2Nl9xSThQOGk0Tmt1NEhWX2M0b1ctazlZ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 18:41:25 GMT",
+    "author": "Oil &amp; Gas Journal"
+  },
+  {
+    "title": "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks - TradeWinds News",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekRxeFRHZVdIN2xRZWFjQUxSXzh2UHhtX01zVFNkNGxfbHNOUWwybDBfTmtDUlBCUC1HYjFUa1NheC00TllqNXdfNlIzS1Z2bFdWTEZOODdDaWtsR2l4VFJtZ05ZRTcyOXh3anA2bHNxSUhsWmF4N2JKYS1lN0RONV94MHJTUWY0MExIY2FIZWplWkxiOWtRZ0xHc2pEXzlfSENLTkRlOWs4aVR3LUpQM2VDY2UxZm1XaWZhdGl6bVRHY2dJSGdQRXU3OA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:57:26 GMT",
+    "author": "TradeWinds News"
+  },
+  {
+    "title": "Iran says no serious negotiation process with US underway - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:23:16 GMT",
     "author": "Reuters"
   },
   {
-    "title": "Pope expresses ‘concern’ about situation in Gaza and West Bank during phone call with Israel president - Crux: Covering all things Catholic",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:10:28 GMT",
-    "author": "Crux: Covering all things Catholic"
-  },
-  {
-    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:55:52 GMT",
-    "author": "BBC"
+    "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFF5V0Fvc1dmbE5rV29ScHA2YWZENVpRVnM2UExNZ2syR1B0ejJBNVFkY3EwZE5zalhzZ2F6VVh1dWpmTTVIcDR2VDUtYzN2MjZzbFUwZzJWSUlUWDNhZlh3dTdJaTNZMmYwcVZFbld2VEpTeWNWR1g2V3l2ZTdRV05jQ0ZINGkxVVpzMlVBNTlBWDIw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:03:19 GMT",
+    "author": "The New York Times"
   },
   {
     "title": "The Houthis Are Destabilizing the Middle East. Who Are They? - WSJ",
@@ -312,34 +1020,28 @@
     "author": "WSJ"
   },
   {
-    "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNllnN2xsNjVwSVFKcDczcnpTemQ0SDd1bU96S25oT3ZsT1IzcElRUzRUd253Ty1KQ1pCSlFja1FhTlZfZENYeGE4ZUJkdnFuSlhWSDJXWTR1NFQ2dnRZTFhYdjNPaU5UdnNGS0V5eHM1MGd6OHZOTmhtQkFXSUNtQ1FGUEtHdw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:46:11 GMT",
-    "author": "The New York Times"
+    "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:56:37 GMT",
+    "author": "Reuters"
   },
   {
-    "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan - The National",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:05:43 GMT",
-    "author": "The National"
-  },
-  {
-    "title": "Video - 34th Military Police Company Returns from Middle East Deployment - DVIDS",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJjOUtKT1hSZURWX3RYZUJKdkdFUEFFRm52MTlaVzlaeTRiOWVvcWtaT0RzeHlhNHVFYVJGRTlDUFNiTkVDVXBzWjl2NDBfZWl0TDdZOWpCNWFOVmdVbnY4U0xlck9xaDBUTzZaX1dMQXNJUUJMMWJ1amNJWnpXTlJyQVEzRmhMRi1NZ1FudDhyQ21QUmVzR09aVUNLV1k?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 18:57:00 GMT",
-    "author": "DVIDS"
-  },
-  {
-    "title": "HonestReporting Launches Database On Terror Ties Of Gaza Media Workers Killed In War - i24NEWS",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2o5bHZ0MTVERTFUOE0zWkt6N2ZJXzVRNWRoUzVOaGZwa2JuNURqTTdxa0NHcXk3ZkwyT05xZVRVbE40UFZHVk9DSFZaNlFmaFR0dUJGSW95NlRPU0RFT2JjYTB0cnR3eVd1Q0VIcENGcDFPOGtqNkFKUHFZUDNzRnhFNGtUemJGbTRXXzkwWTZoeDZ5aGt3LVBfZlpzQXhZcWl5MTZmTER5dWxfM0E4clNzZDNhTWw1cm5FblRjb0RkYXJucEtYSkVrQkhsZXpzdjVRUWlDSE1DdjlLaUZiTC1QRmxxSmc3UjNJWA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:35:00 GMT",
-    "author": "i24NEWS"
-  },
-  {
-    "title": "‘Streets on fire’: Political violence grips Israel for another night - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjdHTGpFOTBrYW9LaVItb0otcjBObkI3R1N4YV9HMGJhYnFoS005V2xKOEI5LTVhaWVzNkdIQjVnSmtMa0w3OHJGYk1TVmExUTJTM2w0ck9QOC1xSmtTcWYtSkgwS1JlclhaU1MtU0M1eDNrcUJkV2pmbjFXWk9wc0h6WXR2aHpwVGxQaHBWaG9UN0laOVo2XzVSNms2MG9fRkFIYXJFendNZlnSAbABQVVfeXFMTTJ3SXNYU1laLTNzN0JJbkl2bnhaQmpMdVhrano5dExwRV9WeGRSXzAxTkdLTlNycmN1NURRenl5LUVCdXVSV3BXU1EtZVo0WVFXZVd1eFpubElZWk5IV3N0TmRGUlZFMk1lVnQyelFuNzVBbUNnLVg1S2pzNWhaU1ZDa19nal9JdDY2SVlFX3RlTWdCWlhIUWptVmkxZVB0VVVWakI5eVhVcVo2ZEQzRks?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:42:56 GMT",
+    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmVmZGVrNVAyXzNXMmZqdVNFbEZZek00YzFLQmE0U2xuTUFfcEtNenpZYklyTGZMOTY3Ynh5cHU0VXM1OTlVQWt1QTJsZXAxaTVITFJ4SWlvOW5rUWdHRlBKSE9hanE4bThDMm9oTDJTT21CTGxYTWRyRlJBcUN5ZUxIT1QzN3NsLWpyQ1FDS19ta3Y3LWJaaThMa0VRYzZBUDBqaFJfNlpzU2R3bEYzMVRCTUfSAboBQVVfeXFMUEFqc3FfNHVVNGtfMkpLaWJNeEpGS01meEtmNmZyYU9SMllsNW1Bc3F0dENMa3hUTl9wVTRBbGZxVGtKa1paVTdPczBEMWdkc1RTdTBUQjE2UGQxakYxdm9FVnByOUlPMGpmY0hybnJnRTdrWFJWdGFpMWo4c2M4ZTBadnRhTGktSDdyTFBJazNxbjJZZlV5TG5oVk1LQnR4dDk0a1VmU09CVlk2VE1LVFk1Z2NSOXhmamhB?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:53:11 GMT",
     "author": "Al Jazeera"
+  },
+  {
+    "title": "\"It’s so popular in the Middle East and used by Paco De Lucía, Al Di Meola, and John McLaughlin as well as rock players like Yngwie Malmsteen\" - Guitar Player",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb3AtMWNUY0xuSG9iSW5PTzc2ZUE5X1ZXVzR6OVM4dG5ndndwc0ZNdFp3VU1FZjlkRlFRYllvMHo3T2pnZmxGbHFjQkRsdjM5b2JkNkwwZTM0SmZUemJ0enpPVDhxcEY1TWFtWk96Z1pKVlZIYXdldEVfbjFxSldVczJHSTRRNlVzRHFpS3F1d3F3bzVkNEtsN3JlNzJzbWFmN3o0WGVCeU9namVfTnZ0VVE3aElPRGt0anhlV1FjZ01CQ2MxZEpib0phY0hsNkQwRGRxYTFtdTFjdGlhVm40Vkt6blo1QTBkTFJmaXlseHlzcWkzd1gzYjc0TkhVQnlHN1MtYg?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:21:21 GMT",
+    "author": "Guitar Player"
+  },
+  {
+    "title": "Israel After Netanyahu: Will There Be a Different Middle East? - Kurdistan24",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGU2aGQxQW5nNkdFYWVsUWdvbXJhVDdxY1lBb3BwMnV5MEpzeGpjVzUzODJxdUhndGNpR1Bkc1Bxb3pyRG1QdlJhWDRLcjhBQzRJdGdYQTBBYjA1SW4wTmRLeHpXY1huaTZ3aG0wUUFWdXh1bzBMSVlySXlVNmZ4dTdIb3M2a2lING8zWEdNU2xZVVJrSDlQOW5MQ3JwblI4NlY1WHJscXNLdw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 12:10:06 GMT",
+    "author": "Kurdistan24"
   },
   {
     "title": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president - NBC News",
@@ -348,70 +1050,10 @@
     "author": "NBC News"
   },
   {
-    "title": "Six vessels hit in one day as Iran ramps up Middle East Gulf attacks - Lloyd's List",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjBPdmpZY082cE1VZ3FhWGJNZ2l4NXhtVjdJRFp6RXlzZHZ3bVYybWtaQml0TTNVWG9QR3hmZlppVU5fWmdQcnltMENjem9mSUZQb1IxMmgwU0k0RlBRUnlONTdvdldQSmJhaEhSbUZrVjRXZFQ2Z0diaHVxZlIweXdkeFQ0ZWFlaHJjQjYwTDJISG1oR1dPazRRUlpORTBmSzc4R1BuMEI?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:06:58 GMT",
-    "author": "Lloyd's List"
-  },
-  {
-    "title": "Houthis strike Jazan power plant, Saudi-led coalition says - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNmNXVWk4VjhmVERBS1l1UWsyN0M0YTVTdVRwb2wyOENGaXZQZ2hUc1hHblJyRVFESGZfRURsWW9oclBuRHBIQmpSR1RwZkxqYnByakx1UWlPTTAtS0dFTVNZOHBIR2V6MmpGVlJ5UjkzdDNHSm1OZnc4SmUxZnlKRUYyT3pPN0lQWUJybGtXZDcxVXF2QXk5cFJ6bkt6VU4wanJnMUJUQTVzcVluNlZteWRoSk4?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 20:03:00 GMT",
-    "author": "Middle East Eye"
-  },
-  {
-    "title": "Middle East on Edge From Golan to Gaza, UN Security Council Hears - Mirage News",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnAxdUZCVDFzY0hkdUJEbHNxU0pYLVJMTnVKSTR3OXNQOWozdWFaWVJyeXFnYzJxT3BueGdncmpjVFo5YngwN3RoUlRDbzlxbEM5a3NuamxGbk1jckUxVlFUdldyeTltSFp5U2xYbi1vNWc0aXJsSU5kcnFGV09iSFZCOA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:52:00 GMT",
-    "author": "Mirage News"
-  },
-  {
-    "title": "Christmas preparations in the Middle East - in pictures - The National",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWE5tNXEyV1RXaGNubmNuNl9DaTNZci0yWlI3TV9JMDhiRlVYd18xdUNndjRGNklDVlVjSXExc09fM21IeFdZUHUzNmN5eWQxYzdSS21oNWhxUHZfdVBtOVhoVkhSRHJscUdkLWdGYXAya1BYOEhqQnBROHFiTlZQMGpCdXZtd1dvV3ZYdExGM0lHRlc2dWwzXzlwZy1WeHNZWnExQmJBOVJUdUxMbGc?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 09:33:36 GMT",
-    "author": "The National"
-  },
-  {
-    "title": "Netanyahu urges more protests but takes distance from anti-Arab violence - Al Arabiya English",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelpnWExVZ0dVZjBlbWppakFzLWZGeHpOSW96V19hTm5PX2dfSndZMFp4RmxXVV8ycy1ZMmFrQjczVW1wM2NqbTNUdnhXY1NvVzVxWDVuYVc3SnFzMmVVRjRMZlBiR2packI1eE9YVVVaby11MFdhX2RwUFE0SlhpdVAyaXNIS1hjZC1RdDRlSXE0UlJfZWp6MGxNZmZkbTRVY3ZXSFlSNzlPX2hrejVCWGlRNWxsYWpxQ19nZ3dR0gHDAUFVX3lxTE9FRTliYW5IS29ZYkR6d3N5OHJxdWxzZUh6dDA4SlhuOTdUR3llSFJtQm9uT3FwdGNOQUF6TW56Zm16amRwSm9BNldha19UYThjMk40OGUyRVZxUlk2UmJUOWpBdm1xSmxIbGlxVkhBXzhsbWF0bTM3Q1JxejZ6MVRyeTVGMi1uVVViaFlfMkZoQjYxRkJLeXNZM3FLU1V0YkRHSXptei12dFAzaXE1REtMak5aY2RBdUN6bG55M1FoT01qNA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 13:24:55 GMT",
-    "author": "Al Arabiya English"
-  },
-  {
-    "title": "Iran War Pushed Global Coal Use to a Record High - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnBreDROS1ZJbkh3T2Q4ZGVFV0hHb2NsV1dsZEZEQUtXc2l2UHRyeTRWODVjZ0JUWXlQdDNmQWxidm5OdUUydUYyQkxZbDVOZkk1UzJFSV9yblR6Z3FoR2VBRkVoVVdoNV91T2N2cElsVDRqcmhvVlpfS0xfN2pBa21oNUdKdkYtU1ZjMjg3aTIydw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
-    "author": "The New York Times"
-  },
-  {
-    "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East - U.S. Central Command (.mil)",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOHNvampIWW5hd0tzQXhzQk8tbWtERWd3Z0VLazRqM2FMbk1CZVYyY1k2cUdTSEVZNkFTc0dQaWdWZU9lUnhIUXA5VXRmSEdxVjdNRDB4LURvNWp5MlFURWNDVWszeFBneU5RTlBtQ3MtclFUTXRhLWNRcHJuY3hqb0NRVFl2ZXkxN092YzhaY0NUY2lTRVg2WmMwRWRZRkFId0N4LVRjMk9lMGZnZ0Y5WHlmSi1idEg3bDdOTkF0ZXFtVTBBWm95TlJHSkF1ZHJDSUFwYXZkNTlPdw?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 11:37:42 GMT",
-    "author": "U.S. Central Command (.mil)"
-  },
-  {
-    "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:27:57 GMT",
-    "author": "Al Jazeera"
-  },
-  {
-    "title": "IEA says Middle East war is pushing coal demand to another record this year - Quartz",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTFpmOWFaQlJORHR0RUlfOWw1bVJrMUg4S3Q2RkYtdUJhTGhWTVZDUHdUdExMcm9zQW5faWpvZ0R6LTczSGY2ZE9GaFNDNDJQTGpheUpQQTBnT0xVd0xLa0xNWnRXU1lQVERGUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 13:13:08 GMT",
+    "title": "Oil climbs 3% as tanker attacks in the Middle East threaten supply - Quartz",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zVk55Z0x6emFGcmk4T1lLVzc0S3NkZ0lTLTZaelRuU183SklucWNFLVVvMHljRG4yemk2RzAtYXprSlNYaERBcURySklrZ2FZOFlKRDhPWmdTNXkwX3J4MFBSamQ2R0U5MlpDbWZwYkRTejBW?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:19:37 GMT",
     "author": "Quartz"
-  },
-  {
-    "title": "Global Coal Demand Set To Reach Record 8.9B Tons In 2026 As Hormuz Crisis Lifts Gas Prices: IEA - Forbes Middle East",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVY2N2hlTXU5bmc4aEhHZ3FOQk1ucXhPdUpnZU0ySVpTVVZmWVlrc0xQeENHUW5pdE1lZlJxNFFCclNnckJJQnVpcW9KNlR3NFpxNFpOeUZFUVR0X0pTeFk5bUhwQXZYVDQwWFQ3ZnRZVUVOYWdsTG40NTRJckViNW03Wlp2LXNZVV95ZjRqNEtZS2M0ZEkyU3hJTjA5dUZVMzRLS3g3TTVqa3FEcW4tNHJkSG9XNWVfZ1FCeTJzQmdLcDJDSnJNQTA3YVhBMzEzSUE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:18:48 GMT",
-    "author": "Forbes Middle East"
-  },
-  {
-    "title": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEg3R0s3Y3kzbndjZVNMSHBMNzRkUlNLSzI2ako1dHFncDZpWmxuaE5wXzl4S1ExSjR3WWVtYnh0Z0xXVjEwMTFhcS14UHB3QzV3Q2JGbjNfRUpkb3JLeFg4VjUzRVlIZk9JWi1WZHVTOXJFVzJXQWl1cWR0cnh0UDJfbGd1NHcxZThlOVdXUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 09:51:00 GMT",
-    "author": "Yahoo Finance"
   },
   {
     "title": "Dozens of Iran-backed Iraqi fighters head to bases for reassignment - Al Arabiya English",
@@ -420,118 +1062,22 @@
     "author": "Al Arabiya English"
   },
   {
-    "title": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:00:35 GMT",
-    "author": "The New York Times"
+    "title": "Israel's new defense minister and US military commander discuss 'Iran threat' - Arab News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFJRNlNKS2RQcjJWLV9DM0s3aHZhWlBkRnQ3d2ZsM0JWdmtUWlRvMUctOVB3Q2pJMEhQS0pKOF95azdsMHcyMXRmSzBpRmtLNHNWTkFrOTlMSVVQMnBPeHRweV92MXdMME1OUmNsZzNmS1ZoTmFMSTQ1M0V0YVEzMGlmb3ZOMDl1cVNfX2hxOTB0Sjkxd1NJUmhQU1RKaklUNlhrVUgyZEl2eWlhRkdqelZYMFpEZTJVdW1r?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 19:03:37 GMT",
+    "author": "Arab News"
   },
   {
-    "title": "Shafaq News..Iran reports new tanker mine incidents near Strait of Hormuz - شفق نيوز",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1BrRGduM3paOWtpeVZ1ZDhpakkxdDdLQXBLQjFhMzMtRGRXeGJVV1ItNWlBLThzYmNfLU5Zc3I3aFJjMVgxa1RzRW5yNXhvbkhDSXBMTWtIM3lCdUItZHFnbTBicC1EUE1Tek5vNHRkSU1xUmxDWEl5V0MtZU9YXy12U3NJOFlVandEY200ZTg5QWxxbThmSV9n?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:17:52 GMT",
-    "author": "شفق نيوز"
+    "title": "Middle East war driving coal consumption to new high in 2026: IEA - The Jakarta Post",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzJEOWhwdnpUelBDVHBWSXdDX3oxV0lMcy1fbjZZQTZxQkVRd1laWFJoUkF1aHlvaHpXZ2l2ZXNVRU5JTmZQYmM2QVFtaXVEYmE1RWkxVEE1M01rWG5oOHA5S2NPXy12TjBkREF3dml4LVppVUtHMWpOU1hFNnQwRV9FM0pnUmctdTdWY0ZKWXRwa3lISGNJOTlJcnUzOUhKUHZ0amwzNm9jVmhhdkpFdlhxd0Mtdw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:49:35 GMT",
+    "author": "The Jakarta Post"
   },
   {
-    "title": "Oil climbs 3% as tanker attacks in the Middle East threaten supply - Quartz",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zVk55Z0x6emFGcmk4T1lLVzc0S3NkZ0lTLTZaelRuU183SklucWNFLVVvMHljRG4yemk2RzAtYXprSlNYaERBcURySklrZ2FZOFlKRDhPWmdTNXkwX3J4MFBSamQ2R0U5MlpDbWZwYkRTejBW?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:19:37 GMT",
-    "author": "Quartz"
-  },
-  {
-    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Euronext Markets: Real-time Stock Market Data | live",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzVqZXVtUTFRQkcwbGl6dUlFMnQ5SFVjMnRJRTQ0MjhRM0gtTld3ZnU4RVBvZ1VmS0YtLXhDdVZpdktJV1lEdUxqeER5UUVKN1pfeGZMY1BVUW5GdWxHMS16VWtFNDNEOEFkNDRQaVZVLVQ1eTQ0SF9oQnVVZnB5bjB1amRFUGR4U0lGSGlTMmEtQjZfOHFRTzhsSVVJRjJGdWl5Z0FsOVBSU3ZleEZoWUlOWnA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 11:11:34 GMT",
-    "author": "Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-    "title": "Ivana &amp; Aleks win IRC Middle East Championship 2026 - Live Sail Die",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3dLeUVqUlNObWpWSlBfbUlZamxLNjZTdFhSZExickFVN081UnZ2UW1iTENubkNlVmhXSl9LbF9MUXUydHUycHBvNzU0Zk9CRWs5dl9fOEtnUkhaOWEyNldxRU92YjVYOFQ0cHJMM01jLTY0alhjZUlrQURIZEVMd0RhTTBWNUpaOUstYjlB?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:49:24 GMT",
-    "author": "Live Sail Die"
-  },
-  {
-    "title": "Golf Digest Middle East Night of the Markers by Husqvarna 2026: All the winners revealed - Golf Digest Middle East",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWtXOFdKWTJfV2Z3d1lha3BZVUVBTTBIUXNGdExNYXN5ODN3cDVKNzFlN1hnWWpudndieklGZWxMVi1QWFRYSnZpSWlidm5WUndSalBabGJzZ0FhcEdrelc0NW1ORFF5TEtRZEVHNG5qMlkwWXRiQ2FpcUk3VE14OTl0UHZvMGpDY2VWX20xVnRIcVV1aFBKRllhb3cyRXpUWWJtWG1LNDdsNE5iWXN0R3UwNA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:15:34 GMT",
-    "author": "Golf Digest Middle East"
-  },
-  {
-    "title": "Australian travellers rethink insurance amid Middle East conflict - ITIJ",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEg3aF9EMnIycUNEdGNwTkdCMUJGbFhhbUhJcGtJMndHdWtTVl94SFdMckpiRXlON3pJVkZFRUxkekpULU5LWF9iQm92U2NUd2xDdFIycDZTN2pvT2ttanE3WHMtTTk2QmJXWHRvUWNzM1pPNk9UMElRa2wxcDFJTWFhWVRHZFNuUWNoaWdMLWYxZ29WcWNITnMzOHExZEE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:05:25 GMT",
-    "author": "ITIJ"
-  },
-  {
-    "title": "CVR Energy buys 2 US refineries - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45MVROYWk1T2RlQ1NWV1h1ZnlaaklsOG5mVVVOWGd5QlJ5aHE1aGpnSlV5TDdlZklkSW55dTFLdnFnOGtOMWFCZWFZTGcyeW9ha3B5ek1uamNKNVRrb215TFA4Q2RKdUxzS0VxOTdHeTB2c0I5anVWcGlIRQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns - ASHARQ AL-AWSAT English",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnBsUWFmaHhPVmdSVDJvS2ZYTlZVZEtNUnl0S05neGFoMFI4M2hSZDdMSTlYX1FESUUxV2NwNFdtZ0U5SHlxM2RicV9ER25oZGRnN3hkVDRTU3NSekpKMjAyWlNRbWxTNjNCczBRbEEtc2dHOGs1ZlR2VEh6U3VhQndsZ0Z2d1k3bi1CcGJJa0NTSXZPQ2FUa1ZrcGJDTzlaNGNUUGhnRmhBbXNQaXRERlNaQ18?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:46:54 GMT",
-    "author": "ASHARQ AL-AWSAT English"
-  },
-  {
-    "title": "Sotheby’s Projects $9.7 B. Total for 2026 as Luxury, Masterpieces, Middle East Drive 36% Sales Increase - ARTnews.com",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQelA3YWJTdHRDWVpsZjNRdlBuRDBiRHBRd0pHSUdzenZKY0lUV09fNWNfZjVINk5JeGFpb3ZhUVhlZDYyMDhwcUpFTUwyUTZlUHlFQS1SNllycmt0Y0VBYmVtQW1XMDZSb2dFaHMtbFR3RF9JUlo1UllFTHJadEFLV1JGRmdhLXhVVnVfWnAzVmtrQllvSmpCQXhzcWs2RFhOZXRBc3hxd1ZjcWkwdmc?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 18:14:00 GMT",
-    "author": "ARTnews.com"
-  },
-  {
-    "title": "ExxonMobil takes final investment decision on 6 mtpa Papua LNG, targets 2031 start - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aOUtwTmEzMHB0LVloWXRTX3RVMzNMQWQ0LVRpMTZMWmFVWFhYblB2ZUtxQUJDM09MN1ZpRTAwS3cxYldndm5HYXhnNjF6cDVOcDZyTWRuNWt6dWpaMkVhREV0TW1hSEszMHh3YV9ZWkpPbm8?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:04:45 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Raise Supply Disruption Concerns - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFRSNmY2ck9MczNjYXhOMktaWUgyZ0lTeDlJWnJiemVOanpfa2hkeldwd3BKWEQ3bXJObVl4SmJnMXdweDBHTnF6eFZsbE8xZFRGMDZIVmdVMTBfZ0pVSDQ3WG9adUZ2M2ZSVGp4Wmh6OXlLUUJ4em1DNFBWdmNnYnFtOGtrVHhMbmt3QkFIbWE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 10:11:50 GMT",
-    "author": "Yahoo Finance"
-  },
-  {
-    "title": "TotalEnergies backs $14bn Papua LNG - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3ZU94ckdkTGlOY2lCaVA1cHo1d2hTSXVVX0F2ZnYtT3NmZDNXb1ozME9CYk5rTzRsWE04VXFaMjlIaW1Iald3a1FBTkYzRWJFd1VGU0xDTDNkcmxXX1pBSXhfdXZOM2ZlOUw4QWN0TjhRcVFrVTJF?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 09:08:39 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Crude oil futures climb another 3% as Middle East shipping attacks threaten energy flows - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYV9fc0lXOWVIUGRMYmF6cUlQazNhMVhlMWxrWFkwaVoyYTNqNUxESktGRFpKNXpueWM3QXFzeVI3VGMxRXVTRWNFTU93YzZqRWVEcEd0cDlDaE81SVE3c2pGS3JtR2wxT1lFZVM1T0pyZWg5V0ZXSVducTN4LXFVNk9ocktCaTBHRzdnUm9YMmx2VXRBcV95bjFXTjJfU2N1M2p0N0pKM18xTFZ4N1R6d1VKWG1Ub3BaREN2WHAzNlp1b1hlem95TjRGRGNmS0lRVnhidGNPYTdvTVRvdmVISnRjc1o?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:40:25 GMT",
-    "author": "TradingView"
-  },
-  {
-    "title": "Tekmar wins $1.65 of oil &amp; gas-related contract awards in Middle East - Offshore Energy",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGo0VXBSRExrcHlVMjZTczFRckF4c09wcGtiOHR5ay1SSlZfQmlhZWVNbUJ1YmdHVTA3NXdyOXdfOUV2ZnBoTEQyMDJZN19GWVMxeXEzVno4SFZNMnNoZm5zOHhYM1V5ZGQ0a3NYamxvdk1mWUw3U1UtWU1vWG0tNG5RblBpNjNPaTU0cUtka1BXM1JPNk9WOUx1SldqY09sNUM5bG0tMnJnSV9MOW9DYVBUa2JmMDJldWc?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:21:40 GMT",
-    "author": "Offshore Energy"
-  },
-  {
-    "title": "Moynat appoints Matthias Skerka to lead its Europe and Middle East division - FashionNetwork France",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTZKd2VqNFJSR09zQXFwNkFkMzFJRVM2em8wcUU2NE9rRkoySzkxWVhuZVBqb2duenFHWkhwWmN1dUZtNjNvZFJZWlVUNXZmY0x5dlRCNDcxLXZFZ1FHcF9IYUZjcE9Vd00tUjdaMElkdUhmNk95Y2I3VTVUdzRUUF91Zkg0WU9lRFNZcUVzcUp0bUlGcWt5cGttOVlSbnlkUFBLRENsQlVCVFpmS21tcldreEptdHJTVC1lNlVObWM?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 17:38:59 GMT",
-    "author": "FashionNetwork France"
-  },
-  {
-    "title": "The World in Brief: Israel’s “deep regret” over UN shelling; Google’s $1bn AI child-privacy settlement - The Economist",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb294ZUV0WU13MFNVd2FfTm5qeExURkRxWkhzb3pieUJWdUlwVzk4Nk1fYUh1WFNxdUdaZ0Jfc2VpZDJ4TkNCMGhSdDB3Z1RVOXV3cmRETHM2WXREMldDcHB1a3QtRFB2bjBuX0JJNXMwWENhMW5wY0FINWZHSkpzbjFjR1ItSVFfZjRVYjl2UDQ1U05vZDFr?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 07:21:12 GMT",
-    "author": "The Economist"
-  },
-  {
-    "title": "Suez Canal Sees $6.4B In 2026 Revenue As Shipping Lines Return - Forbes Middle East",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWdVVlJ0SzdEMENzb1FPa0toT3IzVklnYkN4ei1EMm9fOWViUmRoU084alFlalN5VnpGal9SYjFndVROaFZwbGJCb2NUbnJsbzBrWFBkTXk0dmI5NzhwN2RmWUR2SzVud254UTlRcjZMWnFvYkFXMTJSdlp5cmVEMTFVdTlrYWN1TFRIMjZmcVlodUlNNHlia1hLSTJDRUZJR3lyM1U5VGNfb2Zya0pxS085NGVmUUVaNUtzWnBhaWJxUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 14:55:14 GMT",
-    "author": "Forbes Middle East"
-  },
-  {
-    "title": "NBA expands Middle East presence with Qatar games - The Stadium Business",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemdWcWtUZzg0a3Y0YkZiTmdiR1NKTmR3UnZ3SmJEU1pOWGFZUk5TVlM0azdkMmx3clhhcHFtSjNIeXNVWERnV0lyVXBVZmJFSnhnT2szNkV0YUtWWmtqX0ZiTEtBLVZzMDdISW5DYVRaX0JpR0l6akhnMDY3bmtLamxvSHZkdjdOd2R6WmN0NVRvWk9velZZbVJFSGw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 15:14:41 GMT",
-    "author": "The Stadium Business"
+    "title": "Netanyahu urges more protests but takes distance from anti-Arab violence - Al Arabiya English",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelpnWExVZ0dVZjBlbWppakFzLWZGeHpOSW96V19hTm5PX2dfSndZMFp4RmxXVV8ycy1ZMmFrQjczVW1wM2NqbTNUdnhXY1NvVzVxWDVuYVc3SnFzMmVVRjRMZlBiR2packI1eE9YVVVaby11MFdhX2RwUFE0SlhpdVAyaXNIS1hjZC1RdDRlSXE0UlJfZWp6MGxNZmZkbTRVY3ZXSFlSNzlPX2hrejVCWGlRNWxsYWpxQ19nZ3dR0gHDAUFVX3lxTE9FRTliYW5IS29ZYkR6d3N5OHJxdWxzZUh6dDA4SlhuOTdUR3llSFJtQm9uT3FwdGNOQUF6TW56Zm16amRwSm9BNldha19UYThjMk40OGUyRVZxUlk2UmJUOWpBdm1xSmxIbGlxVkhBXzhsbWF0bTM3Q1JxejZ6MVRyeTVGMi1uVVViaFlfMkZoQjYxRkJLeXNZM3FLU1V0YkRHSXptei12dFAzaXE1REtMak5aY2RBdUN6bG55M1FoT01qNA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 13:24:55 GMT",
+    "author": "Al Arabiya English"
   },
   {
     "title": "Oil prices rise 3% on Middle East tanker attacks - CNBC",
@@ -540,63 +1086,153 @@
     "author": "CNBC"
   },
   {
+    "title": "Six vessels hit in one day as Iran ramps up Middle East Gulf attacks - Lloyd's List",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjBPdmpZY082cE1VZ3FhWGJNZ2l4NXhtVjdJRFp6RXlzZHZ3bVYybWtaQml0TTNVWG9QR3hmZlppVU5fWmdQcnltMENjem9mSUZQb1IxMmgwU0k0RlBRUnlONTdvdldQSmJhaEhSbUZrVjRXZFQ2Z0diaHVxZlIweXdkeFQ0ZWFlaHJjQjYwTDJISG1oR1dPazRRUlpORTBmSzc4R1BuMEI?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:06:58 GMT",
+    "author": "Lloyd's List"
+  },
+  {
+    "title": "Security Council, 10279th Meeting (AM) Middle East, Palestine - UN Meetings Coverage and Press Releases",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rVDAxRXdiUmN6Y0NLZVU4bldTS0dPY192NHVkcEd2djZya0ptUXFqSUZwRHNwVm56NllIZU5ReUVjcUFOWnBULXNvWk0?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "author": "UN Meetings Coverage and Press Releases"
+  },
+  {
+    "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East - U.S. Central Command (.mil)",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOHNvampIWW5hd0tzQXhzQk8tbWtERWd3Z0VLazRqM2FMbk1CZVYyY1k2cUdTSEVZNkFTc0dQaWdWZU9lUnhIUXA5VXRmSEdxVjdNRDB4LURvNWp5MlFURWNDVWszeFBneU5RTlBtQ3MtclFUTXRhLWNRcHJuY3hqb0NRVFl2ZXkxN092YzhaY0NUY2lTRVg2WmMwRWRZRkFId0N4LVRjMk9lMGZnZ0Y5WHlmSi1idEg3bDdOTkF0ZXFtVTBBWm95TlJHSkF1ZHJDSUFwYXZkNTlPdw?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "author": "U.S. Central Command (.mil)"
+  },
+  {
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:55:52 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Amnesty International briefing to the UN Security Council on the situation in Gaza - Amnesty International Canada",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVV9BcGJnbHdIeEc0c2FfZTdReUhSSDdUX1c2VEtQWWFpcTRXeW5lU1F5VGQ3Unh1MWg0bjZkbXM3bGpFNzlMNG5vMmdPT05sUGdPMVIzZ0VudHl5M1ByQzNnUkw3eU1wdEkxS2RYTDZmcGVuVFpHQWZKY2dUVDJFQ0k0Q1dWODlyQUFkM2RIMk45RjMyZE5pV1ktX0dDbjRzNndmd1FOR1JZc0hkNDl1d21OT3hrcnUwLThzTQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:42:12 GMT",
+    "author": "Amnesty International Canada"
+  },
+  {
+    "title": "Sotheby’s Projects $9.7 B. Total for 2026 as Luxury, Masterpieces, Middle East Drive 36% Sales Increase - ARTnews.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQelA3YWJTdHRDWVpsZjNRdlBuRDBiRHBRd0pHSUdzenZKY0lUV09fNWNfZjVINk5JeGFpb3ZhUVhlZDYyMDhwcUpFTUwyUTZlUHlFQS1SNllycmt0Y0VBYmVtQW1XMDZSb2dFaHMtbFR3RF9JUlo1UllFTHJadEFLV1JGRmdhLXhVVnVfWnAzVmtrQllvSmpCQXhzcWs2RFhOZXRBc3hxd1ZjcWkwdmc?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 18:14:00 GMT",
+    "author": "ARTnews.com"
+  },
+  {
+    "title": "HonestReporting Launches Database On Terror Ties Of Gaza Media Workers Killed In War - i24NEWS",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2o5bHZ0MTVERTFUOE0zWkt6N2ZJXzVRNWRoUzVOaGZwa2JuNURqTTdxa0NHcXk3ZkwyT05xZVRVbE40UFZHVk9DSFZaNlFmaFR0dUJGSW95NlRPU0RFT2JjYTB0cnR3eVd1Q0VIcENGcDFPOGtqNkFKUHFZUDNzRnhFNGtUemJGbTRXXzkwWTZoeDZ5aGt3LVBfZlpzQXhZcWl5MTZmTER5dWxfM0E4clNzZDNhTWw1cm5FblRjb0RkYXJucEtYSkVrQkhsZXpzdjVRUWlDSE1DdjlLaUZiTC1QRmxxSmc3UjNJWA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 11:35:00 GMT",
+    "author": "i24NEWS"
+  },
+  {
+    "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns - ASHARQ AL-AWSAT English",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnBsUWFmaHhPVmdSVDJvS2ZYTlZVZEtNUnl0S05neGFoMFI4M2hSZDdMSTlYX1FESUUxV2NwNFdtZ0U5SHlxM2RicV9ER25oZGRnN3hkVDRTU3NSekpKMjAyWlNRbWxTNjNCczBRbEEtc2dHOGs1ZlR2VEh6U3VhQndsZ0Z2d1k3bi1CcGJJa0NTSXZPQ2FUa1ZrcGJDTzlaNGNUUGhnRmhBbXNQaXRERlNaQ18?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:46:54 GMT",
+    "author": "ASHARQ AL-AWSAT English"
+  },
+  {
+    "title": "Video - 34th Military Police Company Returns from Middle East Deployment - DVIDS",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJjOUtKT1hSZURWX3RYZUJKdkdFUEFFRm52MTlaVzlaeTRiOWVvcWtaT0RzeHlhNHVFYVJGRTlDUFNiTkVDVXBzWjl2NDBfZWl0TDdZOWpCNWFOVmdVbnY4U0xlck9xaDBUTzZaX1dMQXNJUUJMMWJ1amNJWnpXTlJyQVEzRmhMRi1NZ1FudDhyQ21QUmVzR09aVUNLV1k?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 18:57:00 GMT",
+    "author": "DVIDS"
+  },
+  {
+    "title": "Houthis strike Jazan power plant, Saudi-led coalition says - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNmNXVWk4VjhmVERBS1l1UWsyN0M0YTVTdVRwb2wyOENGaXZQZ2hUc1hHblJyRVFESGZfRURsWW9oclBuRHBIQmpSR1RwZkxqYnByakx1UWlPTTAtS0dFTVNZOHBIR2V6MmpGVlJ5UjkzdDNHSm1OZnc4SmUxZnlKRUYyT3pPN0lQWUJybGtXZDcxVXF2QXk5cFJ6bkt6VU4wanJnMUJUQTVzcVluNlZteWRoSk4?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 20:03:00 GMT",
+    "author": "Middle East Eye"
+  },
+  {
+    "title": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:00:35 GMT",
+    "author": "The New York Times"
+  },
+  {
+    "title": "Iran keeps financing Hamas as it looks to Arab neighbors to pick up the tab - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MNnN0eEpfa0x3a3lrc2dhWHdnNUxXMUM2QnZxT2lQNTdKVC1XaDcwU0hSMUV4SGVzWVp3RjJRQVpuZkl1MXk2TWN3V2F1aVJDZWZWTU5FN09ORmllcHMxcEExclZRNF9kaUE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 15:30:24 GMT",
+    "author": "The Jerusalem Post"
+  },
+  {
+    "title": "Golf Digest Middle East Night of the Markers by Husqvarna 2026: All the winners revealed - Golf Digest Middle East",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWtXOFdKWTJfV2Z3d1lha3BZVUVBTTBIUXNGdExNYXN5ODN3cDVKNzFlN1hnWWpudndieklGZWxMVi1QWFRYSnZpSWlidm5WUndSalBabGJzZ0FhcEdrelc0NW1ORFF5TEtRZEVHNG5qMlkwWXRiQ2FpcUk3VE14OTl0UHZvMGpDY2VWX20xVnRIcVV1aFBKRllhb3cyRXpUWWJtWG1LNDdsNE5iWXN0R3UwNA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 08:15:34 GMT",
+    "author": "Golf Digest Middle East"
+  },
+  {
+    "title": "Jordan's Record 2027 Budget Offers First Direct Pay Raise Since 2011 - Forbes Middle East",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObXdDclUycGh0TTVnOU93eXIwckdxelpfSVlpM1VNSG9RSjg3eTlWNkk5aDBLTnVhT25RcVNQc0xnRGNXZkJBdkFqUGhnNlE3a09aUXpkUjZnaTNsZGN4YTFrNC0xSWdCdXlsSFFORTUwb2RHUzNUSDNkSnFaWGtMdThUNWREYnp1VXNKbTh3TlAzZUlGRy1xZnJ5eUVUUU5MV0R5djdFTlpES3RGMW01Z3Z5NmJGU2NNOEx6cVlvMVFoaGFnM0hMT3VMY3lOUQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:09:00 GMT",
+    "author": "Forbes Middle East"
+  },
+  {
+    "title": "Revived Hejaz Railway could open Middle East rail route for Kazakhstan - IntelliNews",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG5PdTlsLU1sRFR3b213VFZnTHZYTmJKc25aYXhXeDFDVUNoM2RocXk2aVFVcFVKOVVOSFVTNUozcXhVaU1SQ3ZuNU5UeXlYQWFDd1hodUVrT1BQNmZUdThzaVdHVWRTZHptZ05zZmJFejZQbXRfRS04Q1IwUERTdHZtR1JXWnpJeHlwN1FUanZFZl9jb3hNdzI2NEdWcFVv?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 21:04:04 GMT",
+    "author": "IntelliNews"
+  },
+  {
+    "title": "Ivana &amp; Aleks win IRC Middle East Championship 2026 - Live Sail Die",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3dLeUVqUlNObWpWSlBfbUlZamxLNjZTdFhSZExickFVN081UnZ2UW1iTENubkNlVmhXSl9LbF9MUXUydHUycHBvNzU0Zk9CRWs5dl9fOEtnUkhaOWEyNldxRU92YjVYOFQ0cHJMM01jLTY0alhjZUlrQURIZEVMd0RhTTBWNUpaOUstYjlB?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:49:24 GMT",
+    "author": "Live Sail Die"
+  },
+  {
+    "title": "IEA says Middle East war is pushing coal demand to another record this year - Quartz",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTFpmOWFaQlJORHR0RUlfOWw1bVJrMUg4S3Q2RkYtdUJhTGhWTVZDUHdUdExMcm9zQW5faWpvZ0R6LTczSGY2ZE9GaFNDNDJQTGpheUpQQTBnT0xVd0xLa0xNWnRXU1lQVERGUQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 13:13:08 GMT",
+    "author": "Quartz"
+  },
+  {
+    "title": "Middle East on Edge From Golan to Gaza, UN Security Council Hears - Mirage News",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnAxdUZCVDFzY0hkdUJEbHNxU0pYLVJMTnVKSTR3OXNQOWozdWFaWVJyeXFnYzJxT3BueGdncmpjVFo5YngwN3RoUlRDbzlxbEM5a3NuamxGbk1jckUxVlFUdldyeTltSFp5U2xYbi1vNWc0aXJsSU5kcnFGV09iSFZCOA?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:52:00 GMT",
+    "author": "Mirage News"
+  },
+  {
+    "title": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEg3R0s3Y3kzbndjZVNMSHBMNzRkUlNLSzI2ako1dHFncDZpWmxuaE5wXzl4S1ExSjR3WWVtYnh0Z0xXVjEwMTFhcS14UHB3QzV3Q2JGbjNfRUpkb3JLeFg4VjUzRVlIZk9JWi1WZHVTOXJFVzJXQWl1cWR0cnh0UDJfbGd1NHcxZThlOVdXUQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 09:51:00 GMT",
+    "author": "Yahoo Finance"
+  },
+  {
+    "title": "Tekmar wins $1.65 of oil &amp; gas-related contract awards in Middle East - Offshore Energy",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGo0VXBSRExrcHlVMjZTczFRckF4c09wcGtiOHR5ay1SSlZfQmlhZWVNbUJ1YmdHVTA3NXdyOXdfOUV2ZnBoTEQyMDJZN19GWVMxeXEzVno4SFZNMnNoZm5zOHhYM1V5ZGQ0a3NYamxvdk1mWUw3U1UtWU1vWG0tNG5RblBpNjNPaTU0cUtka1BXM1JPNk9WOUx1SldqY09sNUM5bG0tMnJnSV9MOW9DYVBUa2JmMDJldWc?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 08:21:40 GMT",
+    "author": "Offshore Energy"
+  },
+  {
+    "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 10:27:57 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Moynat appoints Matthias Skerka to lead its Europe and Middle East division - FashionNetwork France",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTZKd2VqNFJSR09zQXFwNkFkMzFJRVM2em8wcUU2NE9rRkoySzkxWVhuZVBqb2duenFHWkhwWmN1dUZtNjNvZFJZWlVUNXZmY0x5dlRCNDcxLXZFZ1FHcF9IYUZjcE9Vd00tUjdaMElkdUhmNk95Y2I3VTVUdzRUUF91Zkg0WU9lRFNZcUVzcUp0bUlGcWt5cGttOVlSbnlkUFBLRENsQlVCVFpmS21tcldreEptdHJTVC1lNlVObWM?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 17:38:59 GMT",
+    "author": "FashionNetwork France"
+  },
+  {
     "title": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo - Financial Stability Board",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGJ4Vl80bFMyTTlvM2E3enlSajBjaDJpbkdQNDVLaXlCMk13SUpOSWJOaU1TOUJkelhkaUk3SC1JRURBS2Fxd2c2Tm52ZnIyOTZEWjFzU3NlSEUwdUhjX1Z3cW1rdGxTV2Jha3ItdENmMGROaWFtaUhJYThvOWpiYWJybjVUMTh4VEw5Wm92TllpZmlmdWlCQUVzM1RrSnZZWnB1YzUyTVBiY0V1bE1JbTdB?oc=5",
     "pubDate": "Thu, 03 Dec 2026 08:33:30 GMT",
     "author": "Financial Stability Board"
   },
   {
-    "title": "Global energy employment continues to expand: IEA - Oil Review Middle East",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkdfWlZWT01mU0N3NkVQM09tUjRHYkZyYlZWVnUzZVZlMTlZWm9HUVNubGlOVUw4dEpsOEtLd1YtOE1zNWxkSWR2ZmUyMG10ZUhFelBKbjc1M0c3YTVQZkRnYTNBYVFUSEJJN2pqaXZ5NGNiMUdEbjhGXzlLUjBkM01iUGNHZS1hY1Q1VzAyZ180S0E?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 13:59:30 GMT",
-    "author": "Oil Review Middle East"
+    "title": "Trump’s Board of Peace signs Egypt deal to train new Gaza police force - Arab News",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0hubTlGazNYTXZ4eFpodnhJbXZMa3JBOU1DckJfOXRXVUd3VzlRdmNobEJYVk9tZGJVaWktWWhCTGI3VFpOUjl4ZUhuMWVKdmtVSlY1eHlSbGNTVnlDNHA1NHZWNl9DRHhPN1QxOUxSY0pkRHFIN2lfcDJWMHBpQ3Z6NDBNS3BEbTdmVnJGbWhVUWpMeTlENTR2RzZ3LVRkQ0t2Wnl3VVJ4d29zek9ET2RtRGY?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:21:07 GMT",
+    "author": "Arab News"
   },
   {
-    "title": "How the Milwaukee mosque attacker was made in Britain - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0lGS2pQbEI0S1FpXzBQOVhIVjhUQkEyUExsWUh1NjlYblROZDRCX0RaamRpbDR1UnF6LVhyajZuSmJSZE82RVYzOFg1WDJVTnVkTDY3TF8wVUh1eDJmeUpjRXdtak1nTms2QVdxTms2ZzB3NjRfZGJSdVJLcy14Q1AwQ1R1aW4tWGplMk5lWDc0eThVZVpFWXV5MA?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:27:00 GMT",
-    "author": "Middle East Eye"
-  },
-  {
-    "title": "Hormuz shipping attacks: Iran reports four tanker explosions as Brent rises 2.8% to $85.52 (about AED 314) - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWURfQjcxalZJM04yVmdqQTRxaHFpc2o5ZGNBZXZFYVpQbTlZUEYxUWRSOWh4M01mTndGV0JYR2pyVnZIU0R0QWNtV2hpWVk4WVdwLW81NlM0UU43SUVMOTY5ZXlpSzNfSDdmaFNaeWRSUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 06:00:00 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Why cybersecurity is becoming a business priority for Middle East SMEs - Fast Company Middle East",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEhrSTZpekdpaEFnd0QtOFFiQXM2UGZhNjRZdkw0aG93VG1IQ2RIcGR0THBMTEF6dzdYRjduc3BvU0RORkxiZ0hZNHZKQzhzVFNYVzlMd2NpalJwZ3VUVmh3LWVxWldqY1BWYUUxZDlPakxnQTR6emEzVVlkNEI2dHZvODNibDBNX3BzSHJCSVFzaDZ0ZXo1QklpX0V5TU9ZX2Rxdg?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 09:11:03 GMT",
-    "author": "Fast Company Middle East"
-  },
-  {
-    "title": "Goldman Sachs expects Hormuz bypass capacity to add just under 4m bpd in both 2027 and 2028 - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01OVFxamF4UDgzUnBncnZxOG1JQTNmOUN2eDN2SnRWYmpGb2JMWlFzZ2xkamQ2aGlqd1QtVXM0N0hJUGdrT3dmbUdOcU51SDFsRTlrTzlBQ0h4VTZKSXZpWTJELXM1RHFIRTY2d1FUcFc?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 04:10:00 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Harriet Alpha 1,600t topsides lifted - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnbl9pYVphaFJFWEN0WEp1enJ2S2Q0M2NmM3Y5Tk9rMFUwSkF4eUxOMVR6dGVnaTNsb3EzN3M5RXFyTjF4Tk9tWHY5MjFlcnZGRGVOU25BalpDbmpYSmgydkFmcE9FT0pWOElvcnBuSVMtNFk4ZDNCZVd4cw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 08:20:00 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
-    "title": "Iran’s half-year GDP contracts 10.8 percent amid war with US: Statistics center - Al Arabiya English",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV1JSUklmRk8tR2oyRlhoMkdPQW9SRkpuSnVYRGdHYU84ZmF6aDhBNVBCUVRScy1zcjBPTVd0dU9xVmlFU2wwMl9fQTVlS2U4TkU2UGZMU1hNRUROa09fbFdkZG1XTk1ZS2ptdXJ3UERUeHdoTl9JNXFQeUMtZ0llT0huakZaMWdJZEs2c3RvdEtFTjQybUVxODdRZHZ6aG45OHFtX1FzN3ctVERVMHg2aXFrTUJjalVfRTNsS0hVM0NWQkhXTmg4WUttS2k1WDTSAdQBQVVfeXFMUE1QUkxRM080RzFXTVBNdEYybHd2VWR3d0labkJkdkMxQmRqR3NrcXlTeDNVVkdrS2VVWkxYajdFMThHTFhEYk8wM2dfYW1Gb1dDNGZwaGxYZEpQVTRyTU8yOVNpaldSNENQbHZvZWRTTl9VSC0yZWRENUZrc1ViODJOTTN6Z3VwWHlxU2xkVU9Ubm5xcjI2bEktTjlQYXlVMm15MU5CbzdMSllndGRiMU9ZM0J5VmpQZGpjcXJycTRmTFA4Vmd3OWZfYmF4NDZKZDVBVXE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:55:00 GMT",
-    "author": "Al Arabiya English"
-  },
-  {
-    "title": "Egypt, Trump's Board of Peace sign Cairo deal to train Gazan police force - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0UUNiX2VpNVFyRko0YS1XQnBmT2xzcm9QWGREUXkyUlNXUkFNTzhJYmtQOTBLUllTX0NYWXhhdjhBOXJ2LUFMTFVMR3NqY1BpVHpVaXpNNlhlR0Q2?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 16:48:21 GMT",
-    "author": "The Jerusalem Post"
-  },
-  {
-    "title": "Thousands of wild and endangered birds found for sale in Middle East markets - Phys.org",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wQ281RkoyWG1sNlFKblJ5eENQNG80ZEJMbEZvMFJGdlRiTkFyMkxoR3VSNkxfMnZlY1lid0ZEMm1oT0cwdVF0TE1xTW52ZWt1dGtLUkRZdDl5MXlkR1pzNlFvdzVYVVJJNVo4UHgwQmNJY0IyR3B5S0Fmcw?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 16:40:04 GMT",
-    "author": "Phys.org"
+    "title": "Silver Climbs Above $43 As Precious Metals Rebound - Forbes Middle East",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0R3TzM2b0NyTDBGemdnc2RVdEhQdFlRODBvVVA3dGdQMHV3TzFZTEVoMks3QUx0VFdXUjVBUFNvV3hUSmNKZUxxRlF1WUJENzNkLUJkOEZEN3pXQzZObXk3Y1pXeWpRSllOdVk4N2MtUW1rY3FKcElrRnRKQThha3ZCdVo1NnQxTVpSa094RThfZjVsTklz?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 20:30:07 GMT",
+    "author": "Forbes Middle East"
   }
 ]
