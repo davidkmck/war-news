@@ -1,17 +1,5 @@
 [
   {
-    "title": "Ukraine war latest: Putin's 'pride and joy' Crimea bridge hit again; Russia accused of deadly Serbia sabotage - Sky News",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczVfOFFrdy1TNzJxNC1oVC1qU1RTa3ZZSTdGdjUwQXJEYzh5am8ySEpiaElhYXBCLUJmZU5ZV3ZqcEVRYmlZSmtnYnN0N1JfMV9lMVBuTnVmb0g0VmFPN255RE1PRG9GZnJsRXpnNVRsNG9tT0doVjBjQzNHbkVGVjZ1b1oyZXp6bi04ZUFiQ0o1OWgwdkVuTHJDSHdRbzdabHEtUEtKaW9IOUVkNW45Q1RKV1k?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 08:36:09 GMT",
-    "author": "Sky News"
-  },
-  {
-    "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 01:02:00 GMT",
-    "author": "The Guardian"
-  },
-  {
     "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
     "pubDate": "Sun, 20 Dec 2026 22:19:15 GMT",
@@ -60,6 +48,18 @@
     "author": "The Kyiv Independent"
   },
   {
+    "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmxNeU11ZWtUOGhMQjl4VTF6WXZFQ1VEaVJpUVFlOG5UMEVxNGFLZUxDcnJaRlZYd0Z3MHhZcVRIR2haVUY0WDdEWjZyclJEb2pySVpIVDJiRTlVNUV5UFFmMTRWZ0lvNy1zR2RmdUFBakVhUXY4TkFvT0NyNWFGUWkwWnZBS3hrZ3NDUTVwNnBEQi1YT1dELXVYVTRxS0tLZjczd1d5NEZ0cHJFZFNSdHdvODFHV3pWWEE?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 00:56:15 GMT",
+    "author": "Sky News"
+  },
+  {
+    "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:08:00 GMT",
+    "author": "The Guardian"
+  },
+  {
     "title": "Russian Offensive Campaign Assessment, December 19, 2026 - Institute for the Study of War",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
     "pubDate": "Sun, 20 Dec 2026 00:11:56 GMT",
@@ -70,6 +70,12 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tGZTJwZHhXUHIzUFR5NEFIV1dkQUlob2RRNFdEVEJabjQ4T3hoSGFBN2dYbTNvQ2k4azh4c2s0UjNHSkxUQUFCRllEalloMVA3VjBzZFN3akFmc2RPN3BQcUZnd1RZaUx0NTFtTFVkdXQ3c2J3NzQ0d2swNy1MLU5GQ2NrU3FEQ0N1T1pwdHB0SVhsVEI3Tk1hQ1pMT0kybjRybC1vSQ?oc=5",
     "pubDate": "Sat, 19 Dec 2026 10:01:38 GMT",
     "author": "The New York Times"
+  },
+  {
+    "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AP News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 20:05:00 GMT",
+    "author": "AP News"
   },
   {
     "title": "Exiled Russian dissident Oleg Orlov: 'Although I oppose Putin, as a Russian citizen, I bear my share of responsibility for the atrocious war against Ukraine' - Le Monde.fr",
@@ -96,16 +102,16 @@
     "author": "ABC News - Breaking News, Latest News and Videos"
   },
   {
+    "title": "Ukraine Peppers Kerch Bridge With Huge Drone, Missile Attack - Newsweek",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1FGd2tjM2dBTXc3b1hTODR0b1NtSVI4M0NiOThMamxPMzV4TC1jZGV3UXY1MVVfU2otT0NxeDRFSjgxU0xfNTFGN3ZJNDhoOThoUXpiZUJ2eHZVWVM4S0ZyeG9kNUtBaXAtYklnLVY0Z1ByZGZtRXRqQU9ld2lTVV9Kdm5FYndCMUpQRkxYV3Z1emFYNTNScQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 11:44:00 GMT",
+    "author": "Newsweek"
+  },
+  {
     "title": "1761 Days of russia-Ukraine War – russian Casualties In Ukraine - Defense Express",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHhNZFZNQWRBMnpCcDZjOEk2ZVNVcy1XV1I3d055VmJaREYyWHR0N2ZWbXNGaHh3VTlXU3RQQVdMNnlOTjY3VGN0Z2x4M1JscXhMaGRnaUkxRmFjUi0xN3pfU0JsdXd6YlhSVVNpSkhlRzB3X1NoMmZQWDNqdjBKbkZ1ZGlmTTJwY1phUEZIeEFzRTEwMHpMN0o3UlFYclhEQWs2alhn?oc=5",
     "pubDate": "Sun, 20 Dec 2026 07:25:50 GMT",
     "author": "Defense Express"
-  },
-  {
-    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 16:54:43 GMT",
-    "author": "The New York Times"
   },
   {
     "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times",
@@ -144,16 +150,22 @@
     "author": "Al Jazeera"
   },
   {
-    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up. - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVVZjRQcktRX01GZC12b21qLTBKMUpqSGpScVdJVEZxWUVaN0FRR29Gem00anR3cTlKdUtzcHhXc3VicExYVmplTjlTTjAxZ1BuYmdEOFhyYnRxVnVYMjlycUVCLUhRc1RnTE1ZR082clktclBWWVVLbU51LUo0SXNiemxxZw?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 17:33:46 GMT",
-    "author": "The New York Times"
+    "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
+    "pubDate": "Sat, 19 Dec 2026 02:08:00 GMT",
+    "author": "The Guardian"
   },
   {
     "title": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh4dG9HSk93SVNXc2hQNU5zTDcwNnM1UHFOY1BRNGU5YlBsc2M1cDBSSjRLdWpzUVFOWjVseTFKNG1CRmN6bllXb0R0bU5wb3otd2o5VnVOT3BXY1NPYXl5X2tuYnVnV0QyQzJqQl9Od1o4a0lMeHhrLXVrLWN6eDFMX3cwQVZtdnNkanhYalBIOWFjOUJKaUFvTUdYby1Oc1lrZkdaMmNXbWt5bFd5aXJtdzZ4eFlxTEtkeQ?oc=5",
     "pubDate": "Sat, 19 Dec 2026 14:38:50 GMT",
     "author": "The Kyiv Independent"
+  },
+  {
+    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up. - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVVZjRQcktRX01GZC12b21qLTBKMUpqSGpScVdJVEZxWUVaN0FRR29Gem00anR3cTlKdUtzcHhXc3VicExYVmplTjlTTjAxZ1BuYmdEOFhyYnRxVnVYMjlycUVCLUhRc1RnTE1ZR082clktclBWWVVLbU51LUo0SXNiemxxZw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 17:33:46 GMT",
+    "author": "The New York Times"
   },
   {
     "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
@@ -166,12 +178,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzJiUmJTbExHeHRHUFJxNnp6MTFRd1oxWjlSWXZmTlZfd05UTVlmNEtqMkdtbzQ2cUl0YWhKdHM1N3h5ZlhqVFRvQkVGUm84Nl9zLVZNQUdpUmRxRk1fLUZhNTBXX1lKVnJyT1BLcUpETWpUVVNiWWNnekp4bHpZU1RRTDlhUkVDVXlqMVNCRmxOZG51RjdWd2dB?oc=5",
     "pubDate": "Thu, 12 Feb 2026 06:54:50 GMT",
     "author": "Sky News"
-  },
-  {
-    "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 02:08:00 GMT",
-    "author": "The Guardian"
   },
   {
     "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN",
@@ -234,9 +240,21 @@
     "author": "Mediazona"
   },
   {
+    "title": "Ukraine war latest: Putin's 'pride and joy' Crimea bridge hit again; Russia accused of deadly Serbia sabotage - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczVfOFFrdy1TNzJxNC1oVC1qU1RTa3ZZSTdGdjUwQXJEYzh5am8ySEpiaElhYXBCLUJmZU5ZV3ZqcEVRYmlZSmtnYnN0N1JfMV9lMVBuTnVmb0g0VmFPN255RE1PRG9GZnJsRXpnNVRsNG9tT0doVjBjQzNHbkVGVjZ1b1oyZXp6bi04ZUFiQ0o1OWgwdkVuTHJDSHdRbzdabHEtUEtKaW9IOUVkNW45Q1RKV1k?oc=5",
+    "pubDate": "Sat, 19 Dec 2026 08:36:09 GMT",
+    "author": "Sky News"
+  },
+  {
     "title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships - Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
     "pubDate": "Fri, 18 Dec 2026 23:25:18 GMT",
+    "author": "Al Jazeera"
+  },
+  {
+    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 12:34:38 GMT",
     "author": "Al Jazeera"
   },
   {
@@ -244,12 +262,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTdLREhPRkstaFhTRTZ4UnpSVE5yUDV1RzRiS0dieV9TanhvTVY2MlJZU2ZzQU1rUWViLVE1dVV5SExxcWU4a2doN0hkRDM2ZnpRbk82cHltN2RnanFkdE8wZmo1LTRqdjhsdkdLVjEyRkwzLWJOeDM0M1FRQ0ZLa0hlNUN4OHZ0eXRBRGpZVWdvNUd1T1ZXeUp5UEgxa19kanVOanNFWDJZTU0?oc=5",
     "pubDate": "Fri, 18 Dec 2026 10:34:00 GMT",
     "author": "The Guardian"
-  },
-  {
-    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
-    "pubDate": "Fri, 18 Dec 2026 12:34:38 GMT",
-    "author": "Al Jazeera"
   },
   {
     "title": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
@@ -298,12 +310,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
     "pubDate": "Fri, 18 Dec 2026 05:49:14 GMT",
     "author": "The Independent"
-  },
-  {
-    "title": "1760 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTJESFp1S0ZxTTVKUHV3a0JmQXR4bERveVhhN1Qta1lVM1VQc1dBOGlRZDUwVXRybVFTMUtrUjUxcmQtLW8xTGZmU3NqSHAyWHoyNW16Uzh1R1pHMGQ3T0dWc0JPbGlVYVZ3LS1lNk9xLVdRWXpDUXpscDZXVXhJbnhnQUhxU1N2TUZvODAtQWhkQUdTdHJfcXlnQTV4b3dfYnN0c0FtZXJKMkU?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 07:25:10 GMT",
-    "author": "Defense Express"
   },
   {
     "title": "Russian Offensive Campaign Assessment, December 16, 2026 - Institute for the Study of War",
@@ -474,16 +480,16 @@
     "author": "The Guardian"
   },
   {
+    "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side - PBS",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnFiSDVtWHQtMFdvU3NLNkQ2UEVYUGJyVHRJWF9WUjc1OURwRXA3M3JpbWVSUWlpalZtd0l6S1pub1lDX3Frd1ZKbWE3UWhhWGZjd21kYWJBdkRxYTZkTDE2TUZwT1lkeHY2QndkQWtpQU9VOHk2VkctUEhoVFM1WWR0a05WVHJveTl1S05jMkdJNWtJMjRLbHlEZkFjS25say1rNHJNTHhuQ2dFdEVJ?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 21:13:50 GMT",
+    "author": "PBS"
+  },
+  {
     "title": "G20 updates: Russia-Ukraine war dominates first day; US, India sign deal - Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2F1QXRLNC1CN1doX3RGaGJUaFVfM2dnd2FrNnFZYkplZ1E3NGNyeVpIRGRmZ2RCa2plcXQxajJnY0lvb2lPRmVMcEtYaXE3Z0JySEZaSEVaeTJPcFR2bXlOOFV2RXRnRWZ2aVNUM2VOSFFWcnMzcFhrMU5sTjliM2hYMXBQZ0tTSkxPTU9RYjJFYkR2Ynp6akoxRC02a2w1aTlFZjFsOUFWQkXSAbABQVVfeXFMTnBLTEZ2QkRlb2UwWGhvcWRfV2JfeE5Nb0FCbXJWeTZIOXJBUmtjMHFyVHkxbzBLZzN6WHhyZmhpVVhXLVVaM2V3WDNRRHRSMUhXR0RHOVZBSF9xVVI3bUxpWDI0SHNxeTZMVnVWUVpFdjVuN1ljTFF6MGVtdHhIT2JFUEhCZ29FdkVZTndxQkNPeWljSWxTeTgxbzcwZEk0ZjhSWUV6T0pDRllZM3hVMmk?oc=5",
     "pubDate": "Mon, 14 Dec 2026 19:34:47 GMT",
     "author": "Al Jazeera"
-  },
-  {
-    "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays - CBS News",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
-    "pubDate": "Mon, 14 Dec 2026 14:13:00 GMT",
-    "author": "CBS News"
   },
   {
     "title": "Ukraine strikes Kerch Bridge as Putin ally declares ‘no one needs Europe’ - Al Jazeera",
@@ -492,10 +498,10 @@
     "author": "Al Jazeera"
   },
   {
-    "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side - PBS",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnFiSDVtWHQtMFdvU3NLNkQ2UEVYUGJyVHRJWF9WUjc1OURwRXA3M3JpbWVSUWlpalZtd0l6S1pub1lDX3Frd1ZKbWE3UWhhWGZjd21kYWJBdkRxYTZkTDE2TUZwT1lkeHY2QndkQWtpQU9VOHk2VkctUEhoVFM1WWR0a05WVHJveTl1S05jMkdJNWtJMjRLbHlEZkFjS25say1rNHJNTHhuQ2dFdEVJ?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 21:13:50 GMT",
-    "author": "PBS"
+    "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 14:13:00 GMT",
+    "author": "CBS News"
   },
   {
     "title": "Russia and Ukraine conduct largest prisoner swap of war - Al Jazeera",
@@ -612,22 +618,10 @@
     "author": "France 24"
   },
   {
-    "title": "Ukraine war latest: Putin's 'pride and joy' Crimea bridge hit again; Russia accused of deadly Serbia sabotage - Sky News",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
-    "pubDate": "Fri, 18 Dec 2026 20:18:04 GMT",
-    "author": "Sky News"
-  },
-  {
-    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 17:12:11 GMT",
-    "author": "The New York Times"
-  },
-  {
-    "title": "How can the United States and Europe manage Russia’s shadow war? - Brookings",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLW1sZnZjOXliS3JOa3gyUGlNM3A0QXYtcDNGcTg5ZjN0NGs0UUVLRlBMTlBxTUx5eFhiTTE0VGVHZGFOQy1fNF9YbU45WU5HSjNLS3RINHFmcUh0aVdJZDF4cE45YVA0bnpuMnRaN003M0JRVEtjXzJzeldTckFTWk01VXZkYU80QUlqZmt1eGstWEVtSENLVTREWDJSWUE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 18:14:44 GMT",
-    "author": "Brookings"
+    "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom - PBS",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGRYZkFhbEJiLUk4Y2xkQnl5Q1E5ek1IcGJybFcwN3ZLdDlRc1B1emNxZS1DOGdPRWpTeDQtbWh4VmNJMDlmbnl4UnF6QlVxZ3NwdFJveEN3ZWZPeXl5YkJwbDFDcEVadHE0TDNZal90bVNUaVoxZU8td01TLVZ4TFBGWUs4VGFXVjFMa0Naa2ktdTBOLU9naHhxWkRDdU1MaS1JZ29vS0pTSWRJUDh2LTl4WllkUm82WUxIa1Frc0k0ZmN2XzJtWg?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 19:44:19 GMT",
+    "author": "PBS"
   },
   {
     "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
@@ -648,22 +642,40 @@
     "author": "The Cairo Review of Global Affairs"
   },
   {
+    "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX09vUVlyZTJIV1NrMVdRSmNXWE0xeF9TTEMzR2FSc0p6ZVg2c0xhZ2h6VkhqeWVYaXh0czRTR0ZiaDl2bjltQnBabUJqTDNxM1Mya0NORy1oUHo0R04yRnpSYWZUanV2LWtJVmN6Ump1SmZGUTJkalZKcHJBbVVVdkJSMFJTZ0Zldm1GRWF3ZHVHcExUb3NvMDRwZjh1Q256RG1nczRtVmMwaXZzaEpfb0oxU1ZwYkdQRExF?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:19:00 GMT",
+    "author": "WSJ"
+  },
+  {
+    "title": "China reports 3 Middle East respiratory syndrome (MERS) cases - Outbreak News Today",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1ZIZm9NcE05OEprM1dtUWExMlRyQm9tZWtqTWhBYTJGaWx6am8yWHFkZUc1UV9DWFRHS0FpWXdVdGpLY0NnbGhnTmQ3VXBWdkxiRGZyU0J6RXhCUUYxZnNYY2FjODA1cFFtWVAwWGF1OExxbDNKWmJRZDhTekdTeXBURE5pVkE?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:39:54 GMT",
+    "author": "Outbreak News Today"
+  },
+  {
+    "title": "Oil prices rise on supply worries stoked by Middle East attacks - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVNBSlZuNm42MU1YaVBFQTBDU2VuN3NWUjNocVNkY2lPdEpBOVZOM0hzUWMwWjlUQ3BIU2RjTnNEVEJlY19YNHdTNU1YZEFoNUZPYXZYSG9jOG1BU1RqRXBkNXpIWUVDdlJuRVpVRGVPZVFJZTBBeUQxTnE1aDN0T09TOUNsSTFqbEZLVTNnY3o?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:25:00 GMT",
+    "author": "Yahoo Finance"
+  },
+  {
     "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
     "pubDate": "Sun, 20 Dec 2026 23:01:14 GMT",
     "author": "Reuters"
   },
   {
-    "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2tLR1M0LTF2WXNWUTVMZDZQczNDODNOSjUzdEhTRjhna3JuRndxN1I2VkFYajFVSENTNkkxYXM2a2gzTXMyWGtyclowRUIxTS1XNFlDMGp1c0RZOWctaUZRbUNiMkg3UDladDR1TDcyQUpFUUFWMllIMzduaGNyWjhITjZHTUVVRkM3NzQ5V21IRXYxUThn?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 08:13:00 GMT",
-    "author": "Fortune"
-  },
-  {
     "title": "'The Middle East has been partly reshaped from besieged enclaves' - Le Monde.fr",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXdTbjN4akR1VmUzRjZtc0NsMnRoM3ZURGZtd2o1NDV0bUlNRFZOZzM0TVNvMUNLV1hqMWNrUGtTZzV6TUY2MWhWdUV6dVVjUWUyMEFic245OV9Gd1NXUmk5T0RQalo2TG81MGJsTGxBblA2dUh4RjY1QmJRUVpHLTV1S0FHaUlpem96eDNDY0tCYkNoRW03U1dUdFhPZEU4TDZya2lCY2ZWVmdNUnlsV1ZsZXdJVDJjNk9wZ05fVDhSV2tXQ25GVnF4YTZhRWVyNmxB?oc=5",
     "pubDate": "Sun, 20 Dec 2026 22:36:34 GMT",
     "author": "Le Monde.fr"
+  },
+  {
+    "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2tLR1M0LTF2WXNWUTVMZDZQczNDODNOSjUzdEhTRjhna3JuRndxN1I2VkFYajFVSENTNkkxYXM2a2gzTXMyWGtyclowRUIxTS1XNFlDMGp1c0RZOWctaUZRbUNiMkg3UDladDR1TDcyQUpFUUFWMllIMzduaGNyWjhITjZHTUVVRkM3NzQ5V21IRXYxUThn?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 08:13:00 GMT",
+    "author": "Fortune"
   },
   {
     "title": "Eisenkot Must Demand a Permanent American Base in Gaza - Middle East Forum",
@@ -678,40 +690,16 @@
     "author": "Breaking Defense"
   },
   {
-    "title": "WHO DON: Middle East respiratory syndrome (MERS) - China - Avian Flu Diary",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0Z1OVpYN2tyRExKdDl6NVZDNnNkYkZMMlZIZV9QX0ZkRXBLR01FZkxIeGlCc0ZWRHFwX0RDcHQ2OWlMMy1Dd295dEZHZDQ2VWhSM0V1Mm1BN2VzanZsLVhaRUNQREtmNUxGYjQ2RDhySWw3Z0Y3cFgyVjBsbERRNQ?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 18:59:00 GMT",
-    "author": "Avian Flu Diary"
-  },
-  {
     "title": "Report: Nuclear technology company expert killed in car explosion in Iran - Haaretz",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLVFKUE9zSUZJeVN4Rzh3MmdWVzBNYkx2di1paVloY1k2NWxUVTdIMDd6aHF2VmVFd2UxVXVQM1hGcHVJck4wWUh5b2E2aUJDcjlxblhaaXVPaFZFNjJCSG5ydkJjcDN6V2YteDZyZWVqTnk5Tm11VFUzd3lmYlJKbXdQTGVqbm14Sks3YVZ0YUw5ZENrMmxoU2xyZ2IyQWEtZ19TQksyTmdKenctekhaM1ZBQXJSbkxfaEV3dXlpUGlzS2J0bXh6c1daTjFvSUd5MDREbFpsWDRWNVQ1S2FSU1NNSGNWV2pkbjhBOFUyOA?oc=5",
     "pubDate": "Sun, 20 Dec 2026 14:03:00 GMT",
     "author": "Haaretz"
   },
   {
-    "title": "Iranian Nuclear Technology Expert Among 2 Killed in Suspected Assassination Near Tehran - The Media Line",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3JtaWdYSFlYU1BqZGFUVk1FUk9WVnF6LVJwYTdxOTZLMHZBaGh1UzBYNjhpOExtbVZBS3JlSG5WVG9QYWc3ejM4M0pUcUlubkpyaEdtT1JDc1ZldmNCQVlGcFNPdzNFQmthMXdtZ0NvMGNud2lGY3k2empoS09sanZXOFMwTFdHWndzX0tTUmlHVnNNelNyVGtiQjB1eUtlbDJtVkhLMmJyUmhGRjBQNWZsVnlPWGZtWEM5eVJzd08?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 21:47:54 GMT",
-    "author": "The Media Line"
-  },
-  {
-    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 00:35:48 GMT",
-    "author": "Fox News"
-  },
-  {
-    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:45:26 GMT",
-    "author": "The New York Times"
-  },
-  {
-    "title": "Israeli drone strikes kill three in Gaza: Civil defense, hospital - Al Arabiya English",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaW9YQ2poRnlJYmlyYjBKYTM3RGFsdzhvS1Z5NGpDUEpzTjkwaC00UzFFN2JqNTQyd0ZpS3NTZ2k0SlpBa3dUYnJYLXFxbnl5a25jWEoxUGVzQ0FyeHJ3TFpxWWhNN3VhanhSWnA0ZW1rck5Tam1fTHlnNHNBNFJybFFURHhPTVRRa0JVWEdQQVBrcTl1U3ZuYWc2bl9yTGNJMlVrNDFPeGxZUDA2R0VnM3otV2pZa3NhMWk3ZXVB0gHDAUFVX3lxTE5YX0ZiMkhFT3JIT0Rad2VlVFpjaVVacUxmckJ1TThaT0daeU9XVmM5UVRYQ0lwN0l5ZGZqVVdQVWhrdHdDU0lEcENIWjdIaXZWZlozQ2pDQlRtRTUzdWJkMjQ4Z2FQWmg3V1FaRjRCWFptLXVZMm5HOVVxcjRuWHhBcXNDZTM4ZUI5WXBlQjl1Y3VBOVdyMnM1OXBDaXBEUkpKOC00Q2s2ZkRyZkVyM2JMTjVfMVhLd3Q0R1VhM1lILUlxdw?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:21:00 GMT",
-    "author": "Al Arabiya English"
+    "title": "WHO DON: Middle East respiratory syndrome (MERS) - China - Avian Flu Diary",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0Z1OVpYN2tyRExKdDl6NVZDNnNkYkZMMlZIZV9QX0ZkRXBLR01FZkxIeGlCc0ZWRHFwX0RDcHQ2OWlMMy1Dd295dEZHZDQ2VWhSM0V1Mm1BN2VzanZsLVhaRUNQREtmNUxGYjQ2RDhySWw3Z0Y3cFgyVjBsbERRNQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 18:59:00 GMT",
+    "author": "Avian Flu Diary"
   },
   {
     "title": "New Israeli government pushes for mandatory three-year military service amid shortage of soldiers - Middle East Eye",
@@ -750,6 +738,12 @@
     "author": "Middle East Eye"
   },
   {
+    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 00:35:48 GMT",
+    "author": "Fox News"
+  },
+  {
     "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
     "pubDate": "Thu, 17 Dec 2026 16:04:38 GMT",
@@ -762,10 +756,16 @@
     "author": "WSJ"
   },
   {
-    "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday - France 24",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFlvY0w4Ui1nZld0aTc1QUw3Wk9PaHlzNEtMNDJoQWpxMVdnb3d6aWt5dFR4NFMtQXRHMkRHNmZINVI5ZXp2TDRFUm5pX1Zkcko5RGllb0R1U1NEUVRjaUtTV1RMVEFxb1lNUjVaT3BBdF9YZmJaWWN3b0ZvdzhiUWhYLTJiVnRBUk1QLVlUekFGMi1scDVmQWdNYXdvOXlMNHRZdHRSenFvZmJVUTRZQVFFSmJXYkEx?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 20:05:02 GMT",
-    "author": "France 24"
+    "title": "Iranian Nuclear Technology Expert Among 2 Killed in Suspected Assassination Near Tehran - The Media Line",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3JtaWdYSFlYU1BqZGFUVk1FUk9WVnF6LVJwYTdxOTZLMHZBaGh1UzBYNjhpOExtbVZBS3JlSG5WVG9QYWc3ejM4M0pUcUlubkpyaEdtT1JDc1ZldmNCQVlGcFNPdzNFQmthMXdtZ0NvMGNud2lGY3k2empoS09sanZXOFMwTFdHWndzX0tTUmlHVnNNelNyVGtiQjB1eUtlbDJtVkhLMmJyUmhGRjBQNWZsVnlPWGZtWEM5eVJzd08?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 21:47:54 GMT",
+    "author": "The Media Line"
+  },
+  {
+    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:45:26 GMT",
+    "author": "The New York Times"
   },
   {
     "title": "Israel’s PM Eisenkot condemns anti-government protest that turned violent - South China Morning Post",
@@ -774,16 +774,16 @@
     "author": "South China Morning Post"
   },
   {
-    "title": "At least 57 Palestinians killed since Eisenkot took office 10 days ago - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSV94ODBBbEtLdzM3SmNnOUFKdGZCS1k0eVN5OUlsMEFaWEoxRnA4akV5dUpWejh1S2kzUmhnLTRwYmdSVXBGYVluMk80UFhYdjEtZTVVNUM0UnRyaW9zakExR281Nnc2MU1Ta2pPcFdxOEZGbFZCLVFzcVp3V29BWDAxYkdzeWppcFhlZUo0ZTVQVllSR2lfdVIxT2I?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 11:18:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Israeli drone strikes kill three in Gaza: Civil defense, hospital - Al Arabiya English",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaW9YQ2poRnlJYmlyYjBKYTM3RGFsdzhvS1Z5NGpDUEpzTjkwaC00UzFFN2JqNTQyd0ZpS3NTZ2k0SlpBa3dUYnJYLXFxbnl5a25jWEoxUGVzQ0FyeHJ3TFpxWWhNN3VhanhSWnA0ZW1rck5Tam1fTHlnNHNBNFJybFFURHhPTVRRa0JVWEdQQVBrcTl1U3ZuYWc2bl9yTGNJMlVrNDFPeGxZUDA2R0VnM3otV2pZa3NhMWk3ZXVB0gHDAUFVX3lxTE5YX0ZiMkhFT3JIT0Rad2VlVFpjaVVacUxmckJ1TThaT0daeU9XVmM5UVRYQ0lwN0l5ZGZqVVdQVWhrdHdDU0lEcENIWjdIaXZWZlozQ2pDQlRtRTUzdWJkMjQ4Z2FQWmg3V1FaRjRCWFptLXVZMm5HOVVxcjRuWHhBcXNDZTM4ZUI5WXBlQjl1Y3VBOVdyMnM1OXBDaXBEUkpKOC00Q2s2ZkRyZkVyM2JMTjVfMVhLd3Q0R1VhM1lILUlxdw?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:21:00 GMT",
+    "author": "Al Arabiya English"
   },
   {
-    "title": "France moves to normalise ties with Israel without demanding concessions on Palestine - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUS1DZVY5cmJ0aG5YVzBvUURzNkI0cXV1OTdhWmt3V3d3MGhHbG91dm1EUVAtVktpYk1kdVpvSG1OclhtNms1TzlJbWIxY1ktZWxVaFdJTmdWaTdIRzAyWkhkSE9ScVNTLWtFZjNaY29FeW00Vkw1b25QSWhEX3MzdEtFcnBnNU1PZGxkYkVBN0h2Q0dxbm1zYkRndlgwV3ByYzdrMEQzQ2IxVk9oMWc?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 18:49:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday - France 24",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFlvY0w4Ui1nZld0aTc1QUw3Wk9PaHlzNEtMNDJoQWpxMVdnb3d6aWt5dFR4NFMtQXRHMkRHNmZINVI5ZXp2TDRFUm5pX1Zkcko5RGllb0R1U1NEUVRjaUtTV1RMVEFxb1lNUjVaT3BBdF9YZmJaWWN3b0ZvdzhiUWhYLTJiVnRBUk1QLVlUekFGMi1scDVmQWdNYXdvOXlMNHRZdHRSenFvZmJVUTRZQVFFSmJXYkEx?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 20:05:02 GMT",
+    "author": "France 24"
   },
   {
     "title": "San Francisco 49ers Host the Middle East's Largest-Ever Youth Flag Football Tournament - 49ers.com",
@@ -792,34 +792,22 @@
     "author": "49ers.com"
   },
   {
-    "title": "Iranian media alleges assassination after 'senior expert' killed in car blast near Tehran - report - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRGZXN3J1S09aczdRUzNTUGlWWUxNMTItc2RpQ0NrQUdLdjlzUTVuQTU2R1RFRnQyb2NUWGhOckdZRVZqSmd5UGxVd2hZWUdObENoMFNReng2MzZBZE5iOTBMaUFQbllfMEE?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:49:08 GMT",
-    "author": "The Jerusalem Post"
+    "title": "At least 57 Palestinians killed since Eisenkot took office 10 days ago - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSV94ODBBbEtLdzM3SmNnOUFKdGZCS1k0eVN5OUlsMEFaWEoxRnA4akV5dUpWejh1S2kzUmhnLTRwYmdSVXBGYVluMk80UFhYdjEtZTVVNUM0UnRyaW9zakExR281Nnc2MU1Ta2pPcFdxOEZGbFZCLVFzcVp3V29BWDAxYkdzeWppcFhlZUo0ZTVQVllSR2lfdVIxT2I?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 11:18:00 GMT",
+    "author": "Middle East Eye"
   },
   {
-    "title": "Indonesia should send students to the Middle East to study more than religion - Middle East Monitor",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDNPeXpKZkZiazFiRVZFYVROR1N4QzZWUEVENXRaaGFxQmxjRkRITTE5ZEwxbjF6eDZOS2VwemJtOHIzaVJtcXRxVXlRTC1YOU9qZFh1MEpQemRxckgyb1ZOeEtNZ1NIT05UTGtNUVJrX3Q2UVhMM2trQWQ4N3FGbUItMGlOM05rNWlEek82YlJCbjZQYmFQZ3IzeW93RV9yNzFmVWFVZVR0Sm0wRFRwU2FEZUFGajZZX2FWSS1B0gHDAUFVX3lxTE9WWktxem02Z29lczNyeUhJMVJ2WkRuWWk3aGRUODc3Vkx1eE9MZEo0VkwtX0l6Sm1pcEZBNE1tSHZKQmhWNEpFRS1HM0FoM09GMHFqandNNnRnSXUzeFhDVjIzYnEwWlc0ejROSlZFc2pkVzFXWEkyaFoyUF9lczlQemt1eWJxV0pEWmRkeVFVRkhnZVB5al9pZzJLc1MzRW5rRUZXNDRtN3pFSlN6ZmVBWHNOU0t0bWhlZVJKRFZXZGhuVQ?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 15:31:00 GMT",
-    "author": "Middle East Monitor"
+    "title": "Freshfields partners quit after leaked comments about Middle East - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 13:59:18 GMT",
+    "author": "Financial Times"
   },
   {
-    "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 23:37:59 GMT",
-    "author": "Bloomberg.com"
-  },
-  {
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:57:08 GMT",
-    "author": "BBC"
-  },
-  {
-    "title": "Can Asian oil buyers win better terms amid the Hormuz disruptions? - Middle East Monitor",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0ZlSmQtemcxODBwN1drUExVdXF1QlBYNnhaUVJXY0Q5UFJvUVlNOWRYN0x6Wl9HSWNzR05fWDYxVlpuNVV1ejhRWUtwY2pDNjFmdWFvQnBtSXMtb2prcGFNOWdnUGlFdF9VX05ZODdIQkpETXFNcGxGZEM1WXN0VzZSbkRtQjlVS1ZJZmd1TGxsZjE3WWJYX0JvdkJnMHJjUTg3bUtHenZsQkcwREHSAbMBQVVfeXFMUGQwU25nYnV5WkZpSVZZSGY0QTBKUU9FT0QtUE5QaHJFV1haQ0xfeUNoUUFVMnZ4R3FoYmlPb3BDbEQtMWJEM01USWJETmRsRDlHcVc5cVQxb1VhTUs2ZXhSMWh2bmRvcTZrLVVWcDQwbmd1dHIybGpaZEdrRm9tZEhNbkRGS2VnMWFrUnZJSm1sVTdHUUhMVmRrSXQ5Ym8yeHJWS0w2TTA3Z2dnNG9VSVY2TXM?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 16:47:00 GMT",
-    "author": "Middle East Monitor"
+    "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmlQazUwOWJRZkVFZU42OGtGckJwNEZmN3JiWE1aZ3BLZFFER29nS3ZXWS1ha3FXbEF1dWxaZ0ZWMDA1T0xxR0lLMnNTdU1hVkZTVHRQbjhxQU9LZmlCVWRsUUhEOF82WUZYZE9mdGlDWF9qS2dsX01zVy1yZ0RHZlpDM3ZNb2hjOHNIbjZqeHdxOTgxRWZZOHRnVUNDRVBzT1lFV0NRckoyMlBqSG5WRzFWSlVZZ9IBuwFBVV95cUxOTXc2REZpZThEMkpLRTZ1ZU05SnR0cWlJeEdYVUttaVZDYV96eHVOQU1kNGdoU3cxTXZlTDd6V1NzZ3p6TnFLU3Y3OXNtZFlDWG5JVWNSbHgwTlliRmZOa2dublV4d3A5MVBXU3MycTVGaDVaWmZhTFh0bDE1Q0dRREhEdk5MeXJIQ1ltXzdwSThBZHhHQ3N5eENRNUM5M0s4UWRtVTNaQVQ1LWpUcHJvOV9IQWZsYzVhQlNB?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:40:13 GMT",
+    "author": "Al Jazeera"
   },
   {
     "title": "Iran Update, December 18, 2026 - Institute for the Study of War",
@@ -828,10 +816,52 @@
     "author": "Institute for the Study of War"
   },
   {
+    "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 23:37:59 GMT",
+    "author": "Bloomberg.com"
+  },
+  {
+    "title": "Indonesia should send students to the Middle East to study more than religion - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDNPeXpKZkZiazFiRVZFYVROR1N4QzZWUEVENXRaaGFxQmxjRkRITTE5ZEwxbjF6eDZOS2VwemJtOHIzaVJtcXRxVXlRTC1YOU9qZFh1MEpQemRxckgyb1ZOeEtNZ1NIT05UTGtNUVJrX3Q2UVhMM2trQWQ4N3FGbUItMGlOM05rNWlEek82YlJCbjZQYmFQZ3IzeW93RV9yNzFmVWFVZVR0Sm0wRFRwU2FEZUFGajZZX2FWSS1B0gHDAUFVX3lxTE9WWktxem02Z29lczNyeUhJMVJ2WkRuWWk3aGRUODc3Vkx1eE9MZEo0VkwtX0l6Sm1pcEZBNE1tSHZKQmhWNEpFRS1HM0FoM09GMHFqandNNnRnSXUzeFhDVjIzYnEwWlc0ejROSlZFc2pkVzFXWEkyaFoyUF9lczlQemt1eWJxV0pEWmRkeVFVRkhnZVB5al9pZzJLc1MzRW5rRUZXNDRtN3pFSlN6ZmVBWHNOU0t0bWhlZVJKRFZXZGhuVQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 15:31:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "Iranian media alleges assassination after 'senior expert' killed in car blast near Tehran - report - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRGZXN3J1S09aczdRUzNTUGlWWUxNMTItc2RpQ0NrQUdLdjlzUTVuQTU2R1RFRnQyb2NUWGhOckdZRVZqSmd5UGxVd2hZWUdObENoMFNReng2MzZBZE5iOTBMaUFQbllfMEE?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:49:08 GMT",
+    "author": "The Jerusalem Post"
+  },
+  {
+    "title": "Can Asian oil buyers win better terms amid the Hormuz disruptions? - Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0ZlSmQtemcxODBwN1drUExVdXF1QlBYNnhaUVJXY0Q5UFJvUVlNOWRYN0x6Wl9HSWNzR05fWDYxVlpuNVV1ejhRWUtwY2pDNjFmdWFvQnBtSXMtb2prcGFNOWdnUGlFdF9VX05ZODdIQkpETXFNcGxGZEM1WXN0VzZSbkRtQjlVS1ZJZmd1TGxsZjE3WWJYX0JvdkJnMHJjUTg3bUtHenZsQkcwREHSAbMBQVVfeXFMUGQwU25nYnV5WkZpSVZZSGY0QTBKUU9FT0QtUE5QaHJFV1haQ0xfeUNoUUFVMnZ4R3FoYmlPb3BDbEQtMWJEM01USWJETmRsRDlHcVc5cVQxb1VhTUs2ZXhSMWh2bmRvcTZrLVVWcDQwbmd1dHIybGpaZEdrRm9tZEhNbkRGS2VnMWFrUnZJSm1sVTdHUUhMVmRrSXQ5Ym8yeHJWS0w2TTA3Z2dnNG9VSVY2TXM?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 16:47:00 GMT",
+    "author": "Middle East Monitor"
+  },
+  {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:57:08 GMT",
+    "author": "BBC"
+  },
+  {
+    "title": "Israel’s Eisenkot condemns violence at anti-government protests - The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1RnYkJFMGVLak85aEFoa2hEbWpsQ0ROUWhoQ3dqdm9MemJMREZhMzNacVVDRlEzVkYwaWk3dUFNVldfRDR6TVJnQ0FsaGRWV3JSLVR5NmlLWUk1Z0ZrYkRtbFF5T1I0LS0xdWZwMU9MZlFyNm9sQmJvSlBjNU1mYjh0V2tJalZrWnFHZldia1dmbEZybXVpQXNsaWVRRlV1WVE?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "author": "The Washington Post"
+  },
+  {
     "title": "Lebanon On Edge After Two Hezbollah Supporters Shot Dead Following Beirut Demonstration - i24NEWS",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclJCb09yVWFCZTZWQnl3SE1OekdpWmU5RHZDTnFGZHNlYnF5bTMzdWdhLUJHQ2thaTAyUTAxYmVRNnlZM3RoUFgzaGNoV2Z0dlRZSUdVOGFUNGFzRmQ2QkdjUmdmQ3QzT3VhMHRUTzRWSDJoWnM3elpJM2lKWnAzWU9qM1pSRGdDUm9xazVmMjBCcFpmbF8xZjRqZmdBU1J0eUh0NGxWVUFERWtPRTNvV1luX29ocjNoZzF1NDY1NElzdlZYRWw3WWNTTTU3d25SMDFpNHMwTXBVQThCeS1RV2k0aw?oc=5",
     "pubDate": "Sun, 20 Dec 2026 17:00:00 GMT",
     "author": "i24NEWS"
+  },
+  {
+    "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 00:57:00 GMT",
+    "author": "Middle East Eye"
   },
   {
     "title": "Expert reportedly tied to Iranian nuclear tech firm and his driver killed in car bombing near Tehran - i24NEWS",
@@ -846,22 +876,10 @@
     "author": "NBC News"
   },
   {
-    "title": "Israel’s Eisenkot condemns violence at anti-government protests - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1RnYkJFMGVLak85aEFoa2hEbWpsQ0ROUWhoQ3dqdm9MemJMREZhMzNacVVDRlEzVkYwaWk3dUFNVldfRDR6TVJnQ0FsaGRWV3JSLVR5NmlLWUk1Z0ZrYkRtbFF5T1I0LS0xdWZwMU9MZlFyNm9sQmJvSlBjNU1mYjh0V2tJalZrWnFHZldia1dmbEZybXVpQXNsaWVRRlV1WVE?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
-    "author": "The Washington Post"
-  },
-  {
     "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say - CNN",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw?oc=5",
     "pubDate": "Sun, 20 Dec 2026 15:15:10 GMT",
     "author": "CNN"
-  },
-  {
-    "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 00:57:00 GMT",
-    "author": "Middle East Eye"
   },
   {
     "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel - WSJ",
@@ -870,22 +888,10 @@
     "author": "WSJ"
   },
   {
-    "title": "Nissan Middle East - Patrol · One Icon. Three Bold Expressions — LBB - LBB - Little Black Book",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdjRZdEgyQVQxUEpZb0RXVHZwR3RXdURJNUN4NXZ0dWZHMl9TcGJZM0hjT0pQQUJDellxd1h6Q1lCYXgtLTRWMg?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 20:49:38 GMT",
-    "author": "LBB - Little Black Book"
-  },
-  {
-    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 13:26:34 GMT",
-    "author": "CNBC"
-  },
-  {
-    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFJTanZwRmh2cUJhZ3JjUmk2NWtDc3hqVWVQOS1zYW1CX09hcmhlOWszWTNaUHFCRTR2ZzlEa1RoY2x6Z2JadkFiRHRTZ2preVJVb000X2gySTlpRHNQZ0RybS1ZeldNV2VEbTRoYmVsQ1BJUkxfOHdhMmRNbFdlbTVJUlBXZDduMThfLWFnemx6NVJNeFA5T3cxSG5YMlR0WHRiaUcxc2VnVUtaM3FBRWZOREEySVNX0gG-AUFVX3lxTE1tQk5WbHZnYi0wYUl1ZHF4UnM3bW1rUWttd0dVbG1KVTM0dW5EZ3BhNnp2dDQ1X1N6RkQtbjM1X3g2UWpIdWZ3ZzQyMUE5Q3FNM1JaMTlOUEF2YlhDSm9mV1ZnRG9ucWhIU2VjRVhPMVBxXy1Pd1JLODFsQU54emNFZGhpVkZhd2NaN1ZLaEZtLTV6cXJPWktsYlBpcFA4WlRZWHd4bzZHR2V4cnFTM1IxRlNlNVVEZnN6OThfc3c?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 20:05:23 GMT",
-    "author": "Al Jazeera"
+    "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHVRdXc2Vk9OekxhOWJiWFdpcEtmV3hGLWdpelRycmNBNkpLazBJdWN5QkdfYjRsTWdNWlNtRmswNUp0V0x6bklnQVBUaVpjV3J0ZkZrTTE2aUpNaDQyLU01a1VHQXNUZHMybmx1LWdFeW1EV2FSS3FTQ1l0MnNWY2xJYXFRemdIb25MR0RHeFRCSjRiUUI4WmQ1cHJxRzNWam53NUw5dVBZYzZMdG5MOFdXMlhuQ0RUdWdKV3RORHlVbFp5?oc=5",
+    "pubDate": "Sat, 19 Dec 2026 21:21:00 GMT",
+    "author": "Middle East Eye"
   },
   {
     "title": "Yemen's Houthis say Saudi strikes kill seven in Sana'a - Middle East Eye",
@@ -894,22 +900,16 @@
     "author": "Middle East Eye"
   },
   {
-    "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHVRdXc2Vk9OekxhOWJiWFdpcEtmV3hGLWdpelRycmNBNkpLazBJdWN5QkdfYjRsTWdNWlNtRmswNUp0V0x6bklnQVBUaVpjV3J0ZkZrTTE2aUpNaDQyLU01a1VHQXNUZHMybmx1LWdFeW1EV2FSS3FTQ1l0MnNWY2xJYXFRemdIb25MR0RHeFRCSjRiUUI4WmQ1cHJxRzNWam53NUw5dVBZYzZMdG5MOFdXMlhuQ0RUdWdKV3RORHlVbFp5?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 21:21:00 GMT",
-    "author": "Middle East Eye"
+    "title": "Nissan Middle East - Patrol · One Icon. Three Bold Expressions — LBB - LBB - Little Black Book",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdjRZdEgyQVQxUEpZb0RXVHZwR3RXdURJNUN4NXZ0dWZHMl9TcGJZM0hjT0pQQUJDellxd1h6Q1lCYXgtLTRWMg?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 20:49:38 GMT",
+    "author": "LBB - Little Black Book"
   },
   {
-    "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0dmWUwwd3BwNlI2aGxTMmliY2RicTUzRks2LWZzLU5vdjFTc1J3RGtleTYtQThDSjRlTS1qRlE1djc0SklzcnRDUTNBZTBYOG9lY3JIcHNQWmVURmdpLW55VURzbTJvODRwUHFXOGhJYmZ2cUtKYUp3ckxURncxYVhQVVpQQlh6N3FxZ3ZjOEFqN2pwOEtTSTZ4Zm16YUpWeGtHeXhsTWZKZ0g4Mm54VHZ1NnpKU1lKLVZZTWJxR1AwRElweXJsd0JmLW5Gc281d1o3QWlPcw?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 21:36:25 GMT",
-    "author": "Anadolu Ajansı"
-  },
-  {
-    "title": "Netanyahu allowed Qatari funds into Gaza despite warnings of Hamas military funding – report - i24NEWS",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUG93MXpIZlFEZEoxN013cjhTY1NURnU0akdaZFVzX3Q1eTVYSERtTmNsSmFiUFpUN21mR3lCZkJJSXhRZFZ3S1UtZTZrcTlfRjN0SW5CcTJMWS1xUmZsLWN4c2kxT1ZRcnQ3dzFEbnE3MDlzLWhldWtrUk9NNndqQW5mYnNUcUp5Z0NqbU5EaDZHang5b0RlZ3NJenZKQnNXQlRYQjM5RHlwMVRIQmx0d0NUQ1lEMUNpRlFlaTE3Qm84cU5Hdkc4SFJIUGFtaFJvR2VHZ0ZkTGZta3p4UTYtSE9Kd2xfSlYxOXlxY0toeDNkTXlN?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 10:33:14 GMT",
-    "author": "i24NEWS"
+    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFJTanZwRmh2cUJhZ3JjUmk2NWtDc3hqVWVQOS1zYW1CX09hcmhlOWszWTNaUHFCRTR2ZzlEa1RoY2x6Z2JadkFiRHRTZ2preVJVb000X2gySTlpRHNQZ0RybS1ZeldNV2VEbTRoYmVsQ1BJUkxfOHdhMmRNbFdlbTVJUlBXZDduMThfLWFnemx6NVJNeFA5T3cxSG5YMlR0WHRiaUcxc2VnVUtaM3FBRWZOREEySVNX0gG-AUFVX3lxTE1tQk5WbHZnYi0wYUl1ZHF4UnM3bW1rUWttd0dVbG1KVTM0dW5EZ3BhNnp2dDQ1X1N6RkQtbjM1X3g2UWpIdWZ3ZzQyMUE5Q3FNM1JaMTlOUEF2YlhDSm9mV1ZnRG9ucWhIU2VjRVhPMVBxXy1Pd1JLODFsQU54emNFZGhpVkZhd2NaN1ZLaEZtLTV6cXJPWktsYlBpcFA4WlRZWHd4bzZHR2V4cnFTM1IxRlNlNVVEZnN6OThfc3c?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 20:05:23 GMT",
+    "author": "Al Jazeera"
   },
   {
     "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East - U.S. Central Command (.mil)",
@@ -918,16 +918,28 @@
     "author": "U.S. Central Command (.mil)"
   },
   {
-    "title": "PA's Hussein al-Sheikh: New Israeli government judged by actions on ground - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwMmc0Y2pnZjktM3cyMGltMGZoaHBXSG4yb3B1cF9lVkRkczNpaXNEbVBJQkVmV0dlN1ZyYUZUdkVaamR3OTROeWRhWjBUSktPWkZqdTJ2UlF6UFdw?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 22:15:59 GMT",
-    "author": "The Jerusalem Post"
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 13:26:34 GMT",
+    "author": "CNBC"
   },
   {
-    "title": "World in Brief: Netanyahu tries to topple Israel’s government; America blames Russia for Serbia blast - The Economist",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2RYQ2FYWU81X3B1cU80UEVrcnJDYUhxSHZLbWZnNDN6dFlKdFdFaDN2b01Qc0k3ZnRVLXZNaUQya1Q5Nmx4aTh1amJhRDJ5d1dBb19xU1U5Nmg4UGVxQ2ZwZ1lNRU1XMGs5VjVJdUhZd1FVdWpDcnhYNVNtQWdlWkhVR1FIRndic2wwa3JNZ0l2YlpiVVVv?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 15:46:19 GMT",
-    "author": "The Economist"
+    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+    "pubDate": "Sat, 19 Dec 2026 21:33:00 GMT",
+    "author": "Reuters"
+  },
+  {
+    "title": "Netanyahu allowed Qatari funds into Gaza despite warnings of Hamas military funding – report - i24NEWS",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUG93MXpIZlFEZEoxN013cjhTY1NURnU0akdaZFVzX3Q1eTVYSERtTmNsSmFiUFpUN21mR3lCZkJJSXhRZFZ3S1UtZTZrcTlfRjN0SW5CcTJMWS1xUmZsLWN4c2kxT1ZRcnQ3dzFEbnE3MDlzLWhldWtrUk9NNndqQW5mYnNUcUp5Z0NqbU5EaDZHang5b0RlZ3NJenZKQnNXQlRYQjM5RHlwMVRIQmx0d0NUQ1lEMUNpRlFlaTE3Qm84cU5Hdkc4SFJIUGFtaFJvR2VHZ0ZkTGZta3p4UTYtSE9Kd2xfSlYxOXlxY0toeDNkTXlN?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 10:33:14 GMT",
+    "author": "i24NEWS"
+  },
+  {
+    "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0dmWUwwd3BwNlI2aGxTMmliY2RicTUzRks2LWZzLU5vdjFTc1J3RGtleTYtQThDSjRlTS1qRlE1djc0SklzcnRDUTNBZTBYOG9lY3JIcHNQWmVURmdpLW55VURzbTJvODRwUHFXOGhJYmZ2cUtKYUp3ckxURncxYVhQVVpQQlh6N3FxZ3ZjOEFqN2pwOEtTSTZ4Zm16YUpWeGtHeXhsTWZKZ0g4Mm54VHZ1NnpKU1lKLVZZTWJxR1AwRElweXJsd0JmLW5Gc281d1o3QWlPcw?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 21:36:25 GMT",
+    "author": "Anadolu Ajansı"
   },
   {
     "title": "Security Council, 10279th Meeting (AM) Middle East, Palestine - UN Meetings Coverage and Press Releases",
@@ -936,10 +948,16 @@
     "author": "UN Meetings Coverage and Press Releases"
   },
   {
-    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 21:33:00 GMT",
-    "author": "Reuters"
+    "title": "World in Brief: Netanyahu tries to topple Israel’s government; America blames Russia for Serbia blast - The Economist",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2RYQ2FYWU81X3B1cU80UEVrcnJDYUhxSHZLbWZnNDN6dFlKdFdFaDN2b01Qc0k3ZnRVLXZNaUQya1Q5Nmx4aTh1amJhRDJ5d1dBb19xU1U5Nmg4UGVxQ2ZwZ1lNRU1XMGs5VjVJdUhZd1FVdWpDcnhYNVNtQWdlWkhVR1FIRndic2wwa3JNZ0l2YlpiVVVv?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 15:46:19 GMT",
+    "author": "The Economist"
+  },
+  {
+    "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczRaS3lOTzNNUVFISHhaOXl3T2pPV3pDdENaZW9COTRvRGZMWHdqQUs3MU1wem8ydTd6TzF1a0tRVzRtN0ZFVm45Mjg1UXlJemg4a05Mc2twRUtrdTZISnhfcEZ5VjFWNFB4SzVUNjBqRTJDa2JPcGhSMVA4U21Fc1NkNEJGNkc4Tm01VU1taEdhaHNNNnFN?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 16:34:35 GMT",
+    "author": "The New York Times"
   },
   {
     "title": "Will Israel’s Diplomatic Reset Extend To Ukraine? - Analysis - i24NEWS",
@@ -954,16 +972,16 @@
     "author": "WCAX"
   },
   {
-    "title": "Which economy did best in 2026? - The Economist",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 15:56:00 GMT",
-    "author": "The Economist"
-  },
-  {
     "title": "Resilience Challenges and Strategies Around the World: The Middle East Experience. Part 2/2 - The Business Continuity Institute (BCI)",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNHlqMzZsLTBZS2lGdHNiZnRBanNMNWFwTVg1T05CbFJQZjlhOHNFSzRnXzlyYW5BLWtKVTdjb2dickVPQWRqSG9pMmZLX1M1T1RUajZ6ZF9oY2YxTERXTkg4amsybDczYVFBNkt4eHlZMTlHUnlKWmpSWjdlRkp0WW9mNEJFNG9ad2s5ZjZJTXFkU2RKQ085c1hONDdNYl9uR1lHRmtzOXFiV19mOUpyNl9vYW1iWkxkSHlKV2FCZw?oc=5",
     "pubDate": "Fri, 18 Dec 2026 14:50:47 GMT",
     "author": "The Business Continuity Institute (BCI)"
+  },
+  {
+    "title": "Which economy did best in 2026? - The Economist",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 15:56:00 GMT",
+    "author": "The Economist"
   },
   {
     "title": "Where Does Iran Put Its Unknown Soldiers? - Middle East Forum",
@@ -984,22 +1002,16 @@
     "author": "Al Arabiya English"
   },
   {
+    "title": "Middle East Respiratory Syndrome returns to China after 11 years: 3 infected, 1 dead - Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSE8zNUVCS08tQ2dXUS1fRFhkS1phcFBiZEpZMWphTlhKWHB5V2VnT05WZHJaZnlwTFdtZHlyOXMxOFRQWUM4M1VVWmN0STQxZ2dGSE1FckU3NFdNUGFCeUo4eTJQd1FmSmxkdWx3Zk5Ub25UMFU4RjlhN3VtVzZSWmFlYjhmU0NUSzdlc2Q2VFhUVThPVFNPRElBUlJ6UE1IaXVkUG1aZFBYTy1JTWI5RDFLd09kNjUtc3hHcnplSkRxdlJDYmQ40gHMAUFVX3lxTE1WY0hZMU9qelRzcVBQXy1fRnZrN05wcm96OFNSWndJMGpRNXhYcFN1UVF5bl9YRnAzaUVYX0ZLWUF2QWMzSmNYX0JKbzVxX2dYS0xTVHBxUmt3WGZlZzJoMU9Bc3BOUm1UM18wZFE0ZTlHeTg2NkpNLTU3dmk2bDlMcExtc3BPRzdOWHExbFFqUjJHMVlXZ3NNNVVFYk5RYWJ5YnVGWGlHbVFObjN3ZVkwQ3BTdm5vZl9EU2hpU2ZmUjJmTU5DSmpTUE03dA?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:06:10 GMT",
+    "author": "Firstpost"
+  },
+  {
     "title": "Explosion near Tehran kills two in suspected assassination - Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5",
     "pubDate": "Sun, 20 Dec 2026 15:04:10 GMT",
     "author": "Al Jazeera"
-  },
-  {
-    "title": "Pedestrian dies after Saturday evening crash near Lebanon - OzarksFirst.com",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRmo2ZXY3eGhXSXpOd1RrdWotRVZpbnhycXUzVXllX0ctV2RHMTNuZnQtbHhlbm9mYmM1SlBkY2YteTJhOEx5WDRsdXBWV1dEUjRxZHRRWHlrM0ZpRF93OEFFV0F0RXZtQTdoNjZNdGtLZWdIR1I40gF8QVVfeXFMTnluWm11cWRLVnZ2SG56YzMtaTVZOC1vVGhEcGRrLTBfOXdPbDNGci03aXBadE9PVGxSSzNEWmI4blA1RldKU2ZVdkpVRVBzM0dad21fX1lhTnM1REUzUU5PRlY4a0VrMWpOcWhnbDNJd0h4SmRxQ1l6UF9qVA?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:25:53 GMT",
-    "author": "OzarksFirst.com"
-  },
-  {
-    "title": "One killed in Hezbollah rally against disarming attempts by Lebanese gov't - Haaretz",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFI2STNIWkJBYTd3TWVJZ2hycHhsdHhQaFpxby15Qnk1bC1Lb0JkNFVVU3FCT3g0ZkctN0FPOGNNbXA1aTFLUllGVXpJRkpiWlVpZ2JzNXdDWGlWbkszVnF1T2MwcHI4MmlsVGI4RFpWbVRsMzh6c0lGQ0JubEUwNTRpamdpME9pMXNDZ0xoLWNqbjRxSHRZcXJzYlhGU3p5ZU1fMHgtLVRLYXZSS3JIZWIwYTdtSkhUOGt3emxpVUU2Mmhud2RxaE5DTVh1QkZ3YWxnOTZkYzdpVkJrNXVlQ0Y2VFFFa0h6b0I2U3NNVTBvSmhfZWstTG56dENBUGpDZEViSUxSUTREZHhUckpxTUU1bnhzM1dWNUE?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 14:57:00 GMT",
-    "author": "Haaretz"
   },
   {
     "title": "Middle Eastern shipping faces a crisis! Iran escalates attacks, pushing Brent crude above $90 per barrel. - Moomoo",
@@ -1008,10 +1020,22 @@
     "author": "Moomoo"
   },
   {
-    "title": "One killed, three injured after Hezbollah rally in Beirut, security officials say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFEzVVV5QUZqTzBXRWpRMmlUSUNHY3dZX2MxZ0dybzloY05KcXJTMHM3czlpVHVnbk9WSF9yU0lmX0I4WE9laktwc2hBVDVqd09FVWhwNDJXaW5oenNPNWtGS1E3WGNzVGZVclZ2OGdYbDdqMHg2VHJKMW5rNU1BVER6RnhfUkpQQVdBTTlPVHBLT3B3X2JsLVR2Sm5ITmEyV25rY1VrV1k0dXdoVks2OUFmRF9CUE1kZXNyRjA5QnpwQWlUQmltWWxn?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 14:51:43 GMT",
-    "author": "Reuters"
+    "title": "Brent Nears $91 as Iran Expands Middle East Ship Attacks, Houthis Strike Saudi Port - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU2tiZ3g2N0NZTU5rTWxQNHNFR3pxWkJMc3A4QWE5UnpoVGhDLVFYdEVRUmVaQ2hvSlhvNVdyaWw5SEtCQ255eTRmSUVtVUF1SjU2TQ?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:05:39 GMT",
+    "author": "bloomingbit"
+  },
+  {
+    "title": "Pedestrian dies after Saturday evening crash near Lebanon - OzarksFirst.com",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRmo2ZXY3eGhXSXpOd1RrdWotRVZpbnhycXUzVXllX0ctV2RHMTNuZnQtbHhlbm9mYmM1SlBkY2YteTJhOEx5WDRsdXBWV1dEUjRxZHRRWHlrM0ZpRF93OEFFV0F0RXZtQTdoNjZNdGtLZWdIR1I40gF8QVVfeXFMTnluWm11cWRLVnZ2SG56YzMtaTVZOC1vVGhEcGRrLTBfOXdPbDNGci03aXBadE9PVGxSSzNEWmI4blA1RldKU2ZVdkpVRVBzM0dad21fX1lhTnM1REUzUU5PRlY4a0VrMWpOcWhnbDNJd0h4SmRxQ1l6UF9qVA?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:25:53 GMT",
+    "author": "OzarksFirst.com"
+  },
+  {
+    "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 22:03:00 GMT",
+    "author": "Nasdaq"
   },
   {
     "title": "Iran intensifies attacks on Middle East shipping, oil prices rise - Crypto Briefing",
@@ -1020,22 +1044,10 @@
     "author": "Crypto Briefing"
   },
   {
-    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 09:44:18 GMT",
-    "author": "Al Jazeera"
-  },
-  {
     "title": "At least one person killed after Hezbollah stages largest anti-government rally yet in Beirut - France 24",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjJCOTA0VDY5RUNSMU5XN3pJSXAwMGZvMm9WMWNnM0ZOalZxRWZVbkJjRm5lVzhPVTlSazN1R21TRXFxZlpkXzVfc0oxcnFsTGRoZ1g1OWpxV25ERk1WeUdhcFpxWGtjSUF1bVNlazNkYnAxZEVLQzh2SHQ3djVBUzExSkhEbUxoWWtVUl96Zzc2d29kV0NpaUJYUHpMUkNVTmpNMkROQjFBcXFybUVqTHpEcGQtaVlEOHN0NQ?oc=5",
     "pubDate": "Sun, 20 Dec 2026 08:30:52 GMT",
     "author": "France 24"
-  },
-  {
-    "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5",
-    "pubDate": "Fri, 18 Dec 2026 22:03:00 GMT",
-    "author": "Nasdaq"
   },
   {
     "title": "Iran sanctions hit 12 firms, 1 ship - Oil &amp; Gas Middle East",
@@ -1056,28 +1068,10 @@
     "author": "Oil &amp; Gas Middle East"
   },
   {
-    "title": "Saudi Arabia issues emergency alert for capital Riyadh, surrounding region - Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlJlb0NxZlJCankzT1VTaXVzXzJCcVZId3FDQzM2ajhtcjdqS1BBUUFRengxcGpHeWpZNnJsMXI0MldZSWRtZDNfeDBFdTBJRWZmOG1mcVM1WGlUYW55WXJJZ2pod204dG5NZHZBNms2Z2VSbEQwOWE0SHN5bnRRRDVhMlVUUUhlZXE3aXZ5RUlhdnhrcXN0aHEyaGZxbHBFMDVmUlJfZ05RNS1DSnJJZVY5eUpvNmx1UEE?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 00:00:42 GMT",
-    "author": "Anadolu Ajansı"
-  },
-  {
     "title": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president - NBC News",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHdSZWhSczQxTmxYUlhqSk9rajF4SzBqRmhiRjgwMklld0prZlI0eTdxSjd1bFRCZ1RjUXpQQzJkVXJaaHBTQkRBNl9MbGNLSTRmdGI2NzlJazRjOWNpMVNyZFBYWHdrSlY3Z1BqcVJuTzZfOEpqU3poSHJYdzF4LUI5YmlYdXpSWFBBYS1MdmpDZDduWVd1blJLRTBzTTA2SmoxUGN6S21wdE1Ybm1ZUTQzTG4?oc=5",
     "pubDate": "Mon, 14 Dec 2026 20:05:20 GMT",
     "author": "NBC News"
-  },
-  {
-    "title": "Israel grants final approval for 560 new settler homes near West Bank village - Arab News",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHk5Y0JWOEhEQVVLS1BnUVF6S2xpQTZ0LUI4TTFGRzdDbnJ4UUJ2WkZfbWdLR0lhY09RYld2aWV1UG9SZnMwUUdEMDN0d2NIOUF2aWNreTlpc3pyZlBGUFktRTlBMF9yS0lvbXlOQUhsWk9TN2ZmRE5OVDJndUxHMkpYZS13dk1QM1JYcEEyLWdnMkozUGkwV1JDd0g3dFZtZENRWkFzQXZVZEt1Q09Dd1JTMGJ5MHZYdHJQUW9lcw?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 19:32:56 GMT",
-    "author": "Arab News"
-  },
-  {
-    "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz - Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1Uza0VNN1FscGJKd1R3U09TWnFNYUNEYmlqTGpBMm9GQ2xuSDhpdnI2WHpqU1p2WkZYeXdDTlZEV0pHZnBTMUdZdmhseEljSGw2RXRaSjh5UmVCdVRJY284VXRtekRpWTk2M2wtZEp6LTAwcDk1QkxVaXdCaTJhaW44QVNuSW1uN1FkSEJWOXNMWkNjdVpTaTAtM2I0SkZDNXdjTg?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:20:17 GMT",
-    "author": "Anadolu Ajansı"
   },
   {
     "title": "Why Hollywood is turning to the Middle East - CNBC",
@@ -1092,16 +1086,22 @@
     "author": "NPR"
   },
   {
+    "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz - Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1Uza0VNN1FscGJKd1R3U09TWnFNYUNEYmlqTGpBMm9GQ2xuSDhpdnI2WHpqU1p2WkZYeXdDTlZEV0pHZnBTMUdZdmhseEljSGw2RXRaSjh5UmVCdVRJY284VXRtekRpWTk2M2wtZEp6LTAwcDk1QkxVaXdCaTJhaW44QVNuSW1uN1FkSEJWOXNMWkNjdVpTaTAtM2I0SkZDNXdjTg?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:20:17 GMT",
+    "author": "Anadolu Ajansı"
+  },
+  {
+    "title": "Israel grants final approval for 560 new settler homes near West Bank village - Arab News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHk5Y0JWOEhEQVVLS1BnUVF6S2xpQTZ0LUI4TTFGRzdDbnJ4UUJ2WkZfbWdLR0lhY09RYld2aWV1UG9SZnMwUUdEMDN0d2NIOUF2aWNreTlpc3pyZlBGUFktRTlBMF9yS0lvbXlOQUhsWk9TN2ZmRE5OVDJndUxHMkpYZS13dk1QM1JYcEEyLWdnMkozUGkwV1JDd0g3dFZtZENRWkFzQXZVZEt1Q09Dd1JTMGJ5MHZYdHJQUW9lcw?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 19:32:56 GMT",
+    "author": "Arab News"
+  },
+  {
     "title": "Baghdad, Beirut challenge the power of Iran-backed militias, Hezbollah - The Jerusalem Post",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rOHM0MXNzU0tyRVdRbEZvV1BOQm9JTm1FSl83Ymk5Tl9SUEN3WXlib1Z6UGxaak9KT21pT2hrbkFES1gzX0RrV2EyLTN3aTVfb2ZMMG9Xc3pCLXpX?oc=5",
     "pubDate": "Sun, 20 Dec 2026 16:19:31 GMT",
     "author": "The Jerusalem Post"
-  },
-  {
-    "title": "Pakistan says four nationals killed in Iran - Al Arabiya English",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXR6Tk9abkdnLUZnVXRhUzkwaEpPVFppNVhfOWYyNlA2eVBLQmJsRW9yWFVXZDdDcnh5VjZtV2ZjMzU4Uko3VnZObGF0b05LNEtNcExFMGFqbVUtRi1YNEljLTlOa25ZZmpEWDN5N0wtTUdlbWJvSGpvRlIzLURsSl9yMmp1cWI3eG5TQUE5MjU5cHl6dlB2Y3NtTzBwQ3dBaHVSYtIBqgFBVV95cUxNWXRHU2Eya051VGpoQnFKVGpReVpCczZETnpyQ1JhMFNTU3dYbGdqWlB6MlM5TjNTWWV6RFBSbVo0V19FeTZwb2hiR2ZUZGhJQk9ueDI0SmxYbkhrM3JhRzFzR19DdU00c183bkV5V0g0VDFXRTVxZHJPYlJKYVVsOVJ4ZTNJQUwybkNVaGI5TkxqbUNlTEZiUGZVeVZ6cE1KRkRhUUdfdnJpQQ?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 17:13:00 GMT",
-    "author": "Al Arabiya English"
   },
   {
     "title": "Richland man killed after being struck by car near Lebanon, Mo. - Alaska's News Source",
@@ -1110,10 +1110,10 @@
     "author": "Alaska's News Source"
   },
   {
-    "title": "Türkiye brings Europe and Middle East together in Berlin talks on Ukraine, Gaza and Iran - TRT World",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ETEkzZWN6Ujh0WVB5dXV6SUMxRWJITUYzTlE5S0JBVTB3UVRGNmtPUDg0eWhuMzNqR1MyVndMa1ExUElUekJUNFhsM1hYU2ZUYmRGY1JHOXk?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 12:23:50 GMT",
-    "author": "TRT World"
+    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire - France 24",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFhxckRiSUpUcUNzWUJXRTVYWVJxREc4TDFFbFJ1U2xnZGphMDM0RUswb29LU2NqTmp4TzVUVFMxcTJ6LWtaRUlJb3lvZl9tbk0yRjJaZTl1amgwX1RvSDRIaFJLZmlIdFR4Y3JuQkxveTdZZHpwVU9HbE9tUzJmbzRyd05HUnZVSmJfb0lpOWlXYldDbldzak1GZUZQN3c3R080TkRQdU5sRDJ5VWZPdTFnUm1JU1VzMnlYTg?oc=5",
+    "pubDate": "Sat, 19 Dec 2026 13:03:35 GMT",
+    "author": "France 24"
   },
   {
     "title": "EU must step up on Iran and Ukraine, German lawmaker says - DW.com",
@@ -1122,16 +1122,28 @@
     "author": "DW.com"
   },
   {
+    "title": "With ‘heavy hearts’: Army air defenders return to Germany after 10-month Middle East deployment - Stars and Stripes",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXBIWDVzR2xoMS1Bc3RRVGkxVEtnRjdfSTUwU0RmSDZnY1I5TUJTMDU0TFFsa3dvVnkyVlVXZC0xZWhjLTRSTW82UTZfY0NubVlCejJtcjNfNXNab2NXd0JTM05WSF9fQUlSWnd1cjdaTVlDMFZzZXlqZEI5SWxiaDBHTkNnOThOaHpldGRGcUxnYnBOVnVnZnNUd0lJdXlEVG9hWUF3?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 00:34:51 GMT",
+    "author": "Stars and Stripes"
+  },
+  {
+    "title": "Pakistan says four nationals killed in Iran - Al Arabiya English",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXR6Tk9abkdnLUZnVXRhUzkwaEpPVFppNVhfOWYyNlA2eVBLQmJsRW9yWFVXZDdDcnh5VjZtV2ZjMzU4Uko3VnZObGF0b05LNEtNcExFMGFqbVUtRi1YNEljLTlOa25ZZmpEWDN5N0wtTUdlbWJvSGpvRlIzLURsSl9yMmp1cWI3eG5TQUE5MjU5cHl6dlB2Y3NtTzBwQ3dBaHVSYtIBqgFBVV95cUxNWXRHU2Eya051VGpoQnFKVGpReVpCczZETnpyQ1JhMFNTU3dYbGdqWlB6MlM5TjNTWWV6RFBSbVo0V19FeTZwb2hiR2ZUZGhJQk9ueDI0SmxYbkhrM3JhRzFzR19DdU00c183bkV5V0g0VDFXRTVxZHJPYlJKYVVsOVJ4ZTNJQUwybkNVaGI5TkxqbUNlTEZiUGZVeVZ6cE1KRkRhUUdfdnJpQQ?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 17:13:00 GMT",
+    "author": "Al Arabiya English"
+  },
+  {
     "title": "Richland, Mo., man dead after being hit by truck on highway near Lebanon - KY3",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVU9XaXpsbUNDNVY4OGdnY1pJbUZxQXgyNWdmQ2VhMTJCUC1WZEsxX1pWbnBzOHA2R1k1UEhnWC1Fd1RXZ2x4YkZkbkdTaWU0SzRGOXp0S1U3WGY4TW1hLWh1aUxGc0owVmtXSV80SmxPR2RmcmxDYmY3M1pIRE83aUJvcHczby1pQ2h4dWJOMHFwcEJH0gGoAUFVX3lxTE5mZE0tbEVSX2lSU21UNzd4cTFYOHRNRnpiSlZ3N05HaGsweG9laWs1b0hnYUQ0T1R1dThUWUQwcEVJdWFQMkZobEV2MHZtM0szMF9XSmJyTWxvWTlhX1Q3a3BXbktjanI2N05FMXF0NGFzeUY4eFctRnlDM3NiWWp2Z0o1S2k0UVg3X0d5LU5GY3piUGpmT2xxRVpuWlpTX0E1SFRNZFRxdA?oc=5",
     "pubDate": "Sun, 20 Dec 2026 15:16:00 GMT",
     "author": "KY3"
   },
   {
-    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire - France 24",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFhxckRiSUpUcUNzWUJXRTVYWVJxREc4TDFFbFJ1U2xnZGphMDM0RUswb29LU2NqTmp4TzVUVFMxcTJ6LWtaRUlJb3lvZl9tbk0yRjJaZTl1amgwX1RvSDRIaFJLZmlIdFR4Y3JuQkxveTdZZHpwVU9HbE9tUzJmbzRyd05HUnZVSmJfb0lpOWlXYldDbldzak1GZUZQN3c3R080TkRQdU5sRDJ5VWZPdTFnUm1JU1VzMnlYTg?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 13:03:35 GMT",
-    "author": "France 24"
+    "title": "Oil prices rise on supply worries stoked by Middle East attacks - CNA",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzdjRzgyYVRrUl9YZThrekxsTHBaOEJXYV80NVpmYV9RQ2RxV1RaUlpIM3Q5a3FvbTBIRkVsM1UwN0JnV0ZaaUJxY1NQSzFBekJRLW9ZYWVWbnVQVC1jdU9VNkEwVnFZSUR0M2pRbzBpQ1BnT0U2dEhqZzhwQ3RYQ1k0dU80RmZZaG0ybDdyNGJfSjM1NU52ZDcycF9PMVB3NmFHWkg5bXNCQQ?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 01:25:20 GMT",
+    "author": "CNA"
   },
   {
     "title": "Richland man killed after being struck by car near Lebanon, Mo. - Atlanta News First",
@@ -1140,28 +1152,16 @@
     "author": "Atlanta News First"
   },
   {
-    "title": "Riyadh’s Thee Erth has a SAR 3.69bn conditional award. What starts the clock? - houseofsaud.com",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb05xOGhzemFoVktHSFZoN2dxUE4yWlZMSE5pWUZ4bktENGgwQUdDbkFhaVVxTUp0c3VwVG01Y3BLVnBrSjhRdlVRMDNoZzZPY2RJbUF6cDRkMmVGaF8wcjNrdk83U3NNbTQ2MFZnVEMzN0dWRGUzdkZyLVNUOVI0aW9fRTFYcnlUbzVzenZpYzZNZEFuN29tTEtHcUVTWmVqZE02cXVn?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 22:05:29 GMT",
-    "author": "houseofsaud.com"
-  },
-  {
-    "title": "With ‘heavy hearts’: Army air defenders return to Germany after 10-month Middle East deployment - Stars and Stripes",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXBIWDVzR2xoMS1Bc3RRVGkxVEtnRjdfSTUwU0RmSDZnY1I5TUJTMDU0TFFsa3dvVnkyVlVXZC0xZWhjLTRSTW82UTZfY0NubVlCejJtcjNfNXNab2NXd0JTM05WSF9fQUlSWnd1cjdaTVlDMFZzZXlqZEI5SWxiaDBHTkNnOThOaHpldGRGcUxnYnBOVnVnZnNUd0lJdXlEVG9hWUF3?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 00:34:51 GMT",
-    "author": "Stars and Stripes"
-  },
-  {
-    "title": "Peace with Israel will finally destroy Hezbollah, prominent Lebanese Shia political critic says - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYmZkNENMTzN5dnExaGhnNHVQNEtYdVFleWlicU04U0dhMzJiYVpfbm5JT2hjU2JiZ3BUcmZNdHA3dWJ0V2g5VHFYY3h2WmY5QlBSWGNCM3JiT1pV?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 13:38:08 GMT",
-    "author": "The Jerusalem Post"
-  },
-  {
     "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
     "pubDate": "Sat, 19 Dec 2026 22:28:08 GMT",
     "author": "Reuters"
+  },
+  {
+    "title": "Lebanese political critic: Hezbollah will be destroyed through peace with Israel - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYmZkNENMTzN5dnExaGhnNHVQNEtYdVFleWlicU04U0dhMzJiYVpfbm5JT2hjU2JiZ3BUcmZNdHA3dWJ0V2g5VHFYY3h2WmY5QlBSWGNCM3JiT1pV?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 13:38:08 GMT",
+    "author": "The Jerusalem Post"
   },
   {
     "title": "Ferrari Challenge Trofeo Pirelli Middle East: third round to take place in Dubai - Ferrari",
@@ -1170,16 +1170,16 @@
     "author": "Ferrari"
   },
   {
+    "title": "Zain, Ooredoo expand regional tower JV in Middle East - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREpHcmNtSmMtWE9vYmtBZW1WVFJRU1JtdDh3empNZDZvUVJsSE1WXzdtdWI4bjh5UTJvcE1jMTZqU2J0N3FwQTVGbnEyUGVfS2FuMGVoWDJiTnozZlJBVEpYMkhOdVZKMzhfdVliTDRRbUJfWFdNODFwVDdEdkZ0X1RzanBBcGc2TFlmZjVmV0lYVXJLRUtuS0RaUTE?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 16:13:13 GMT",
+    "author": "Data Center Dynamics"
+  },
+  {
     "title": "Khamenei critics threatened with national security charges by Iranian assembly - The Jerusalem Post",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12U2pCMU10NmlkeFlQSUx2ZzVLNXd6VldLM0ptdV9tMktYVEVtUDk3WmtqS2ttNzFybURWR1NCNWw1SnNJNmhvOFJOaTc1NDh3VVZUNmkyN05GRmRMZDRpclN6Nm02clpsblE?oc=5",
     "pubDate": "Sun, 20 Dec 2026 15:50:54 GMT",
     "author": "The Jerusalem Post"
-  },
-  {
-    "title": "‘We want to give hope to our children’: a first Christmas in Israeli-occupied south Lebanon - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0cyUXZLdlhsWHVOd2VTVFRaa1dqZml6eHJVU2ZfWnZLWFFiZ2lraFRNVkptd19EeFdwZWREcjY3WVNsdFhBelRHTDBDWkI1VU9WMWhrZFFJRnctam5JZTJyOHRZTmhydmtORTBZdmpwZTNiZmZ2bGQ1VHVCNU9ueWVfMHBfNGRTaEpTVGNldVJlTDdBVTBHNg?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 09:02:00 GMT",
-    "author": "The Guardian"
   },
   {
     "title": "US Army Air Defenders Return From Middle East After Downing Enemy Drones - The Defense Post",
@@ -1188,10 +1188,22 @@
     "author": "The Defense Post"
   },
   {
+    "title": "Saudi Arabia issues emergency alert for capital Riyadh, surrounding region - Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlJlb0NxZlJCankzT1VTaXVzXzJCcVZId3FDQzM2ajhtcjdqS1BBUUFRengxcGpHeWpZNnJsMXI0MldZSWRtZDNfeDBFdTBJRWZmOG1mcVM1WGlUYW55WXJJZ2pod204dG5NZHZBNms2Z2VSbEQwOWE0SHN5bnRRRDVhMlVUUUhlZXE3aXZ5RUlhdnhrcXN0aHEyaGZxbHBFMDVmUlJfZ05RNS1DSnJJZVY5eUpvNmx1UEE?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 00:00:42 GMT",
+    "author": "Anadolu Ajansı"
+  },
+  {
     "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv - BBC",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DcXRyUEtsRzBHeUFnMUdwSm9BV2hvc0JXa2R1eWttNFEwN2h1Q19OYVhvbzJ4MGRHWGdtVE93OHB3MzdyejZteXJvdnBmMDkyRjhMTFFvajQ?oc=5",
     "pubDate": "Sun, 20 Dec 2026 00:16:54 GMT",
     "author": "BBC"
+  },
+  {
+    "title": "‘We want to give hope to our children’: a first Christmas in Israeli-occupied south Lebanon - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0cyUXZLdlhsWHVOd2VTVFRaa1dqZml6eHJVU2ZfWnZLWFFiZ2lraFRNVkptd19EeFdwZWREcjY3WVNsdFhBelRHTDBDWkI1VU9WMWhrZFFJRnctam5JZTJyOHRZTmhydmtORTBZdmpwZTNiZmZ2bGQ1VHVCNU9ueWVfMHBfNGRTaEpTVGNldVJlTDdBVTBHNg?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 09:02:00 GMT",
+    "author": "The Guardian"
   },
   {
     "title": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo - Financial Stability Board",
@@ -1200,33 +1212,15 @@
     "author": "Financial Stability Board"
   },
   {
-    "title": "PetroChina LNG deal: Venture Global to supply 1 mtpa for 20 years from 2030 - Oil &amp; Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGJDQm9MX055ZFMzWV8tM3psbjRqY0p5RVRJTmpKU2pLSmJLWFBHbFUzc2J1RXdpc3I1LXdPb0lrLVFMczJVSlJvblRjTXdneVBaMzZiMVVTOFh4b0lFanFkTFZRWlhORnZXR29oLVJhSXZEYmRfT1NuVXBETnFQUQ?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT",
-    "author": "Oil &amp; Gas Middle East"
-  },
-  {
     "title": "India Cuts Middle East Share of LPG Imports to 56% as Hormuz Crisis Reshapes Energy Buying - PrimeXBT",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOV84UDJhOUNESUdlTW9ScmtXZGVNUzluWkhrTXNRRGxaczd6a2hheEdtRHhKc3ItOUVFdmxhbllvaDd5TWp4aTU4Ylg4cFlYaDduZXNseHJOTFpSNkFNdk9BYUZCQXJkWDBBbkZjeHNjSVZLQzloU0FzeUJYZTNEU21ZVFBBTGJsaUF2cmxWR2xOWjBjLWs5ZlJ4bEc1dURoam4wenNkVjNxX00?oc=5",
     "pubDate": "Sun, 20 Dec 2026 22:02:00 GMT",
     "author": "PrimeXBT"
   },
   {
-    "title": "Netanyahu rallies protesters against Israel’s new government - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYXdUUjFlclB6SzU0eFlVeURZTEZyUm1SX0NYUHgxLTNQdTNhSlljT1dVdE42dkY5anBsc3JHVWhXdWVFM0Y5bkFGMnJONkFhMGE5RWwyUjNIMlhKeFFyVFY1eXd6VmRidkZ3cjIxRERndDRmYVRBLXhjeDRxRzZhLTJzZ1AwaldTdGs2aC1VUkR3Rll6MWFvcHM0b0pBXzFxVWd0SlRXQ2V0RE1J?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 04:30:00 GMT",
-    "author": "The Washington Post"
-  },
-  {
     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured - The Guardian",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHhZSHhpX1dXZGFUejM4MTkwbWlSNFZRM2pZLVdlQlBVMXJZbzR3Yy04Tnl0QThzY3hELXRIN1pvdHVKQzNnbVlPMGtDckNoUl9xSy1hNDlEYjdtMjlLSm52a0UtUDVxc0htdE5zMktXU2V0ZHdTTWRHdWt4STd1eEJ0TGtRUGczY2JKQlc0dWhsRlBpTzd4NzFEb084ZXJNUGtNbUJBNnZ3WUdneEdmQzF3Z0l2Yy0xMFE?oc=5",
     "pubDate": "Sun, 20 Dec 2026 08:58:00 GMT",
     "author": "The Guardian"
-  },
-  {
-    "title": "From China to the UAE: First International FREELANDER 8 Vehicles Headed for Middle East Launch - StreetInsider",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORzZLYlJVYllVTHNOWkF4dlJzd2c1Z2ZIYzRhNkN5NFNTUFVVVXhwdHUxb1BWWjkxN1F5TXlZbUZkWU1BOGVNQl9Db2paM2s0WU02bTJ2RGF4Z3BtYWF3Ul9JcmRfTjJuV1NaMXdJb0pZbjFndTVMbWZ0RENVek5yVl9DVDk2VU8tQ1dIVmJRNFVXUW9YQlZKckgzd0RBVkd2b3VDZEFxREEyMUxiRGRNVnZ6MU1HY2c1MmdCbVlKVU9UVjh4N3FCVzQ2WFlROVpuc2dPbTBtcVpSQVg3Tm55eWRuNm5NaUh2MDZR?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 14:02:34 GMT",
-    "author": "StreetInsider"
   }
 ]
